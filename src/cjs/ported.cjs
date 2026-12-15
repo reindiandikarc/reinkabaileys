@@ -71,7 +71,7 @@ var init_WAProto = __esm({
     $root = import_minimal.default.roots["default"] || (import_minimal.default.roots["default"] = {});
     proto = $root.proto = (() => {
       const proto2 = {};
-      proto2.ADVDeviceIdentity = function() {
+      proto2.ADVDeviceIdentity = (function() {
         function ADVDeviceIdentity(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -273,15 +273,15 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.ADVDeviceIdentity";
         };
         return ADVDeviceIdentity;
-      }();
-      proto2.ADVEncryptionType = function() {
+      })();
+      proto2.ADVEncryptionType = (function() {
         const valuesById = {}, values = Object.create(valuesById);
         values[valuesById[0] = "E2EE"] = 0;
         values[valuesById[1] = "HOSTED"] = 1;
         values[valuesById[2] = "NON_E2EE"] = 2;
         return values;
-      }();
-      proto2.ADVKeyIndexList = function() {
+      })();
+      proto2.ADVKeyIndexList = (function() {
         function ADVKeyIndexList(p) {
           this.validIndexes = [];
           if (p) {
@@ -483,8 +483,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.ADVKeyIndexList";
         };
         return ADVKeyIndexList;
-      }();
-      proto2.ADVSignedDeviceIdentity = function() {
+      })();
+      proto2.ADVSignedDeviceIdentity = (function() {
         function ADVSignedDeviceIdentity(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -635,8 +635,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.ADVSignedDeviceIdentity";
         };
         return ADVSignedDeviceIdentity;
-      }();
-      proto2.ADVSignedDeviceIdentityHMAC = function() {
+      })();
+      proto2.ADVSignedDeviceIdentityHMAC = (function() {
         function ADVSignedDeviceIdentityHMAC(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -779,8 +779,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.ADVSignedDeviceIdentityHMAC";
         };
         return ADVSignedDeviceIdentityHMAC;
-      }();
-      proto2.ADVSignedKeyIndexList = function() {
+      })();
+      proto2.ADVSignedKeyIndexList = (function() {
         function ADVSignedKeyIndexList(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -909,8 +909,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.ADVSignedKeyIndexList";
         };
         return ADVSignedKeyIndexList;
-      }();
-      proto2.AIHomeState = function() {
+      })();
+      proto2.AIHomeState = (function() {
         function AIHomeState(p) {
           this.capabilityOptions = [];
           this.conversationOptions = [];
@@ -1061,7 +1061,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.AIHomeState";
         };
-        AIHomeState.AIHomeOption = function() {
+        AIHomeState.AIHomeOption = (function() {
           function AIHomeOption(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -1304,7 +1304,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.AIHomeState.AIHomeOption";
           };
-          AIHomeOption.AIHomeActionType = function() {
+          AIHomeOption.AIHomeActionType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "PROMPT"] = 0;
             values[valuesById[1] = "CREATE_IMAGE"] = 1;
@@ -1313,12 +1313,12 @@ var init_WAProto = __esm({
             values[valuesById[4] = "COLLABORATE"] = 4;
             values[valuesById[5] = "OPEN_GREETING_CARD"] = 5;
             return values;
-          }();
+          })();
           return AIHomeOption;
-        }();
+        })();
         return AIHomeState;
-      }();
-      proto2.AIMediaCollectionMessage = function() {
+      })();
+      proto2.AIMediaCollectionMessage = (function() {
         function AIMediaCollectionMessage(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -1438,8 +1438,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.AIMediaCollectionMessage";
         };
         return AIMediaCollectionMessage;
-      }();
-      proto2.AIMediaCollectionMetadata = function() {
+      })();
+      proto2.AIMediaCollectionMetadata = (function() {
         function AIMediaCollectionMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -1540,8 +1540,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.AIMediaCollectionMetadata";
         };
         return AIMediaCollectionMetadata;
-      }();
-      proto2.AIMetadataOperation = function() {
+      })();
+      proto2.AIMetadataOperation = (function() {
         function AIMetadataOperation(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -1646,8 +1646,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.AIMetadataOperation";
         };
         return AIMetadataOperation;
-      }();
-      proto2.AIQueryFanout = function() {
+      })();
+      proto2.AIQueryFanout = (function() {
         function AIQueryFanout(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -1781,8 +1781,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.AIQueryFanout";
         };
         return AIQueryFanout;
-      }();
-      proto2.AIRegenerateMetadata = function() {
+      })();
+      proto2.AIRegenerateMetadata = (function() {
         function AIRegenerateMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -1895,8 +1895,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.AIRegenerateMetadata";
         };
         return AIRegenerateMetadata;
-      }();
-      proto2.AIRichResponseCodeMetadata = function() {
+      })();
+      proto2.AIRichResponseCodeMetadata = (function() {
         function AIRichResponseCodeMetadata(p) {
           this.codeBlocks = [];
           if (p) {
@@ -2008,7 +2008,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.AIRichResponseCodeMetadata";
         };
-        AIRichResponseCodeMetadata.AIRichResponseCodeBlock = function() {
+        AIRichResponseCodeMetadata.AIRichResponseCodeBlock = (function() {
           function AIRichResponseCodeBlock(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -2138,8 +2138,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.AIRichResponseCodeMetadata.AIRichResponseCodeBlock";
           };
           return AIRichResponseCodeBlock;
-        }();
-        AIRichResponseCodeMetadata.AIRichResponseCodeHighlightType = function() {
+        })();
+        AIRichResponseCodeMetadata.AIRichResponseCodeHighlightType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "AI_RICH_RESPONSE_CODE_HIGHLIGHT_DEFAULT"] = 0;
           values[valuesById[1] = "AI_RICH_RESPONSE_CODE_HIGHLIGHT_KEYWORD"] = 1;
@@ -2148,10 +2148,10 @@ var init_WAProto = __esm({
           values[valuesById[4] = "AI_RICH_RESPONSE_CODE_HIGHLIGHT_NUMBER"] = 4;
           values[valuesById[5] = "AI_RICH_RESPONSE_CODE_HIGHLIGHT_COMMENT"] = 5;
           return values;
-        }();
+        })();
         return AIRichResponseCodeMetadata;
-      }();
-      proto2.AIRichResponseContentItemsMetadata = function() {
+      })();
+      proto2.AIRichResponseContentItemsMetadata = (function() {
         function AIRichResponseContentItemsMetadata(p) {
           this.itemsMetadata = [];
           if (p) {
@@ -2276,7 +2276,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.AIRichResponseContentItemsMetadata";
         };
-        AIRichResponseContentItemsMetadata.AIRichResponseContentItemMetadata = function() {
+        AIRichResponseContentItemsMetadata.AIRichResponseContentItemMetadata = (function() {
           function AIRichResponseContentItemMetadata(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -2360,8 +2360,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.AIRichResponseContentItemsMetadata.AIRichResponseContentItemMetadata";
           };
           return AIRichResponseContentItemMetadata;
-        }();
-        AIRichResponseContentItemsMetadata.AIRichResponseReelItem = function() {
+        })();
+        AIRichResponseContentItemsMetadata.AIRichResponseReelItem = (function() {
           function AIRichResponseReelItem(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -2500,16 +2500,16 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.AIRichResponseContentItemsMetadata.AIRichResponseReelItem";
           };
           return AIRichResponseReelItem;
-        }();
-        AIRichResponseContentItemsMetadata.ContentType = function() {
+        })();
+        AIRichResponseContentItemsMetadata.ContentType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "DEFAULT"] = 0;
           values[valuesById[1] = "CAROUSEL"] = 1;
           return values;
-        }();
+        })();
         return AIRichResponseContentItemsMetadata;
-      }();
-      proto2.AIRichResponseDynamicMetadata = function() {
+      })();
+      proto2.AIRichResponseDynamicMetadata = (function() {
         function AIRichResponseDynamicMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -2674,16 +2674,16 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.AIRichResponseDynamicMetadata";
         };
-        AIRichResponseDynamicMetadata.AIRichResponseDynamicMetadataType = function() {
+        AIRichResponseDynamicMetadata.AIRichResponseDynamicMetadataType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "AI_RICH_RESPONSE_DYNAMIC_METADATA_TYPE_UNKNOWN"] = 0;
           values[valuesById[1] = "AI_RICH_RESPONSE_DYNAMIC_METADATA_TYPE_IMAGE"] = 1;
           values[valuesById[2] = "AI_RICH_RESPONSE_DYNAMIC_METADATA_TYPE_GIF"] = 2;
           return values;
-        }();
+        })();
         return AIRichResponseDynamicMetadata;
-      }();
-      proto2.AIRichResponseGridImageMetadata = function() {
+      })();
+      proto2.AIRichResponseGridImageMetadata = (function() {
         function AIRichResponseGridImageMetadata(p) {
           this.imageUrls = [];
           if (p) {
@@ -2798,8 +2798,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.AIRichResponseGridImageMetadata";
         };
         return AIRichResponseGridImageMetadata;
-      }();
-      proto2.AIRichResponseImageURL = function() {
+      })();
+      proto2.AIRichResponseImageURL = (function() {
         function AIRichResponseImageURL(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -2919,8 +2919,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.AIRichResponseImageURL";
         };
         return AIRichResponseImageURL;
-      }();
-      proto2.AIRichResponseInlineImageMetadata = function() {
+      })();
+      proto2.AIRichResponseInlineImageMetadata = (function() {
         function AIRichResponseInlineImageMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -3077,16 +3077,16 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.AIRichResponseInlineImageMetadata";
         };
-        AIRichResponseInlineImageMetadata.AIRichResponseImageAlignment = function() {
+        AIRichResponseInlineImageMetadata.AIRichResponseImageAlignment = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "AI_RICH_RESPONSE_IMAGE_LAYOUT_LEADING_ALIGNED"] = 0;
           values[valuesById[1] = "AI_RICH_RESPONSE_IMAGE_LAYOUT_TRAILING_ALIGNED"] = 1;
           values[valuesById[2] = "AI_RICH_RESPONSE_IMAGE_LAYOUT_CENTER_ALIGNED"] = 2;
           return values;
-        }();
+        })();
         return AIRichResponseInlineImageMetadata;
-      }();
-      proto2.AIRichResponseLatexMetadata = function() {
+      })();
+      proto2.AIRichResponseLatexMetadata = (function() {
         function AIRichResponseLatexMetadata(p) {
           this.expressions = [];
           if (p) {
@@ -3198,7 +3198,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.AIRichResponseLatexMetadata";
         };
-        AIRichResponseLatexMetadata.AIRichResponseLatexExpression = function() {
+        AIRichResponseLatexMetadata.AIRichResponseLatexExpression = (function() {
           function AIRichResponseLatexExpression(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -3432,10 +3432,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.AIRichResponseLatexMetadata.AIRichResponseLatexExpression";
           };
           return AIRichResponseLatexExpression;
-        }();
+        })();
         return AIRichResponseLatexMetadata;
-      }();
-      proto2.AIRichResponseMapMetadata = function() {
+      })();
+      proto2.AIRichResponseMapMetadata = (function() {
         function AIRichResponseMapMetadata(p) {
           this.annotations = [];
           if (p) {
@@ -3623,7 +3623,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.AIRichResponseMapMetadata";
         };
-        AIRichResponseMapMetadata.AIRichResponseMapAnnotation = function() {
+        AIRichResponseMapMetadata.AIRichResponseMapAnnotation = (function() {
           function AIRichResponseMapAnnotation(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -3781,10 +3781,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.AIRichResponseMapMetadata.AIRichResponseMapAnnotation";
           };
           return AIRichResponseMapAnnotation;
-        }();
+        })();
         return AIRichResponseMapMetadata;
-      }();
-      proto2.AIRichResponseMessage = function() {
+      })();
+      proto2.AIRichResponseMessage = (function() {
         function AIRichResponseMessage(p) {
           this.submessages = [];
           if (p) {
@@ -3973,14 +3973,14 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.AIRichResponseMessage";
         };
         return AIRichResponseMessage;
-      }();
-      proto2.AIRichResponseMessageType = function() {
+      })();
+      proto2.AIRichResponseMessageType = (function() {
         const valuesById = {}, values = Object.create(valuesById);
         values[valuesById[0] = "AI_RICH_RESPONSE_TYPE_UNKNOWN"] = 0;
         values[valuesById[1] = "AI_RICH_RESPONSE_TYPE_STANDARD"] = 1;
         return values;
-      }();
-      proto2.AIRichResponseSubMessage = function() {
+      })();
+      proto2.AIRichResponseSubMessage = (function() {
         function AIRichResponseSubMessage(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -4294,8 +4294,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.AIRichResponseSubMessage";
         };
         return AIRichResponseSubMessage;
-      }();
-      proto2.AIRichResponseSubMessageType = function() {
+      })();
+      proto2.AIRichResponseSubMessageType = (function() {
         const valuesById = {}, values = Object.create(valuesById);
         values[valuesById[0] = "AI_RICH_RESPONSE_UNKNOWN"] = 0;
         values[valuesById[1] = "AI_RICH_RESPONSE_GRID_IMAGE"] = 1;
@@ -4308,8 +4308,8 @@ var init_WAProto = __esm({
         values[valuesById[8] = "AI_RICH_RESPONSE_LATEX"] = 8;
         values[valuesById[9] = "AI_RICH_RESPONSE_CONTENT_ITEMS"] = 9;
         return values;
-      }();
-      proto2.AIRichResponseTableMetadata = function() {
+      })();
+      proto2.AIRichResponseTableMetadata = (function() {
         function AIRichResponseTableMetadata(p) {
           this.rows = [];
           if (p) {
@@ -4421,7 +4421,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.AIRichResponseTableMetadata";
         };
-        AIRichResponseTableMetadata.AIRichResponseTableRow = function() {
+        AIRichResponseTableMetadata.AIRichResponseTableRow = (function() {
           function AIRichResponseTableRow(p) {
             this.items = [];
             if (p) {
@@ -4532,10 +4532,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.AIRichResponseTableMetadata.AIRichResponseTableRow";
           };
           return AIRichResponseTableRow;
-        }();
+        })();
         return AIRichResponseTableMetadata;
-      }();
-      proto2.AIRichResponseUnifiedResponse = function() {
+      })();
+      proto2.AIRichResponseUnifiedResponse = (function() {
         function AIRichResponseUnifiedResponse(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -4642,16 +4642,16 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.AIRichResponseUnifiedResponse";
         };
         return AIRichResponseUnifiedResponse;
-      }();
-      proto2.AISubscriptionRequestType = function() {
+      })();
+      proto2.AISubscriptionRequestType = (function() {
         const valuesById = {}, values = Object.create(valuesById);
         values[valuesById[0] = "UNSPECIFIED"] = 0;
         values[valuesById[1] = "THINK_HARD"] = 1;
         values[valuesById[2] = "IMAGE_GEN"] = 2;
         values[valuesById[3] = "VIDEO_GEN"] = 3;
         return values;
-      }();
-      proto2.AISubscriptionUpsellMetadata = function() {
+      })();
+      proto2.AISubscriptionUpsellMetadata = (function() {
         function AISubscriptionUpsellMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -4754,8 +4754,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.AISubscriptionUpsellMetadata";
         };
         return AISubscriptionUpsellMetadata;
-      }();
-      proto2.AIThreadInfo = function() {
+      })();
+      proto2.AIThreadInfo = (function() {
         function AIThreadInfo(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -4859,7 +4859,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.AIThreadInfo";
         };
-        AIThreadInfo.AIThreadClientInfo = function() {
+        AIThreadInfo.AIThreadClientInfo = (function() {
           function AIThreadClientInfo(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -4980,17 +4980,17 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.AIThreadInfo.AIThreadClientInfo";
           };
-          AIThreadClientInfo.AIThreadType = function() {
+          AIThreadClientInfo.AIThreadType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "DEFAULT"] = 1;
             values[valuesById[2] = "INCOGNITO"] = 2;
             values[valuesById[3] = "SIDE_CHAT"] = 3;
             return values;
-          }();
+          })();
           return AIThreadClientInfo;
-        }();
-        AIThreadInfo.AIThreadServerInfo = function() {
+        })();
+        AIThreadInfo.AIThreadServerInfo = (function() {
           function AIThreadServerInfo(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -5072,10 +5072,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.AIThreadInfo.AIThreadServerInfo";
           };
           return AIThreadServerInfo;
-        }();
+        })();
         return AIThreadInfo;
-      }();
-      proto2.Account = function() {
+      })();
+      proto2.Account = (function() {
         function Account(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -5233,8 +5233,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.Account";
         };
         return Account;
-      }();
-      proto2.ActionLink = function() {
+      })();
+      proto2.ActionLink = (function() {
         function ActionLink(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -5335,8 +5335,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.ActionLink";
         };
         return ActionLink;
-      }();
-      proto2.AutoDownloadSettings = function() {
+      })();
+      proto2.AutoDownloadSettings = (function() {
         function AutoDownloadSettings(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -5475,8 +5475,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.AutoDownloadSettings";
         };
         return AutoDownloadSettings;
-      }();
-      proto2.AvatarUserSettings = function() {
+      })();
+      proto2.AvatarUserSettings = (function() {
         function AvatarUserSettings(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -5577,8 +5577,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.AvatarUserSettings";
         };
         return AvatarUserSettings;
-      }();
-      proto2.BizAccountLinkInfo = function() {
+      })();
+      proto2.BizAccountLinkInfo = (function() {
         function BizAccountLinkInfo(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -5796,20 +5796,20 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BizAccountLinkInfo";
         };
-        BizAccountLinkInfo.AccountType = function() {
+        BizAccountLinkInfo.AccountType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "ENTERPRISE"] = 0;
           return values;
-        }();
-        BizAccountLinkInfo.HostStorageType = function() {
+        })();
+        BizAccountLinkInfo.HostStorageType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "ON_PREMISE"] = 0;
           values[valuesById[1] = "FACEBOOK"] = 1;
           return values;
-        }();
+        })();
         return BizAccountLinkInfo;
-      }();
-      proto2.BizAccountPayload = function() {
+      })();
+      proto2.BizAccountPayload = (function() {
         function BizAccountPayload(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -5915,8 +5915,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BizAccountPayload";
         };
         return BizAccountPayload;
-      }();
-      proto2.BizIdentityInfo = function() {
+      })();
+      proto2.BizIdentityInfo = (function() {
         function BizIdentityInfo(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -6195,28 +6195,28 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BizIdentityInfo";
         };
-        BizIdentityInfo.ActualActorsType = function() {
+        BizIdentityInfo.ActualActorsType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "SELF"] = 0;
           values[valuesById[1] = "BSP"] = 1;
           return values;
-        }();
-        BizIdentityInfo.HostStorageType = function() {
+        })();
+        BizIdentityInfo.HostStorageType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "ON_PREMISE"] = 0;
           values[valuesById[1] = "FACEBOOK"] = 1;
           return values;
-        }();
-        BizIdentityInfo.VerifiedLevelValue = function() {
+        })();
+        BizIdentityInfo.VerifiedLevelValue = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN"] = 0;
           values[valuesById[1] = "LOW"] = 1;
           values[valuesById[2] = "HIGH"] = 2;
           return values;
-        }();
+        })();
         return BizIdentityInfo;
-      }();
-      proto2.BotAgeCollectionMetadata = function() {
+      })();
+      proto2.BotAgeCollectionMetadata = (function() {
         function BotAgeCollectionMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -6348,15 +6348,15 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BotAgeCollectionMetadata";
         };
-        BotAgeCollectionMetadata.AgeCollectionType = function() {
+        BotAgeCollectionMetadata.AgeCollectionType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "O18_BINARY"] = 0;
           values[valuesById[1] = "WAFFLE"] = 1;
           return values;
-        }();
+        })();
         return BotAgeCollectionMetadata;
-      }();
-      proto2.BotAgentDeepLinkMetadata = function() {
+      })();
+      proto2.BotAgentDeepLinkMetadata = (function() {
         function BotAgentDeepLinkMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -6460,8 +6460,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotAgentDeepLinkMetadata";
         };
         return BotAgentDeepLinkMetadata;
-      }();
-      proto2.BotAgentMetadata = function() {
+      })();
+      proto2.BotAgentMetadata = (function() {
         function BotAgentMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -6545,8 +6545,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotAgentMetadata";
         };
         return BotAgentMetadata;
-      }();
-      proto2.BotCapabilityMetadata = function() {
+      })();
+      proto2.BotCapabilityMetadata = (function() {
         function BotCapabilityMetadata(p) {
           this.capabilities = [];
           if (p) {
@@ -6913,7 +6913,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BotCapabilityMetadata";
         };
-        BotCapabilityMetadata.BotCapabilityType = function() {
+        BotCapabilityMetadata.BotCapabilityType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN"] = 0;
           values[valuesById[1] = "PROGRESS_INDICATOR"] = 1;
@@ -6982,10 +6982,10 @@ var init_WAProto = __esm({
           values[valuesById[64] = "AI_RICH_RESPONSE_MAPS_V2_ENABLED"] = 64;
           values[valuesById[65] = "AI_SUBSCRIPTION_METERING_ENABLED"] = 65;
           return values;
-        }();
+        })();
         return BotCapabilityMetadata;
-      }();
-      proto2.BotCommandMetadata = function() {
+      })();
+      proto2.BotCommandMetadata = (function() {
         function BotCommandMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -7105,8 +7105,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotCommandMetadata";
         };
         return BotCommandMetadata;
-      }();
-      proto2.BotDocumentMessageMetadata = function() {
+      })();
+      proto2.BotDocumentMessageMetadata = (function() {
         function BotDocumentMessageMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -7200,15 +7200,15 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BotDocumentMessageMetadata";
         };
-        BotDocumentMessageMetadata.DocumentPluginType = function() {
+        BotDocumentMessageMetadata.DocumentPluginType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "TEXT_EXTRACTION"] = 0;
           values[valuesById[1] = "OCR_AND_IMAGES"] = 1;
           return values;
-        }();
+        })();
         return BotDocumentMessageMetadata;
-      }();
-      proto2.BotFeedbackMessage = function() {
+      })();
+      proto2.BotFeedbackMessage = (function() {
         function BotFeedbackMessage(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -7505,7 +7505,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BotFeedbackMessage";
         };
-        BotFeedbackMessage.BotFeedbackKind = function() {
+        BotFeedbackMessage.BotFeedbackKind = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "BOT_FEEDBACK_POSITIVE"] = 0;
           values[valuesById[1] = "BOT_FEEDBACK_NEGATIVE_GENERIC"] = 1;
@@ -7523,8 +7523,8 @@ var init_WAProto = __esm({
           values[valuesById[13] = "BOT_FEEDBACK_NEGATIVE_HALLUCINATION_INTERNAL_ONLY"] = 13;
           values[valuesById[14] = "BOT_FEEDBACK_NEGATIVE"] = 14;
           return values;
-        }();
-        BotFeedbackMessage.BotFeedbackKindMultipleNegative = function() {
+        })();
+        BotFeedbackMessage.BotFeedbackKindMultipleNegative = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[1] = "BOT_FEEDBACK_MULTIPLE_NEGATIVE_GENERIC"] = 1;
           values[valuesById[2] = "BOT_FEEDBACK_MULTIPLE_NEGATIVE_HELPFUL"] = 2;
@@ -7536,19 +7536,19 @@ var init_WAProto = __esm({
           values[valuesById[128] = "BOT_FEEDBACK_MULTIPLE_NEGATIVE_NOT_VISUALLY_APPEALING"] = 128;
           values[valuesById[256] = "BOT_FEEDBACK_MULTIPLE_NEGATIVE_NOT_RELEVANT_TO_TEXT"] = 256;
           return values;
-        }();
-        BotFeedbackMessage.BotFeedbackKindMultiplePositive = function() {
+        })();
+        BotFeedbackMessage.BotFeedbackKindMultiplePositive = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[1] = "BOT_FEEDBACK_MULTIPLE_POSITIVE_GENERIC"] = 1;
           return values;
-        }();
-        BotFeedbackMessage.ReportKind = function() {
+        })();
+        BotFeedbackMessage.ReportKind = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "NONE"] = 0;
           values[valuesById[1] = "GENERIC"] = 1;
           return values;
-        }();
-        BotFeedbackMessage.SideBySideSurveyMetadata = function() {
+        })();
+        BotFeedbackMessage.SideBySideSurveyMetadata = (function() {
           function SideBySideSurveyMetadata(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -7785,7 +7785,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.BotFeedbackMessage.SideBySideSurveyMetadata";
           };
-          SideBySideSurveyMetadata.SideBySideSurveyAnalyticsData = function() {
+          SideBySideSurveyMetadata.SideBySideSurveyAnalyticsData = (function() {
             function SideBySideSurveyAnalyticsData(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -7905,8 +7905,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.BotFeedbackMessage.SideBySideSurveyMetadata.SideBySideSurveyAnalyticsData";
             };
             return SideBySideSurveyAnalyticsData;
-          }();
-          SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData = function() {
+          })();
+          SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData = (function() {
             function SidebySideSurveyMetaAiAnalyticsData(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -8149,7 +8149,7 @@ var init_WAProto = __esm({
               }
               return typeUrlPrefix + "/proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData";
             };
-            SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyAbandonEventData = function() {
+            SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyAbandonEventData = (function() {
               function SideBySideSurveyAbandonEventData(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -8231,8 +8231,8 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyAbandonEventData";
               };
               return SideBySideSurveyAbandonEventData;
-            }();
-            SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCTAClickEventData = function() {
+            })();
+            SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCTAClickEventData = (function() {
               function SideBySideSurveyCTAClickEventData(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -8333,8 +8333,8 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCTAClickEventData";
               };
               return SideBySideSurveyCTAClickEventData;
-            }();
-            SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCTAImpressionEventData = function() {
+            })();
+            SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCTAImpressionEventData = (function() {
               function SideBySideSurveyCTAImpressionEventData(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -8416,8 +8416,8 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCTAImpressionEventData";
               };
               return SideBySideSurveyCTAImpressionEventData;
-            }();
-            SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCardImpressionEventData = function() {
+            })();
+            SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCardImpressionEventData = (function() {
               function SideBySideSurveyCardImpressionEventData(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -8475,8 +8475,8 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyCardImpressionEventData";
               };
               return SideBySideSurveyCardImpressionEventData;
-            }();
-            SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyResponseEventData = function() {
+            })();
+            SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyResponseEventData = (function() {
               function SideBySideSurveyResponseEventData(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -8577,14 +8577,14 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.BotFeedbackMessage.SideBySideSurveyMetadata.SidebySideSurveyMetaAiAnalyticsData.SideBySideSurveyResponseEventData";
               };
               return SideBySideSurveyResponseEventData;
-            }();
+            })();
             return SidebySideSurveyMetaAiAnalyticsData;
-          }();
+          })();
           return SideBySideSurveyMetadata;
-        }();
+        })();
         return BotFeedbackMessage;
-      }();
-      proto2.BotGroupMetadata = function() {
+      })();
+      proto2.BotGroupMetadata = (function() {
         function BotGroupMetadata(p) {
           this.participantsMetadata = [];
           if (p) {
@@ -8677,8 +8677,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotGroupMetadata";
         };
         return BotGroupMetadata;
-      }();
-      proto2.BotGroupParticipantMetadata = function() {
+      })();
+      proto2.BotGroupParticipantMetadata = (function() {
         function BotGroupParticipantMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -8760,8 +8760,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotGroupParticipantMetadata";
         };
         return BotGroupParticipantMetadata;
-      }();
-      proto2.BotImagineMetadata = function() {
+      })();
+      proto2.BotImagineMetadata = (function() {
         function BotImagineMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -8886,7 +8886,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BotImagineMetadata";
         };
-        BotImagineMetadata.ImagineType = function() {
+        BotImagineMetadata.ImagineType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN"] = 0;
           values[valuesById[1] = "IMAGINE"] = 1;
@@ -8894,10 +8894,10 @@ var init_WAProto = __esm({
           values[valuesById[3] = "FLASH"] = 3;
           values[valuesById[4] = "EDIT"] = 4;
           return values;
-        }();
+        })();
         return BotImagineMetadata;
-      }();
-      proto2.BotInfrastructureDiagnostics = function() {
+      })();
+      proto2.BotInfrastructureDiagnostics = (function() {
         function BotInfrastructureDiagnostics(p) {
           this.toolsUsed = [];
           if (p) {
@@ -9039,15 +9039,15 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BotInfrastructureDiagnostics";
         };
-        BotInfrastructureDiagnostics.BotBackend = function() {
+        BotInfrastructureDiagnostics.BotBackend = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "AAPI"] = 0;
           values[valuesById[1] = "CLIPPY"] = 1;
           return values;
-        }();
+        })();
         return BotInfrastructureDiagnostics;
-      }();
-      proto2.BotLinkedAccount = function() {
+      })();
+      proto2.BotLinkedAccount = (function() {
         function BotLinkedAccount(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -9137,14 +9137,14 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BotLinkedAccount";
         };
-        BotLinkedAccount.BotLinkedAccountType = function() {
+        BotLinkedAccount.BotLinkedAccountType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "BOT_LINKED_ACCOUNT_TYPE_1P"] = 0;
           return values;
-        }();
+        })();
         return BotLinkedAccount;
-      }();
-      proto2.BotLinkedAccountsMetadata = function() {
+      })();
+      proto2.BotLinkedAccountsMetadata = (function() {
         function BotLinkedAccountsMetadata(p) {
           this.accounts = [];
           if (p) {
@@ -9279,8 +9279,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotLinkedAccountsMetadata";
         };
         return BotLinkedAccountsMetadata;
-      }();
-      proto2.BotMediaMetadata = function() {
+      })();
+      proto2.BotMediaMetadata = (function() {
         function BotMediaMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -9502,16 +9502,16 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BotMediaMetadata";
         };
-        BotMediaMetadata.OrientationType = function() {
+        BotMediaMetadata.OrientationType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[1] = "CENTER"] = 1;
           values[valuesById[2] = "LEFT"] = 2;
           values[valuesById[3] = "RIGHT"] = 3;
           return values;
-        }();
+        })();
         return BotMediaMetadata;
-      }();
-      proto2.BotMemoryFact = function() {
+      })();
+      proto2.BotMemoryFact = (function() {
         function BotMemoryFact(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -9612,8 +9612,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotMemoryFact";
         };
         return BotMemoryFact;
-      }();
-      proto2.BotMemoryMetadata = function() {
+      })();
+      proto2.BotMemoryMetadata = (function() {
         function BotMemoryMetadata(p) {
           this.addedFacts = [];
           this.removedFacts = [];
@@ -9755,8 +9755,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotMemoryMetadata";
         };
         return BotMemoryMetadata;
-      }();
-      proto2.BotMemuMetadata = function() {
+      })();
+      proto2.BotMemuMetadata = (function() {
         function BotMemuMetadata(p) {
           this.faceImages = [];
           if (p) {
@@ -9849,8 +9849,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotMemuMetadata";
         };
         return BotMemuMetadata;
-      }();
-      proto2.BotMessageOrigin = function() {
+      })();
+      proto2.BotMessageOrigin = (function() {
         function BotMessageOrigin(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -9959,14 +9959,14 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BotMessageOrigin";
         };
-        BotMessageOrigin.BotMessageOriginType = function() {
+        BotMessageOrigin.BotMessageOriginType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "BOT_MESSAGE_ORIGIN_TYPE_AI_INITIATED"] = 0;
           return values;
-        }();
+        })();
         return BotMessageOrigin;
-      }();
-      proto2.BotMessageOriginMetadata = function() {
+      })();
+      proto2.BotMessageOriginMetadata = (function() {
         function BotMessageOriginMetadata(p) {
           this.origins = [];
           if (p) {
@@ -10059,8 +10059,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotMessageOriginMetadata";
         };
         return BotMessageOriginMetadata;
-      }();
-      proto2.BotMessageSharingInfo = function() {
+      })();
+      proto2.BotMessageSharingInfo = (function() {
         function BotMessageSharingInfo(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -10358,8 +10358,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotMessageSharingInfo";
         };
         return BotMessageSharingInfo;
-      }();
-      proto2.BotMetadata = function() {
+      })();
+      proto2.BotMetadata = (function() {
         function BotMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -11355,8 +11355,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotMetadata";
         };
         return BotMetadata;
-      }();
-      proto2.BotMetricsEntryPoint = function() {
+      })();
+      proto2.BotMetricsEntryPoint = (function() {
         const valuesById = {}, values = Object.create(valuesById);
         values[valuesById[0] = "UNDEFINED_ENTRY_POINT"] = 0;
         values[valuesById[1] = "FAVICON"] = 1;
@@ -11407,8 +11407,8 @@ var init_WAProto = __esm({
         values[valuesById[55] = "CHATLIST_SEARCH"] = 55;
         values[valuesById[56] = "NEW_CHAT_LIST"] = 56;
         return values;
-      }();
-      proto2.BotMetricsMetadata = function() {
+      })();
+      proto2.BotMetricsMetadata = (function() {
         function BotMetricsMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -11750,8 +11750,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotMetricsMetadata";
         };
         return BotMetricsMetadata;
-      }();
-      proto2.BotMetricsThreadEntryPoint = function() {
+      })();
+      proto2.BotMetricsThreadEntryPoint = (function() {
         const valuesById = {}, values = Object.create(valuesById);
         values[valuesById[1] = "AI_TAB_THREAD"] = 1;
         values[valuesById[2] = "AI_HOME_THREAD"] = 2;
@@ -11759,8 +11759,8 @@ var init_WAProto = __esm({
         values[valuesById[4] = "AI_DEEPLINK_THREAD"] = 4;
         values[valuesById[5] = "ASK_META_AI_CONTEXT_MENU_THREAD"] = 5;
         return values;
-      }();
-      proto2.BotModeSelectionMetadata = function() {
+      })();
+      proto2.BotModeSelectionMetadata = (function() {
         function BotModeSelectionMetadata(p) {
           this.mode = [];
           this.overrideMode = [];
@@ -11905,15 +11905,15 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BotModeSelectionMetadata";
         };
-        BotModeSelectionMetadata.BotUserSelectionMode = function() {
+        BotModeSelectionMetadata.BotUserSelectionMode = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "DEFAULT_MODE"] = 0;
           values[valuesById[1] = "THINK_HARD_MODE"] = 1;
           return values;
-        }();
+        })();
         return BotModeSelectionMetadata;
-      }();
-      proto2.BotModelMetadata = function() {
+      })();
+      proto2.BotModelMetadata = (function() {
         function BotModelMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -12066,23 +12066,23 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BotModelMetadata";
         };
-        BotModelMetadata.ModelType = function() {
+        BotModelMetadata.ModelType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN_TYPE"] = 0;
           values[valuesById[1] = "LLAMA_PROD"] = 1;
           values[valuesById[2] = "LLAMA_PROD_PREMIUM"] = 2;
           return values;
-        }();
-        BotModelMetadata.PremiumModelStatus = function() {
+        })();
+        BotModelMetadata.PremiumModelStatus = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN_STATUS"] = 0;
           values[valuesById[1] = "AVAILABLE"] = 1;
           values[valuesById[2] = "QUOTA_EXCEED_LIMIT"] = 2;
           return values;
-        }();
+        })();
         return BotModelMetadata;
-      }();
-      proto2.BotPluginMetadata = function() {
+      })();
+      proto2.BotPluginMetadata = (function() {
         function BotPluginMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -12465,24 +12465,24 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BotPluginMetadata";
         };
-        BotPluginMetadata.PluginType = function() {
+        BotPluginMetadata.PluginType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN_PLUGIN"] = 0;
           values[valuesById[1] = "REELS"] = 1;
           values[valuesById[2] = "SEARCH"] = 2;
           return values;
-        }();
-        BotPluginMetadata.SearchProvider = function() {
+        })();
+        BotPluginMetadata.SearchProvider = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN"] = 0;
           values[valuesById[1] = "BING"] = 1;
           values[valuesById[2] = "GOOGLE"] = 2;
           values[valuesById[3] = "SUPPORT"] = 3;
           return values;
-        }();
+        })();
         return BotPluginMetadata;
-      }();
-      proto2.BotProgressIndicatorMetadata = function() {
+      })();
+      proto2.BotProgressIndicatorMetadata = (function() {
         function BotProgressIndicatorMetadata(p) {
           this.stepsMetadata = [];
           if (p) {
@@ -12623,7 +12623,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BotProgressIndicatorMetadata";
         };
-        BotProgressIndicatorMetadata.BotPlanningStepMetadata = function() {
+        BotProgressIndicatorMetadata.BotPlanningStepMetadata = (function() {
           function BotPlanningStepMetadata(p) {
             this.sourcesMetadata = [];
             this.sections = [];
@@ -12861,7 +12861,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.BotProgressIndicatorMetadata.BotPlanningStepMetadata";
           };
-          BotPlanningStepMetadata.BotPlanningSearchSourceMetadata = function() {
+          BotPlanningStepMetadata.BotPlanningSearchSourceMetadata = (function() {
             function BotPlanningSearchSourceMetadata(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -13021,8 +13021,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.BotProgressIndicatorMetadata.BotPlanningStepMetadata.BotPlanningSearchSourceMetadata";
             };
             return BotPlanningSearchSourceMetadata;
-          }();
-          BotPlanningStepMetadata.BotPlanningSearchSourcesMetadata = function() {
+          })();
+          BotPlanningStepMetadata.BotPlanningSearchSourcesMetadata = (function() {
             function BotPlanningSearchSourcesMetadata(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -13162,17 +13162,17 @@ var init_WAProto = __esm({
               }
               return typeUrlPrefix + "/proto.BotProgressIndicatorMetadata.BotPlanningStepMetadata.BotPlanningSearchSourcesMetadata";
             };
-            BotPlanningSearchSourcesMetadata.BotPlanningSearchSourceProvider = function() {
+            BotPlanningSearchSourcesMetadata.BotPlanningSearchSourceProvider = (function() {
               const valuesById = {}, values = Object.create(valuesById);
               values[valuesById[0] = "UNKNOWN"] = 0;
               values[valuesById[1] = "OTHER"] = 1;
               values[valuesById[2] = "GOOGLE"] = 2;
               values[valuesById[3] = "BING"] = 3;
               return values;
-            }();
+            })();
             return BotPlanningSearchSourcesMetadata;
-          }();
-          BotPlanningStepMetadata.BotPlanningStepSectionMetadata = function() {
+          })();
+          BotPlanningStepMetadata.BotPlanningStepSectionMetadata = (function() {
             function BotPlanningStepSectionMetadata(p) {
               this.sourcesMetadata = [];
               if (p) {
@@ -13304,28 +13304,28 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.BotProgressIndicatorMetadata.BotPlanningStepMetadata.BotPlanningStepSectionMetadata";
             };
             return BotPlanningStepSectionMetadata;
-          }();
-          BotPlanningStepMetadata.BotSearchSourceProvider = function() {
+          })();
+          BotPlanningStepMetadata.BotSearchSourceProvider = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN_PROVIDER"] = 0;
             values[valuesById[1] = "OTHER"] = 1;
             values[valuesById[2] = "GOOGLE"] = 2;
             values[valuesById[3] = "BING"] = 3;
             return values;
-          }();
-          BotPlanningStepMetadata.PlanningStepStatus = function() {
+          })();
+          BotPlanningStepMetadata.PlanningStepStatus = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "PLANNED"] = 1;
             values[valuesById[2] = "EXECUTING"] = 2;
             values[valuesById[3] = "FINISHED"] = 3;
             return values;
-          }();
+          })();
           return BotPlanningStepMetadata;
-        }();
+        })();
         return BotProgressIndicatorMetadata;
-      }();
-      proto2.BotPromotionMessageMetadata = function() {
+      })();
+      proto2.BotPromotionMessageMetadata = (function() {
         function BotPromotionMessageMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -13442,16 +13442,16 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BotPromotionMessageMetadata";
         };
-        BotPromotionMessageMetadata.BotPromotionType = function() {
+        BotPromotionMessageMetadata.BotPromotionType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN_TYPE"] = 0;
           values[valuesById[1] = "C50"] = 1;
           values[valuesById[2] = "SURVEY_PLATFORM"] = 2;
           return values;
-        }();
+        })();
         return BotPromotionMessageMetadata;
-      }();
-      proto2.BotPromptSuggestion = function() {
+      })();
+      proto2.BotPromptSuggestion = (function() {
         function BotPromptSuggestion(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -13552,8 +13552,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotPromptSuggestion";
         };
         return BotPromptSuggestion;
-      }();
-      proto2.BotPromptSuggestions = function() {
+      })();
+      proto2.BotPromptSuggestions = (function() {
         function BotPromptSuggestions(p) {
           this.suggestions = [];
           if (p) {
@@ -13646,8 +13646,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotPromptSuggestions";
         };
         return BotPromptSuggestions;
-      }();
-      proto2.BotPttPromptMetadata = function() {
+      })();
+      proto2.BotPttPromptMetadata = (function() {
         function BotPttPromptMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -13729,8 +13729,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotPttPromptMetadata";
         };
         return BotPttPromptMetadata;
-      }();
-      proto2.BotQuotaMetadata = function() {
+      })();
+      proto2.BotQuotaMetadata = (function() {
         function BotQuotaMetadata(p) {
           this.botFeatureQuotaMetadata = [];
           if (p) {
@@ -13822,7 +13822,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BotQuotaMetadata";
         };
-        BotQuotaMetadata.BotFeatureQuotaMetadata = function() {
+        BotQuotaMetadata.BotFeatureQuotaMetadata = (function() {
           function BotFeatureQuotaMetadata(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -13964,17 +13964,17 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.BotQuotaMetadata.BotFeatureQuotaMetadata";
           };
-          BotFeatureQuotaMetadata.BotFeatureType = function() {
+          BotFeatureQuotaMetadata.BotFeatureType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN_FEATURE"] = 0;
             values[valuesById[1] = "REASONING_FEATURE"] = 1;
             return values;
-          }();
+          })();
           return BotFeatureQuotaMetadata;
-        }();
+        })();
         return BotQuotaMetadata;
-      }();
-      proto2.BotReminderMetadata = function() {
+      })();
+      proto2.BotReminderMetadata = (function() {
         function BotReminderMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -14189,15 +14189,15 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BotReminderMetadata";
         };
-        BotReminderMetadata.ReminderAction = function() {
+        BotReminderMetadata.ReminderAction = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[1] = "NOTIFY"] = 1;
           values[valuesById[2] = "CREATE"] = 2;
           values[valuesById[3] = "DELETE"] = 3;
           values[valuesById[4] = "UPDATE"] = 4;
           return values;
-        }();
-        BotReminderMetadata.ReminderFrequency = function() {
+        })();
+        BotReminderMetadata.ReminderFrequency = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[1] = "ONCE"] = 1;
           values[valuesById[2] = "DAILY"] = 2;
@@ -14205,10 +14205,10 @@ var init_WAProto = __esm({
           values[valuesById[4] = "BIWEEKLY"] = 4;
           values[valuesById[5] = "MONTHLY"] = 5;
           return values;
-        }();
+        })();
         return BotReminderMetadata;
-      }();
-      proto2.BotRenderingConfigMetadata = function() {
+      })();
+      proto2.BotRenderingConfigMetadata = (function() {
         function BotRenderingConfigMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -14309,8 +14309,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotRenderingConfigMetadata";
         };
         return BotRenderingConfigMetadata;
-      }();
-      proto2.BotRenderingMetadata = function() {
+      })();
+      proto2.BotRenderingMetadata = (function() {
         function BotRenderingMetadata(p) {
           this.keywords = [];
           if (p) {
@@ -14402,7 +14402,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BotRenderingMetadata";
         };
-        BotRenderingMetadata.Keyword = function() {
+        BotRenderingMetadata.Keyword = (function() {
           function Keyword(p) {
             this.associatedPrompts = [];
             if (p) {
@@ -14513,10 +14513,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.BotRenderingMetadata.Keyword";
           };
           return Keyword;
-        }();
+        })();
         return BotRenderingMetadata;
-      }();
-      proto2.BotResolvedToolCallMetadata = function() {
+      })();
+      proto2.BotResolvedToolCallMetadata = (function() {
         function BotResolvedToolCallMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -14617,8 +14617,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotResolvedToolCallMetadata";
         };
         return BotResolvedToolCallMetadata;
-      }();
-      proto2.BotSessionMetadata = function() {
+      })();
+      proto2.BotSessionMetadata = (function() {
         function BotSessionMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -14756,8 +14756,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotSessionMetadata";
         };
         return BotSessionMetadata;
-      }();
-      proto2.BotSessionSource = function() {
+      })();
+      proto2.BotSessionSource = (function() {
         const valuesById = {}, values = Object.create(valuesById);
         values[valuesById[0] = "NONE"] = 0;
         values[valuesById[1] = "NULL_STATE"] = 1;
@@ -14768,8 +14768,8 @@ var init_WAProto = __esm({
         values[valuesById[6] = "VOICE"] = 6;
         values[valuesById[7] = "AI_HOME_SESSION"] = 7;
         return values;
-      }();
-      proto2.BotSignatureVerificationMetadata = function() {
+      })();
+      proto2.BotSignatureVerificationMetadata = (function() {
         function BotSignatureVerificationMetadata(p) {
           this.proofs = [];
           if (p) {
@@ -14862,8 +14862,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotSignatureVerificationMetadata";
         };
         return BotSignatureVerificationMetadata;
-      }();
-      proto2.BotSignatureVerificationUseCaseProof = function() {
+      })();
+      proto2.BotSignatureVerificationUseCaseProof = (function() {
         function BotSignatureVerificationUseCaseProof(p) {
           this.certificateChain = [];
           if (p) {
@@ -15065,15 +15065,15 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BotSignatureVerificationUseCaseProof";
         };
-        BotSignatureVerificationUseCaseProof.BotSignatureUseCase = function() {
+        BotSignatureVerificationUseCaseProof.BotSignatureUseCase = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNSPECIFIED"] = 0;
           values[valuesById[1] = "WA_BOT_MSG"] = 1;
           values[valuesById[2] = "WA_TEE_BOT_MSG"] = 2;
           values[valuesById[3] = "P2P_PILLS"] = 3;
           return values;
-        }();
-        BotSignatureVerificationUseCaseProof.CertificateSKI = function() {
+        })();
+        BotSignatureVerificationUseCaseProof.CertificateSKI = (function() {
           function CertificateSKI(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -15177,10 +15177,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.BotSignatureVerificationUseCaseProof.CertificateSKI";
           };
           return CertificateSKI;
-        }();
+        })();
         return BotSignatureVerificationUseCaseProof;
-      }();
-      proto2.BotSourcesMetadata = function() {
+      })();
+      proto2.BotSourcesMetadata = (function() {
         function BotSourcesMetadata(p) {
           this.sources = [];
           if (p) {
@@ -15272,7 +15272,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BotSourcesMetadata";
         };
-        BotSourcesMetadata.BotSourceItem = function() {
+        BotSourcesMetadata.BotSourceItem = (function() {
           function BotSourceItem(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -15492,7 +15492,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.BotSourcesMetadata.BotSourceItem";
           };
-          BotSourceItem.SourceProvider = function() {
+          BotSourceItem.SourceProvider = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "BING"] = 1;
@@ -15500,12 +15500,12 @@ var init_WAProto = __esm({
             values[valuesById[3] = "SUPPORT"] = 3;
             values[valuesById[4] = "OTHER"] = 4;
             return values;
-          }();
+          })();
           return BotSourceItem;
-        }();
+        })();
         return BotSourcesMetadata;
-      }();
-      proto2.BotSuggestedPromptMetadata = function() {
+      })();
+      proto2.BotSuggestedPromptMetadata = (function() {
         function BotSuggestedPromptMetadata(p) {
           this.suggestedPrompts = [];
           if (p) {
@@ -15656,8 +15656,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotSuggestedPromptMetadata";
         };
         return BotSuggestedPromptMetadata;
-      }();
-      proto2.BotUnifiedResponseMutation = function() {
+      })();
+      proto2.BotUnifiedResponseMutation = (function() {
         function BotUnifiedResponseMutation(p) {
           this.mediaDetailsMetadataList = [];
           if (p) {
@@ -15771,7 +15771,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BotUnifiedResponseMutation";
         };
-        BotUnifiedResponseMutation.MediaDetailsMetadata = function() {
+        BotUnifiedResponseMutation.MediaDetailsMetadata = (function() {
           function MediaDetailsMetadata(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -15895,8 +15895,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.BotUnifiedResponseMutation.MediaDetailsMetadata";
           };
           return MediaDetailsMetadata;
-        }();
-        BotUnifiedResponseMutation.SideBySideMetadata = function() {
+        })();
+        BotUnifiedResponseMutation.SideBySideMetadata = (function() {
           function SideBySideMetadata(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -15997,10 +15997,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.BotUnifiedResponseMutation.SideBySideMetadata";
           };
           return SideBySideMetadata;
-        }();
+        })();
         return BotUnifiedResponseMutation;
-      }();
-      proto2.CallLogRecord = function() {
+      })();
+      proto2.CallLogRecord = (function() {
         function CallLogRecord(p) {
           this.participants = [];
           if (p) {
@@ -16466,7 +16466,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.CallLogRecord";
         };
-        CallLogRecord.CallResult = function() {
+        CallLogRecord.CallResult = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "CONNECTED"] = 0;
           values[valuesById[1] = "REJECTED"] = 1;
@@ -16480,15 +16480,15 @@ var init_WAProto = __esm({
           values[valuesById[9] = "ABANDONED"] = 9;
           values[valuesById[10] = "ONGOING"] = 10;
           return values;
-        }();
-        CallLogRecord.CallType = function() {
+        })();
+        CallLogRecord.CallType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "REGULAR"] = 0;
           values[valuesById[1] = "SCHEDULED_CALL"] = 1;
           values[valuesById[2] = "VOICE_CHAT"] = 2;
           return values;
-        }();
-        CallLogRecord.ParticipantInfo = function() {
+        })();
+        CallLogRecord.ParticipantInfo = (function() {
           function ParticipantInfo(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -16659,16 +16659,16 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.CallLogRecord.ParticipantInfo";
           };
           return ParticipantInfo;
-        }();
-        CallLogRecord.SilenceReason = function() {
+        })();
+        CallLogRecord.SilenceReason = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "NONE"] = 0;
           values[valuesById[1] = "SCHEDULED"] = 1;
           values[valuesById[2] = "PRIVACY"] = 2;
           values[valuesById[3] = "LIGHTWEIGHT"] = 3;
           return values;
-        }();
-        CallLogRecord.GuestInfo = function() {
+        })();
+        CallLogRecord.GuestInfo = (function() {
           function GuestInfo(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -16750,10 +16750,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.CallLogRecord.GuestInfo";
           };
           return GuestInfo;
-        }();
+        })();
         return CallLogRecord;
-      }();
-      proto2.CertChain = function() {
+      })();
+      proto2.CertChain = (function() {
         function CertChain(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -16857,7 +16857,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.CertChain";
         };
-        CertChain.NoiseCertificate = function() {
+        CertChain.NoiseCertificate = (function() {
           function NoiseCertificate(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -16963,7 +16963,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.CertChain.NoiseCertificate";
           };
-          NoiseCertificate.Details = function() {
+          NoiseCertificate.Details = (function() {
             function Details(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -17144,12 +17144,12 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.CertChain.NoiseCertificate.Details";
             };
             return Details;
-          }();
+          })();
           return NoiseCertificate;
-        }();
+        })();
         return CertChain;
-      }();
-      proto2.ChatLockSettings = function() {
+      })();
+      proto2.ChatLockSettings = (function() {
         function ChatLockSettings(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -17252,8 +17252,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.ChatLockSettings";
         };
         return ChatLockSettings;
-      }();
-      proto2.ChatRowOpaqueData = function() {
+      })();
+      proto2.ChatRowOpaqueData = (function() {
         function ChatRowOpaqueData(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -17336,7 +17336,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.ChatRowOpaqueData";
         };
-        ChatRowOpaqueData.DraftMessage = function() {
+        ChatRowOpaqueData.DraftMessage = (function() {
           function DraftMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -17507,7 +17507,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.ChatRowOpaqueData.DraftMessage";
           };
-          DraftMessage.CtwaContextData = function() {
+          DraftMessage.CtwaContextData = (function() {
             function CtwaContextData(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -17817,16 +17817,16 @@ var init_WAProto = __esm({
               }
               return typeUrlPrefix + "/proto.ChatRowOpaqueData.DraftMessage.CtwaContextData";
             };
-            CtwaContextData.ContextInfoExternalAdReplyInfoMediaType = function() {
+            CtwaContextData.ContextInfoExternalAdReplyInfoMediaType = (function() {
               const valuesById = {}, values = Object.create(valuesById);
               values[valuesById[0] = "NONE"] = 0;
               values[valuesById[1] = "IMAGE"] = 1;
               values[valuesById[2] = "VIDEO"] = 2;
               return values;
-            }();
+            })();
             return CtwaContextData;
-          }();
-          DraftMessage.CtwaContextLinkData = function() {
+          })();
+          DraftMessage.CtwaContextLinkData = (function() {
             function CtwaContextLinkData(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -17965,12 +17965,12 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.ChatRowOpaqueData.DraftMessage.CtwaContextLinkData";
             };
             return CtwaContextLinkData;
-          }();
+          })();
           return DraftMessage;
-        }();
+        })();
         return ChatRowOpaqueData;
-      }();
-      proto2.Citation = function() {
+      })();
+      proto2.Citation = (function() {
         function Citation(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -18090,8 +18090,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.Citation";
         };
         return Citation;
-      }();
-      proto2.ClientPairingProps = function() {
+      })();
+      proto2.ClientPairingProps = (function() {
         function ClientPairingProps(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -18331,8 +18331,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.ClientPairingProps";
         };
         return ClientPairingProps;
-      }();
-      proto2.ClientPayload = function() {
+      })();
+      proto2.ClientPayload = (function() {
         function ClientPayload(p) {
           this.shards = [];
           this.pairedPeripherals = [];
@@ -19364,13 +19364,13 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.ClientPayload";
         };
-        ClientPayload.AccountType = function() {
+        ClientPayload.AccountType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "DEFAULT"] = 0;
           values[valuesById[1] = "GUEST"] = 1;
           return values;
-        }();
-        ClientPayload.ConnectReason = function() {
+        })();
+        ClientPayload.ConnectReason = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "PUSH"] = 0;
           values[valuesById[1] = "USER_ACTIVATED"] = 1;
@@ -19380,8 +19380,8 @@ var init_WAProto = __esm({
           values[valuesById[5] = "PING_RECONNECT"] = 5;
           values[valuesById[6] = "UNKNOWN"] = 6;
           return values;
-        }();
-        ClientPayload.ConnectType = function() {
+        })();
+        ClientPayload.ConnectType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "CELLULAR_UNKNOWN"] = 0;
           values[valuesById[1] = "WIFI_UNKNOWN"] = 1;
@@ -19399,8 +19399,8 @@ var init_WAProto = __esm({
           values[valuesById[111] = "CELLULAR_LTE"] = 111;
           values[valuesById[112] = "CELLULAR_HSPAP"] = 112;
           return values;
-        }();
-        ClientPayload.DNSSource = function() {
+        })();
+        ClientPayload.DNSSource = (function() {
           function DNSSource(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -19537,7 +19537,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.ClientPayload.DNSSource";
           };
-          DNSSource.DNSResolutionMethod = function() {
+          DNSSource.DNSResolutionMethod = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "SYSTEM"] = 0;
             values[valuesById[1] = "GOOGLE"] = 1;
@@ -19548,10 +19548,10 @@ var init_WAProto = __esm({
             values[valuesById[6] = "MNS_SECONDARY"] = 6;
             values[valuesById[7] = "SOCKS_PROXY"] = 7;
             return values;
-          }();
+          })();
           return DNSSource;
-        }();
-        ClientPayload.DevicePairingRegistrationData = function() {
+        })();
+        ClientPayload.DevicePairingRegistrationData = (function() {
           function DevicePairingRegistrationData(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -19790,15 +19790,15 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.ClientPayload.DevicePairingRegistrationData";
           };
           return DevicePairingRegistrationData;
-        }();
-        ClientPayload.IOSAppExtension = function() {
+        })();
+        ClientPayload.IOSAppExtension = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "SHARE_EXTENSION"] = 0;
           values[valuesById[1] = "SERVICE_EXTENSION"] = 1;
           values[valuesById[2] = "INTENTS_EXTENSION"] = 2;
           return values;
-        }();
-        ClientPayload.InteropData = function() {
+        })();
+        ClientPayload.InteropData = (function() {
           function InteropData(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -19931,8 +19931,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.ClientPayload.InteropData";
           };
           return InteropData;
-        }();
-        ClientPayload.Product = function() {
+        })();
+        ClientPayload.Product = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "WHATSAPP"] = 0;
           values[valuesById[1] = "MESSENGER"] = 1;
@@ -19940,14 +19940,14 @@ var init_WAProto = __esm({
           values[valuesById[3] = "INTEROP_MSGR"] = 3;
           values[valuesById[4] = "WHATSAPP_LID"] = 4;
           return values;
-        }();
-        ClientPayload.TrafficAnonymization = function() {
+        })();
+        ClientPayload.TrafficAnonymization = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "OFF"] = 0;
           values[valuesById[1] = "STANDARD"] = 1;
           return values;
-        }();
-        ClientPayload.UserAgent = function() {
+        })();
+        ClientPayload.UserAgent = (function() {
           function UserAgent(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -20558,7 +20558,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.ClientPayload.UserAgent";
           };
-          UserAgent.AppVersion = function() {
+          UserAgent.AppVersion = (function() {
             function AppVersion(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -20716,8 +20716,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.ClientPayload.UserAgent.AppVersion";
             };
             return AppVersion;
-          }();
-          UserAgent.DeviceType = function() {
+          })();
+          UserAgent.DeviceType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "PHONE"] = 0;
             values[valuesById[1] = "TABLET"] = 1;
@@ -20725,16 +20725,16 @@ var init_WAProto = __esm({
             values[valuesById[3] = "WEARABLE"] = 3;
             values[valuesById[4] = "VR"] = 4;
             return values;
-          }();
-          UserAgent.DistributionChannel = function() {
+          })();
+          UserAgent.DistributionChannel = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "APPSTORE"] = 0;
             values[valuesById[1] = "WEBSITE"] = 1;
             values[valuesById[2] = "TESTFLIGHT"] = 2;
             values[valuesById[3] = "INTERNAL"] = 3;
             return values;
-          }();
-          UserAgent.Platform = function() {
+          })();
+          UserAgent.Platform = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "ANDROID"] = 0;
             values[valuesById[1] = "IOS"] = 1;
@@ -20775,18 +20775,18 @@ var init_WAProto = __esm({
             values[valuesById[36] = "BLUE_VR"] = 36;
             values[valuesById[37] = "AR_WRIST"] = 37;
             return values;
-          }();
-          UserAgent.ReleaseChannel = function() {
+          })();
+          UserAgent.ReleaseChannel = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "RELEASE"] = 0;
             values[valuesById[1] = "BETA"] = 1;
             values[valuesById[2] = "ALPHA"] = 2;
             values[valuesById[3] = "DEBUG"] = 3;
             return values;
-          }();
+          })();
           return UserAgent;
-        }();
-        ClientPayload.WebInfo = function() {
+        })();
+        ClientPayload.WebInfo = (function() {
           function WebInfo(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -20993,7 +20993,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.ClientPayload.WebInfo";
           };
-          WebInfo.WebSubPlatform = function() {
+          WebInfo.WebSubPlatform = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "WEB_BROWSER"] = 0;
             values[valuesById[1] = "APP_STORE"] = 1;
@@ -21002,8 +21002,8 @@ var init_WAProto = __esm({
             values[valuesById[4] = "WIN32"] = 4;
             values[valuesById[5] = "WIN_HYBRID"] = 5;
             return values;
-          }();
-          WebInfo.WebdPayload = function() {
+          })();
+          WebInfo.WebdPayload = (function() {
             function WebdPayload(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -21278,10 +21278,10 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.ClientPayload.WebInfo.WebdPayload";
             };
             return WebdPayload;
-          }();
+          })();
           return WebInfo;
-        }();
-        ClientPayload.IntegrationAttestation = function() {
+        })();
+        ClientPayload.IntegrationAttestation = (function() {
           function IntegrationAttestation(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -21382,10 +21382,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.ClientPayload.IntegrationAttestation";
           };
           return IntegrationAttestation;
-        }();
+        })();
         return ClientPayload;
-      }();
-      proto2.CollectionName = function() {
+      })();
+      proto2.CollectionName = (function() {
         const valuesById = {}, values = Object.create(valuesById);
         values[valuesById[0] = "COLLECTION_NAME_UNKNOWN"] = 0;
         values[valuesById[1] = "REGULAR"] = 1;
@@ -21394,8 +21394,8 @@ var init_WAProto = __esm({
         values[valuesById[4] = "CRITICAL_BLOCK"] = 4;
         values[valuesById[5] = "CRITICAL_UNBLOCK_LOW"] = 5;
         return values;
-      }();
-      proto2.CommentMetadata = function() {
+      })();
+      proto2.CommentMetadata = (function() {
         function CommentMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -21498,8 +21498,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.CommentMetadata";
         };
         return CommentMetadata;
-      }();
-      proto2.CompanionCommitment = function() {
+      })();
+      proto2.CompanionCommitment = (function() {
         function CompanionCommitment(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -21584,8 +21584,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.CompanionCommitment";
         };
         return CompanionCommitment;
-      }();
-      proto2.CompanionEphemeralIdentity = function() {
+      })();
+      proto2.CompanionEphemeralIdentity = (function() {
         function CompanionEphemeralIdentity(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -21813,8 +21813,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.CompanionEphemeralIdentity";
         };
         return CompanionEphemeralIdentity;
-      }();
-      proto2.Config = function() {
+      })();
+      proto2.Config = (function() {
         function Config(p) {
           this.field = {};
           if (p) {
@@ -21951,8 +21951,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.Config";
         };
         return Config;
-      }();
-      proto2.ContextInfo = function() {
+      })();
+      proto2.ContextInfo = (function() {
         function ContextInfo(p) {
           this.mentionedJid = [];
           this.groupMentions = [];
@@ -23612,7 +23612,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.ContextInfo";
         };
-        ContextInfo.AdReplyInfo = function() {
+        ContextInfo.AdReplyInfo = (function() {
           function AdReplyInfo(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -23770,16 +23770,16 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.ContextInfo.AdReplyInfo";
           };
-          AdReplyInfo.MediaType = function() {
+          AdReplyInfo.MediaType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "NONE"] = 0;
             values[valuesById[1] = "IMAGE"] = 1;
             values[valuesById[2] = "VIDEO"] = 2;
             return values;
-          }();
+          })();
           return AdReplyInfo;
-        }();
-        ContextInfo.BusinessInteractionPills = function() {
+        })();
+        ContextInfo.BusinessInteractionPills = (function() {
           function BusinessInteractionPills(p) {
             this.pills = [];
             if (p) {
@@ -24003,7 +24003,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.ContextInfo.BusinessInteractionPills";
           };
-          BusinessInteractionPills.EntryPoint = function() {
+          BusinessInteractionPills.EntryPoint = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "ENTRY_POINT_UNKNOWN"] = 0;
             values[valuesById[1] = "P2P_LINK_SHARE"] = 1;
@@ -24012,8 +24012,8 @@ var init_WAProto = __esm({
             values[valuesById[4] = "STATUS"] = 4;
             values[valuesById[5] = "IN_THREAD_CONTEXT_CARD"] = 5;
             return values;
-          }();
-          BusinessInteractionPills.Pill = function() {
+          })();
+          BusinessInteractionPills.Pill = (function() {
             function Pill(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -24171,8 +24171,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.ContextInfo.BusinessInteractionPills.Pill";
             };
             return Pill;
-          }();
-          BusinessInteractionPills.PillType = function() {
+          })();
+          BusinessInteractionPills.PillType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "VIEW_BUSINESS"] = 1;
@@ -24188,8 +24188,8 @@ var init_WAProto = __esm({
             values[valuesById[11] = "SHOP"] = 11;
             values[valuesById[12] = "ORDER"] = 12;
             return values;
-          }();
-          BusinessInteractionPills.SignedPayload = function() {
+          })();
+          BusinessInteractionPills.SignedPayload = (function() {
             function SignedPayload(p) {
               this.pills = [];
               if (p) {
@@ -24302,8 +24302,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.ContextInfo.BusinessInteractionPills.SignedPayload";
             };
             return SignedPayload;
-          }();
-          BusinessInteractionPills.UnauthenticatedBusinessMetadata = function() {
+          })();
+          BusinessInteractionPills.UnauthenticatedBusinessMetadata = (function() {
             function UnauthenticatedBusinessMetadata(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -24452,10 +24452,10 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.ContextInfo.BusinessInteractionPills.UnauthenticatedBusinessMetadata";
             };
             return UnauthenticatedBusinessMetadata;
-          }();
+          })();
           return BusinessInteractionPills;
-        }();
-        ContextInfo.BusinessMessageForwardInfo = function() {
+        })();
+        ContextInfo.BusinessMessageForwardInfo = (function() {
           function BusinessMessageForwardInfo(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -24537,15 +24537,15 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.ContextInfo.BusinessMessageForwardInfo";
           };
           return BusinessMessageForwardInfo;
-        }();
-        ContextInfo.CrossAppSource = function() {
+        })();
+        ContextInfo.CrossAppSource = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "CROSS_APP_SOURCE_UNKNOWN"] = 0;
           values[valuesById[1] = "CROSS_APP_SOURCE_INSTAGRAM"] = 1;
           values[valuesById[2] = "CROSS_APP_SOURCE_FACEBOOK"] = 2;
           return values;
-        }();
-        ContextInfo.DataSharingContext = function() {
+        })();
+        ContextInfo.DataSharingContext = (function() {
           function DataSharingContext(p) {
             this.parameters = [];
             if (p) {
@@ -24695,13 +24695,13 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.ContextInfo.DataSharingContext";
           };
-          DataSharingContext.DataSharingFlags = function() {
+          DataSharingContext.DataSharingFlags = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[1] = "SHOW_MM_DISCLOSURE_ON_CLICK"] = 1;
             values[valuesById[2] = "SHOW_MM_DISCLOSURE_ON_READ"] = 2;
             return values;
-          }();
-          DataSharingContext.Parameters = function() {
+          })();
+          DataSharingContext.Parameters = (function() {
             function Parameters(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -24871,10 +24871,10 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.ContextInfo.DataSharingContext.Parameters";
             };
             return Parameters;
-          }();
+          })();
           return DataSharingContext;
-        }();
-        ContextInfo.ExternalAdReplyInfo = function() {
+        })();
+        ContextInfo.ExternalAdReplyInfo = (function() {
           function ExternalAdReplyInfo(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -25758,22 +25758,22 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.ContextInfo.ExternalAdReplyInfo";
           };
-          ExternalAdReplyInfo.AdType = function() {
+          ExternalAdReplyInfo.AdType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "CTWA"] = 0;
             values[valuesById[1] = "CAWC"] = 1;
             return values;
-          }();
-          ExternalAdReplyInfo.MediaType = function() {
+          })();
+          ExternalAdReplyInfo.MediaType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "NONE"] = 0;
             values[valuesById[1] = "IMAGE"] = 1;
             values[valuesById[2] = "VIDEO"] = 2;
             return values;
-          }();
+          })();
           return ExternalAdReplyInfo;
-        }();
-        ContextInfo.FeatureEligibilities = function() {
+        })();
+        ContextInfo.FeatureEligibilities = (function() {
           function FeatureEligibilities(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -25931,8 +25931,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.ContextInfo.FeatureEligibilities";
           };
           return FeatureEligibilities;
-        }();
-        ContextInfo.ForwardOrigin = function() {
+        })();
+        ContextInfo.ForwardOrigin = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN"] = 0;
           values[valuesById[1] = "CHAT"] = 1;
@@ -25941,8 +25941,8 @@ var init_WAProto = __esm({
           values[valuesById[4] = "META_AI"] = 4;
           values[valuesById[5] = "UGC"] = 5;
           return values;
-        }();
-        ContextInfo.ForwardedNewsletterMessageInfo = function() {
+        })();
+        ContextInfo.ForwardedNewsletterMessageInfo = (function() {
           function ForwardedNewsletterMessageInfo(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -26135,16 +26135,16 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.ContextInfo.ForwardedNewsletterMessageInfo";
           };
-          ForwardedNewsletterMessageInfo.ContentType = function() {
+          ForwardedNewsletterMessageInfo.ContentType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[1] = "UPDATE"] = 1;
             values[valuesById[2] = "UPDATE_CARD"] = 2;
             values[valuesById[3] = "LINK_CARD"] = 3;
             return values;
-          }();
+          })();
           return ForwardedNewsletterMessageInfo;
-        }();
-        ContextInfo.PairedMediaType = function() {
+        })();
+        ContextInfo.PairedMediaType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "NOT_PAIRED_MEDIA"] = 0;
           values[valuesById[1] = "SD_VIDEO_PARENT"] = 1;
@@ -26156,8 +26156,8 @@ var init_WAProto = __esm({
           values[valuesById[7] = "HEVC_VIDEO_PARENT"] = 7;
           values[valuesById[8] = "HEVC_VIDEO_CHILD"] = 8;
           return values;
-        }();
-        ContextInfo.PartiallySelectedContent = function() {
+        })();
+        ContextInfo.PartiallySelectedContent = (function() {
           function PartiallySelectedContent(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -26239,8 +26239,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.ContextInfo.PartiallySelectedContent";
           };
           return PartiallySelectedContent;
-        }();
-        ContextInfo.QuestionReplyQuotedMessage = function() {
+        })();
+        ContextInfo.QuestionReplyQuotedMessage = (function() {
           function QuestionReplyQuotedMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -26364,14 +26364,14 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.ContextInfo.QuestionReplyQuotedMessage";
           };
           return QuestionReplyQuotedMessage;
-        }();
-        ContextInfo.QuotedType = function() {
+        })();
+        ContextInfo.QuotedType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "EXPLICIT"] = 0;
           values[valuesById[1] = "AUTO"] = 1;
           return values;
-        }();
-        ContextInfo.StatusAttributionType = function() {
+        })();
+        ContextInfo.StatusAttributionType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "NONE"] = 0;
           values[valuesById[1] = "RESHARED_FROM_MENTION"] = 1;
@@ -26379,8 +26379,8 @@ var init_WAProto = __esm({
           values[valuesById[3] = "RESHARED_FROM_POST_MANY_TIMES"] = 3;
           values[valuesById[4] = "FORWARDED_FROM_STATUS"] = 4;
           return values;
-        }();
-        ContextInfo.StatusAudienceMetadata = function() {
+        })();
+        ContextInfo.StatusAudienceMetadata = (function() {
           function StatusAudienceMetadata(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -26531,15 +26531,15 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.ContextInfo.StatusAudienceMetadata";
           };
-          StatusAudienceMetadata.AudienceType = function() {
+          StatusAudienceMetadata.AudienceType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "CLOSE_FRIENDS"] = 1;
             return values;
-          }();
+          })();
           return StatusAudienceMetadata;
-        }();
-        ContextInfo.StatusSourceType = function() {
+        })();
+        ContextInfo.StatusSourceType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "IMAGE"] = 0;
           values[valuesById[1] = "VIDEO"] = 1;
@@ -26548,8 +26548,8 @@ var init_WAProto = __esm({
           values[valuesById[4] = "TEXT"] = 4;
           values[valuesById[5] = "MUSIC_STANDALONE"] = 5;
           return values;
-        }();
-        ContextInfo.UTMInfo = function() {
+        })();
+        ContextInfo.UTMInfo = (function() {
           function UTMInfo(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -26650,8 +26650,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.ContextInfo.UTMInfo";
           };
           return UTMInfo;
-        }();
-        ContextInfo.InstagramThreadLink = function() {
+        })();
+        ContextInfo.InstagramThreadLink = (function() {
           function InstagramThreadLink(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -26733,10 +26733,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.ContextInfo.InstagramThreadLink";
           };
           return InstagramThreadLink;
-        }();
+        })();
         return ContextInfo;
-      }();
-      proto2.Conversation = function() {
+      })();
+      proto2.Conversation = (function() {
         function Conversation(p) {
           this.messages = [];
           this.participant = [];
@@ -28337,25 +28337,25 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.Conversation";
         };
-        Conversation.EndOfHistoryTransferType = function() {
+        Conversation.EndOfHistoryTransferType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "COMPLETE_BUT_MORE_MESSAGES_REMAIN_ON_PRIMARY"] = 0;
           values[valuesById[1] = "COMPLETE_AND_NO_MORE_MESSAGE_REMAIN_ON_PRIMARY"] = 1;
           values[valuesById[2] = "COMPLETE_ON_DEMAND_SYNC_BUT_MORE_MSG_REMAIN_ON_PRIMARY"] = 2;
           values[valuesById[3] = "COMPLETE_ON_DEMAND_SYNC_WITH_MORE_MSG_ON_PRIMARY_BUT_NO_ACCESS"] = 3;
           return values;
-        }();
-        Conversation.GroupAppealStatus = function() {
+        })();
+        Conversation.GroupAppealStatus = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "NO_APPEAL"] = 0;
           values[valuesById[1] = "APPEAL_IN_REVIEW"] = 1;
           values[valuesById[2] = "APPEAL_APPROVED"] = 2;
           values[valuesById[3] = "APPEAL_REJECTED"] = 3;
           return values;
-        }();
+        })();
         return Conversation;
-      }();
-      proto2.DeviceCapabilities = function() {
+      })();
+      proto2.DeviceCapabilities = (function() {
         function DeviceCapabilities(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -28783,7 +28783,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.DeviceCapabilities";
         };
-        DeviceCapabilities.AiThread = function() {
+        DeviceCapabilities.AiThread = (function() {
           function AiThread(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -28881,16 +28881,16 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.DeviceCapabilities.AiThread";
           };
-          AiThread.SupportLevel = function() {
+          AiThread.SupportLevel = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "NONE"] = 0;
             values[valuesById[1] = "INFRA"] = 1;
             values[valuesById[2] = "FULL"] = 2;
             return values;
-          }();
+          })();
           return AiThread;
-        }();
-        DeviceCapabilities.BusinessBroadcast = function() {
+        })();
+        DeviceCapabilities.BusinessBroadcast = (function() {
           function BusinessBroadcast(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -29067,15 +29067,15 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.DeviceCapabilities.BusinessBroadcast";
           };
           return BusinessBroadcast;
-        }();
-        DeviceCapabilities.ChatLockSupportLevel = function() {
+        })();
+        DeviceCapabilities.ChatLockSupportLevel = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "NONE"] = 0;
           values[valuesById[1] = "MINIMAL"] = 1;
           values[valuesById[2] = "FULL"] = 2;
           return values;
-        }();
-        DeviceCapabilities.LIDMigration = function() {
+        })();
+        DeviceCapabilities.LIDMigration = (function() {
           function LIDMigration(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -29167,15 +29167,15 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.DeviceCapabilities.LIDMigration";
           };
           return LIDMigration;
-        }();
-        DeviceCapabilities.MemberNameTagPrimarySupport = function() {
+        })();
+        DeviceCapabilities.MemberNameTagPrimarySupport = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "DISABLED"] = 0;
           values[valuesById[1] = "RECEIVER_ENABLED"] = 1;
           values[valuesById[2] = "SENDER_ENABLED"] = 2;
           return values;
-        }();
-        DeviceCapabilities.UserHasAvatar = function() {
+        })();
+        DeviceCapabilities.UserHasAvatar = (function() {
           function UserHasAvatar(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -29257,8 +29257,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.DeviceCapabilities.UserHasAvatar";
           };
           return UserHasAvatar;
-        }();
-        DeviceCapabilities.AiFbidMigration = function() {
+        })();
+        DeviceCapabilities.AiFbidMigration = (function() {
           function AiFbidMigration(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -29369,8 +29369,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.DeviceCapabilities.AiFbidMigration";
           };
           return AiFbidMigration;
-        }();
-        DeviceCapabilities.BizAiSettingsSync = function() {
+        })();
+        DeviceCapabilities.BizAiSettingsSync = (function() {
           function BizAiSettingsSync(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -29452,8 +29452,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.DeviceCapabilities.BizAiSettingsSync";
           };
           return BizAiSettingsSync;
-        }();
-        DeviceCapabilities.ContactRefresh = function() {
+        })();
+        DeviceCapabilities.ContactRefresh = (function() {
           function ContactRefresh(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -29535,8 +29535,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.DeviceCapabilities.ContactRefresh";
           };
           return ContactRefresh;
-        }();
-        DeviceCapabilities.ReverseHistorySync = function() {
+        })();
+        DeviceCapabilities.ReverseHistorySync = (function() {
           function ReverseHistorySync(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -29627,8 +29627,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.DeviceCapabilities.ReverseHistorySync";
           };
           return ReverseHistorySync;
-        }();
-        DeviceCapabilities.NewsletterChatsMigration = function() {
+        })();
+        DeviceCapabilities.NewsletterChatsMigration = (function() {
           function NewsletterChatsMigration(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -29758,8 +29758,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.DeviceCapabilities.NewsletterChatsMigration";
           };
           return NewsletterChatsMigration;
-        }();
-        DeviceCapabilities.HostWriteMutationSupport = function() {
+        })();
+        DeviceCapabilities.HostWriteMutationSupport = (function() {
           function HostWriteMutationSupport(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -29850,8 +29850,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.DeviceCapabilities.HostWriteMutationSupport";
           };
           return HostWriteMutationSupport;
-        }();
-        DeviceCapabilities.BizAiWebOnboarding = function() {
+        })();
+        DeviceCapabilities.BizAiWebOnboarding = (function() {
           function BizAiWebOnboarding(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -29933,8 +29933,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.DeviceCapabilities.BizAiWebOnboarding";
           };
           return BizAiWebOnboarding;
-        }();
-        DeviceCapabilities.PhoneNumberSharing = function() {
+        })();
+        DeviceCapabilities.PhoneNumberSharing = (function() {
           function PhoneNumberSharing(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -30016,8 +30016,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.DeviceCapabilities.PhoneNumberSharing";
           };
           return PhoneNumberSharing;
-        }();
-        DeviceCapabilities.RecentConversationsOnDemand = function() {
+        })();
+        DeviceCapabilities.RecentConversationsOnDemand = (function() {
           function RecentConversationsOnDemand(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -30099,8 +30099,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.DeviceCapabilities.RecentConversationsOnDemand";
           };
           return RecentConversationsOnDemand;
-        }();
-        DeviceCapabilities.AiMuseJarvisGzip = function() {
+        })();
+        DeviceCapabilities.AiMuseJarvisGzip = (function() {
           function AiMuseJarvisGzip(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -30182,10 +30182,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.DeviceCapabilities.AiMuseJarvisGzip";
           };
           return AiMuseJarvisGzip;
-        }();
+        })();
         return DeviceCapabilities;
-      }();
-      proto2.DeviceConsistencyCodeMessage = function() {
+      })();
+      proto2.DeviceConsistencyCodeMessage = (function() {
         function DeviceConsistencyCodeMessage(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -30289,8 +30289,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.DeviceConsistencyCodeMessage";
         };
         return DeviceConsistencyCodeMessage;
-      }();
-      proto2.DeviceListMetadata = function() {
+      })();
+      proto2.DeviceListMetadata = (function() {
         function DeviceListMetadata(p) {
           this.senderKeyIndexes = [];
           this.recipientKeyIndexes = [];
@@ -30597,8 +30597,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.DeviceListMetadata";
         };
         return DeviceListMetadata;
-      }();
-      proto2.DeviceProps = function() {
+      })();
+      proto2.DeviceProps = (function() {
         function DeviceProps(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -30883,7 +30883,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.DeviceProps";
         };
-        DeviceProps.AppVersion = function() {
+        DeviceProps.AppVersion = (function() {
           function AppVersion(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -31041,8 +31041,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.DeviceProps.AppVersion";
           };
           return AppVersion;
-        }();
-        DeviceProps.HistorySyncConfig = function() {
+        })();
+        DeviceProps.HistorySyncConfig = (function() {
           function HistorySyncConfig(p) {
             this.supportedBotChannelFbids = [];
             if (p) {
@@ -31647,8 +31647,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.DeviceProps.HistorySyncConfig";
           };
           return HistorySyncConfig;
-        }();
-        DeviceProps.PlatformType = function() {
+        })();
+        DeviceProps.PlatformType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN"] = 0;
           values[valuesById[1] = "CHROME"] = 1;
@@ -31676,10 +31676,10 @@ var init_WAProto = __esm({
           values[valuesById[23] = "CLOUD_API"] = 23;
           values[valuesById[24] = "SMARTGLASSES"] = 24;
           return values;
-        }();
+        })();
         return DeviceProps;
-      }();
-      proto2.DisappearingMode = function() {
+      })();
+      proto2.DisappearingMode = (function() {
         function DisappearingMode(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -31867,15 +31867,15 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.DisappearingMode";
         };
-        DisappearingMode.Initiator = function() {
+        DisappearingMode.Initiator = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "CHANGED_IN_CHAT"] = 0;
           values[valuesById[1] = "INITIATED_BY_ME"] = 1;
           values[valuesById[2] = "INITIATED_BY_OTHER"] = 2;
           values[valuesById[3] = "BIZ_UPGRADE_FB_HOSTING"] = 3;
           return values;
-        }();
-        DisappearingMode.Trigger = function() {
+        })();
+        DisappearingMode.Trigger = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN"] = 0;
           values[valuesById[1] = "CHAT_SETTING"] = 1;
@@ -31884,10 +31884,10 @@ var init_WAProto = __esm({
           values[valuesById[4] = "BIZ_SUPPORTS_FB_HOSTING"] = 4;
           values[valuesById[5] = "UNKNOWN_GROUPS"] = 5;
           return values;
-        }();
+        })();
         return DisappearingMode;
-      }();
-      proto2.EmbeddedContent = function() {
+      })();
+      proto2.EmbeddedContent = (function() {
         function EmbeddedContent(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -31988,8 +31988,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.EmbeddedContent";
         };
         return EmbeddedContent;
-      }();
-      proto2.EmbeddedMessage = function() {
+      })();
+      proto2.EmbeddedMessage = (function() {
         function EmbeddedMessage(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -32092,8 +32092,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.EmbeddedMessage";
         };
         return EmbeddedMessage;
-      }();
-      proto2.EmbeddedMusic = function() {
+      })();
+      proto2.EmbeddedMusic = (function() {
         function EmbeddedMusic(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -32464,8 +32464,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.EmbeddedMusic";
         };
         return EmbeddedMusic;
-      }();
-      proto2.EncryptedPairingRequest = function() {
+      })();
+      proto2.EncryptedPairingRequest = (function() {
         function EncryptedPairingRequest(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -32572,8 +32572,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.EncryptedPairingRequest";
         };
         return EncryptedPairingRequest;
-      }();
-      proto2.EphemeralSetting = function() {
+      })();
+      proto2.EphemeralSetting = (function() {
         function EphemeralSetting(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -32684,8 +32684,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.EphemeralSetting";
         };
         return EphemeralSetting;
-      }();
-      proto2.EventAdditionalMetadata = function() {
+      })();
+      proto2.EventAdditionalMetadata = (function() {
         function EventAdditionalMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -32767,8 +32767,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.EventAdditionalMetadata";
         };
         return EventAdditionalMetadata;
-      }();
-      proto2.EventResponse = function() {
+      })();
+      proto2.EventResponse = (function() {
         function EventResponse(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -32921,8 +32921,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.EventResponse";
         };
         return EventResponse;
-      }();
-      proto2.ExitCode = function() {
+      })();
+      proto2.ExitCode = (function() {
         function ExitCode(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -33033,8 +33033,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.ExitCode";
         };
         return ExitCode;
-      }();
-      proto2.ExternalBlobReference = function() {
+      })();
+      proto2.ExternalBlobReference = (function() {
         function ExternalBlobReference(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -33230,8 +33230,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.ExternalBlobReference";
         };
         return ExternalBlobReference;
-      }();
-      proto2.Field = function() {
+      })();
+      proto2.Field = (function() {
         function Field(p) {
           this.subfield = {};
           if (p) {
@@ -33425,8 +33425,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.Field";
         };
         return Field;
-      }();
-      proto2.ForwardedAIBotMessageInfo = function() {
+      })();
+      proto2.ForwardedAIBotMessageInfo = (function() {
         function ForwardedAIBotMessageInfo(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -33546,8 +33546,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.ForwardedAIBotMessageInfo";
         };
         return ForwardedAIBotMessageInfo;
-      }();
-      proto2.GlobalSettings = function() {
+      })();
+      proto2.GlobalSettings = (function() {
         function GlobalSettings(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -34045,8 +34045,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.GlobalSettings";
         };
         return GlobalSettings;
-      }();
-      proto2.GroupHistoryBundleInfo = function() {
+      })();
+      proto2.GroupHistoryBundleInfo = (function() {
         function GroupHistoryBundleInfo(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -34177,7 +34177,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.GroupHistoryBundleInfo";
         };
-        GroupHistoryBundleInfo.ProcessState = function() {
+        GroupHistoryBundleInfo.ProcessState = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "NOT_INJECTED"] = 0;
           values[valuesById[1] = "INJECTED"] = 1;
@@ -34186,10 +34186,10 @@ var init_WAProto = __esm({
           values[valuesById[4] = "INJECTION_FAILED_NO_RETRY"] = 4;
           values[valuesById[5] = "DEDUPED"] = 5;
           return values;
-        }();
+        })();
         return GroupHistoryBundleInfo;
-      }();
-      proto2.GroupHistoryIndividualMessageInfo = function() {
+      })();
+      proto2.GroupHistoryIndividualMessageInfo = (function() {
         function GroupHistoryIndividualMessageInfo(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -34292,8 +34292,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.GroupHistoryIndividualMessageInfo";
         };
         return GroupHistoryIndividualMessageInfo;
-      }();
-      proto2.GroupMention = function() {
+      })();
+      proto2.GroupMention = (function() {
         function GroupMention(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -34394,8 +34394,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.GroupMention";
         };
         return GroupMention;
-      }();
-      proto2.GroupParticipant = function() {
+      })();
+      proto2.GroupParticipant = (function() {
         function GroupParticipant(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -34530,16 +34530,16 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.GroupParticipant";
         };
-        GroupParticipant.Rank = function() {
+        GroupParticipant.Rank = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "REGULAR"] = 0;
           values[valuesById[1] = "ADMIN"] = 1;
           values[valuesById[2] = "SUPERADMIN"] = 2;
           return values;
-        }();
+        })();
         return GroupParticipant;
-      }();
-      proto2.GroupRootKeyShare = function() {
+      })();
+      proto2.GroupRootKeyShare = (function() {
         function GroupRootKeyShare(p) {
           this.keys = [];
           if (p) {
@@ -34632,8 +34632,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.GroupRootKeyShare";
         };
         return GroupRootKeyShare;
-      }();
-      proto2.GroupRootKeyShareEntry = function() {
+      })();
+      proto2.GroupRootKeyShareEntry = (function() {
         function GroupRootKeyShareEntry(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -34795,8 +34795,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.GroupRootKeyShareEntry";
         };
         return GroupRootKeyShareEntry;
-      }();
-      proto2.HandshakeMessage = function() {
+      })();
+      proto2.HandshakeMessage = (function() {
         function HandshakeMessage(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -34921,7 +34921,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.HandshakeMessage";
         };
-        HandshakeMessage.ClientFinish = function() {
+        HandshakeMessage.ClientFinish = (function() {
           function ClientFinish(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -35091,8 +35091,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.HandshakeMessage.ClientFinish";
           };
           return ClientFinish;
-        }();
-        HandshakeMessage.ClientHello = function() {
+        })();
+        HandshakeMessage.ClientHello = (function() {
           function ClientHello(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -35404,8 +35404,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.HandshakeMessage.ClientHello";
           };
           return ClientHello;
-        }();
-        HandshakeMessage.HandshakePqMode = function() {
+        })();
+        HandshakeMessage.HandshakePqMode = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "HANDSHAKE_PQ_MODE_UNKNOWN"] = 0;
           values[valuesById[1] = "XXKEM"] = 1;
@@ -35417,8 +35417,8 @@ var init_WAProto = __esm({
           values[valuesById[7] = "XXKEM_2"] = 7;
           values[valuesById[8] = "IKKEM_2"] = 8;
           return values;
-        }();
-        HandshakeMessage.ServerHello = function() {
+        })();
+        HandshakeMessage.ServerHello = (function() {
           function ServerHello(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -35613,10 +35613,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.HandshakeMessage.ServerHello";
           };
           return ServerHello;
-        }();
+        })();
         return HandshakeMessage;
-      }();
-      proto2.HatchMetadataSync = function() {
+      })();
+      proto2.HatchMetadataSync = (function() {
         function HatchMetadataSync(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -35749,8 +35749,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.HatchMetadataSync";
         };
         return HatchMetadataSync;
-      }();
-      proto2.HistorySync = function() {
+      })();
+      proto2.HistorySync = (function() {
         function HistorySync(p) {
           this.conversations = [];
           this.statusV3Messages = [];
@@ -36451,13 +36451,13 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.HistorySync";
         };
-        HistorySync.BotAIWaitListState = function() {
+        HistorySync.BotAIWaitListState = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "IN_WAITLIST"] = 0;
           values[valuesById[1] = "AI_AVAILABLE"] = 1;
           return values;
-        }();
-        HistorySync.HistorySyncType = function() {
+        })();
+        HistorySync.HistorySyncType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "INITIAL_BOOTSTRAP"] = 0;
           values[valuesById[1] = "INITIAL_STATUS_V3"] = 1;
@@ -36467,10 +36467,10 @@ var init_WAProto = __esm({
           values[valuesById[5] = "NON_BLOCKING_DATA"] = 5;
           values[valuesById[6] = "ON_DEMAND"] = 6;
           return values;
-        }();
+        })();
         return HistorySync;
-      }();
-      proto2.HistorySyncMsg = function() {
+      })();
+      proto2.HistorySyncMsg = (function() {
         function HistorySyncMsg(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -36583,8 +36583,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.HistorySyncMsg";
         };
         return HistorySyncMsg;
-      }();
-      proto2.HydratedTemplateButton = function() {
+      })();
+      proto2.HydratedTemplateButton = (function() {
         function HydratedTemplateButton(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -36720,7 +36720,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.HydratedTemplateButton";
         };
-        HydratedTemplateButton.HydratedCallButton = function() {
+        HydratedTemplateButton.HydratedCallButton = (function() {
           function HydratedCallButton(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -36821,8 +36821,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.HydratedTemplateButton.HydratedCallButton";
           };
           return HydratedCallButton;
-        }();
-        HydratedTemplateButton.HydratedQuickReplyButton = function() {
+        })();
+        HydratedTemplateButton.HydratedQuickReplyButton = (function() {
           function HydratedQuickReplyButton(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -36923,8 +36923,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.HydratedTemplateButton.HydratedQuickReplyButton";
           };
           return HydratedQuickReplyButton;
-        }();
-        HydratedTemplateButton.HydratedURLButton = function() {
+        })();
+        HydratedTemplateButton.HydratedURLButton = (function() {
           function HydratedURLButton(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -37098,18 +37098,18 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.HydratedTemplateButton.HydratedURLButton";
           };
-          HydratedURLButton.WebviewPresentationType = function() {
+          HydratedURLButton.WebviewPresentationType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[1] = "FULL"] = 1;
             values[valuesById[2] = "TALL"] = 2;
             values[valuesById[3] = "COMPACT"] = 3;
             return values;
-          }();
+          })();
           return HydratedURLButton;
-        }();
+        })();
         return HydratedTemplateButton;
-      }();
-      proto2.IdentityKeyPairStructure = function() {
+      })();
+      proto2.IdentityKeyPairStructure = (function() {
         function IdentityKeyPairStructure(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -37216,8 +37216,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.IdentityKeyPairStructure";
         };
         return IdentityKeyPairStructure;
-      }();
-      proto2.InThreadSurveyMetadata = function() {
+      })();
+      proto2.InThreadSurveyMetadata = (function() {
         function InThreadSurveyMetadata(p) {
           this.questions = [];
           this.privacyStatementParts = [];
@@ -37643,7 +37643,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.InThreadSurveyMetadata";
         };
-        InThreadSurveyMetadata.InThreadSurveyOption = function() {
+        InThreadSurveyMetadata.InThreadSurveyOption = (function() {
           function InThreadSurveyOption(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -37763,8 +37763,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.InThreadSurveyMetadata.InThreadSurveyOption";
           };
           return InThreadSurveyOption;
-        }();
-        InThreadSurveyMetadata.InThreadSurveyPrivacyStatementPart = function() {
+        })();
+        InThreadSurveyMetadata.InThreadSurveyPrivacyStatementPart = (function() {
           function InThreadSurveyPrivacyStatementPart(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -37865,8 +37865,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.InThreadSurveyMetadata.InThreadSurveyPrivacyStatementPart";
           };
           return InThreadSurveyPrivacyStatementPart;
-        }();
-        InThreadSurveyMetadata.InThreadSurveyQuestion = function() {
+        })();
+        InThreadSurveyMetadata.InThreadSurveyQuestion = (function() {
           function InThreadSurveyQuestion(p) {
             this.questionOptions = [];
             if (p) {
@@ -37998,10 +37998,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.InThreadSurveyMetadata.InThreadSurveyQuestion";
           };
           return InThreadSurveyQuestion;
-        }();
+        })();
         return InThreadSurveyMetadata;
-      }();
-      proto2.InlineContact = function() {
+      })();
+      proto2.InlineContact = (function() {
         function InlineContact(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -38159,8 +38159,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.InlineContact";
         };
         return InlineContact;
-      }();
-      proto2.InteractiveAnnotation = function() {
+      })();
+      proto2.InteractiveAnnotation = (function() {
         function InteractiveAnnotation(p) {
           this.polygonVertices = [];
           if (p) {
@@ -38420,16 +38420,16 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.InteractiveAnnotation";
         };
-        InteractiveAnnotation.StatusLinkType = function() {
+        InteractiveAnnotation.StatusLinkType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[1] = "RASTERIZED_LINK_PREVIEW"] = 1;
           values[valuesById[2] = "RASTERIZED_LINK_TRUNCATED"] = 2;
           values[valuesById[3] = "RASTERIZED_LINK_FULL_URL"] = 3;
           return values;
-        }();
+        })();
         return InteractiveAnnotation;
-      }();
-      proto2.InteractiveMessageAdditionalMetadata = function() {
+      })();
+      proto2.InteractiveMessageAdditionalMetadata = (function() {
         function InteractiveMessageAdditionalMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -38511,8 +38511,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.InteractiveMessageAdditionalMetadata";
         };
         return InteractiveMessageAdditionalMetadata;
-      }();
-      proto2.KeepInChat = function() {
+      })();
+      proto2.KeepInChat = (function() {
         function KeepInChat(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -38738,15 +38738,15 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.KeepInChat";
         };
         return KeepInChat;
-      }();
-      proto2.KeepType = function() {
+      })();
+      proto2.KeepType = (function() {
         const valuesById = {}, values = Object.create(valuesById);
         values[valuesById[0] = "UNKNOWN"] = 0;
         values[valuesById[1] = "KEEP_FOR_ALL"] = 1;
         values[valuesById[2] = "UNDO_KEEP_FOR_ALL"] = 2;
         return values;
-      }();
-      proto2.KeyExchangeMessage = function() {
+      })();
+      proto2.KeyExchangeMessage = (function() {
         function KeyExchangeMessage(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -38916,8 +38916,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.KeyExchangeMessage";
         };
         return KeyExchangeMessage;
-      }();
-      proto2.KeyId = function() {
+      })();
+      proto2.KeyId = (function() {
         function KeyId(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -39002,8 +39002,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.KeyId";
         };
         return KeyId;
-      }();
-      proto2.LIDMigrationMapping = function() {
+      })();
+      proto2.LIDMigrationMapping = (function() {
         function LIDMigrationMapping(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -39153,8 +39153,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.LIDMigrationMapping";
         };
         return LIDMigrationMapping;
-      }();
-      proto2.LIDMigrationMappingSyncMessage = function() {
+      })();
+      proto2.LIDMigrationMappingSyncMessage = (function() {
         function LIDMigrationMappingSyncMessage(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -39239,8 +39239,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.LIDMigrationMappingSyncMessage";
         };
         return LIDMigrationMappingSyncMessage;
-      }();
-      proto2.LIDMigrationMappingSyncPayload = function() {
+      })();
+      proto2.LIDMigrationMappingSyncPayload = (function() {
         function LIDMigrationMappingSyncPayload(p) {
           this.pnToLidMappings = [];
           if (p) {
@@ -39363,8 +39363,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.LIDMigrationMappingSyncPayload";
         };
         return LIDMigrationMappingSyncPayload;
-      }();
-      proto2.LegacyMessage = function() {
+      })();
+      proto2.LegacyMessage = (function() {
         function LegacyMessage(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -39469,8 +39469,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.LegacyMessage";
         };
         return LegacyMessage;
-      }();
-      proto2.LimitSharing = function() {
+      })();
+      proto2.LimitSharing = (function() {
         function LimitSharing(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -39639,17 +39639,17 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.LimitSharing";
         };
-        LimitSharing.TriggerType = function() {
+        LimitSharing.TriggerType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN"] = 0;
           values[valuesById[1] = "CHAT_SETTING"] = 1;
           values[valuesById[2] = "BIZ_SUPPORTS_FB_HOSTING"] = 2;
           values[valuesById[3] = "UNKNOWN_GROUP"] = 3;
           return values;
-        }();
+        })();
         return LimitSharing;
-      }();
-      proto2.LocalizedName = function() {
+      })();
+      proto2.LocalizedName = (function() {
         function LocalizedName(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -39769,8 +39769,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.LocalizedName";
         };
         return LocalizedName;
-      }();
-      proto2.Location = function() {
+      })();
+      proto2.Location = (function() {
         function Location(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -39890,8 +39890,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.Location";
         };
         return Location;
-      }();
-      proto2.MediaData = function() {
+      })();
+      proto2.MediaData = (function() {
         function MediaData(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -39973,8 +39973,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.MediaData";
         };
         return MediaData;
-      }();
-      proto2.MediaDomainInfo = function() {
+      })();
+      proto2.MediaDomainInfo = (function() {
         function MediaDomainInfo(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -40095,15 +40095,15 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.MediaDomainInfo";
         };
         return MediaDomainInfo;
-      }();
-      proto2.MediaKeyDomain = function() {
+      })();
+      proto2.MediaKeyDomain = (function() {
         const valuesById = {}, values = Object.create(valuesById);
         values[valuesById[0] = "MEDIA_KEY_DOMAIN_UNKNOWN"] = 0;
         values[valuesById[1] = "MEDIA_KEY_DOMAIN_E2EE"] = 1;
         values[valuesById[2] = "MEDIA_KEY_DOMAIN_NON_E2EE"] = 2;
         return values;
-      }();
-      proto2.MediaNotifyMessage = function() {
+      })();
+      proto2.MediaNotifyMessage = (function() {
         function MediaNotifyMessage(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -40236,8 +40236,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.MediaNotifyMessage";
         };
         return MediaNotifyMessage;
-      }();
-      proto2.MediaRetryNotification = function() {
+      })();
+      proto2.MediaRetryNotification = (function() {
         function MediaRetryNotification(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -40399,24 +40399,24 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.MediaRetryNotification";
         };
-        MediaRetryNotification.ResultType = function() {
+        MediaRetryNotification.ResultType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "GENERAL_ERROR"] = 0;
           values[valuesById[1] = "SUCCESS"] = 1;
           values[valuesById[2] = "NOT_FOUND"] = 2;
           values[valuesById[3] = "DECRYPTION_ERROR"] = 3;
           return values;
-        }();
+        })();
         return MediaRetryNotification;
-      }();
-      proto2.MediaVisibility = function() {
+      })();
+      proto2.MediaVisibility = (function() {
         const valuesById = {}, values = Object.create(valuesById);
         values[valuesById[0] = "DEFAULT"] = 0;
         values[valuesById[1] = "OFF"] = 1;
         values[valuesById[2] = "ON"] = 2;
         return values;
-      }();
-      proto2.MemberLabel = function() {
+      })();
+      proto2.MemberLabel = (function() {
         function MemberLabel(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -40546,8 +40546,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.MemberLabel";
         };
         return MemberLabel;
-      }();
-      proto2.Message = function() {
+      })();
+      proto2.Message = (function() {
         function Message(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -43169,7 +43169,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.Message";
         };
-        Message.AlbumMessage = function() {
+        Message.AlbumMessage = (function() {
           function AlbumMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -43310,8 +43310,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.AlbumMessage";
           };
           return AlbumMessage;
-        }();
-        Message.AppStateFatalExceptionNotification = function() {
+        })();
+        Message.AppStateFatalExceptionNotification = (function() {
           function AppStateFatalExceptionNotification(p) {
             this.collectionNames = [];
             if (p) {
@@ -43432,8 +43432,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.AppStateFatalExceptionNotification";
           };
           return AppStateFatalExceptionNotification;
-        }();
-        Message.AppStateSyncKey = function() {
+        })();
+        Message.AppStateSyncKey = (function() {
           function AppStateSyncKey(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -43538,8 +43538,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.AppStateSyncKey";
           };
           return AppStateSyncKey;
-        }();
-        Message.AppStateSyncKeyData = function() {
+        })();
+        Message.AppStateSyncKeyData = (function() {
           function AppStateSyncKeyData(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -43674,8 +43674,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.AppStateSyncKeyData";
           };
           return AppStateSyncKeyData;
-        }();
-        Message.AppStateSyncKeyFingerprint = function() {
+        })();
+        Message.AppStateSyncKeyFingerprint = (function() {
           function AppStateSyncKeyFingerprint(p) {
             this.deviceIndexes = [];
             if (p) {
@@ -43812,8 +43812,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.AppStateSyncKeyFingerprint";
           };
           return AppStateSyncKeyFingerprint;
-        }();
-        Message.AppStateSyncKeyId = function() {
+        })();
+        Message.AppStateSyncKeyId = (function() {
           function AppStateSyncKeyId(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -43898,8 +43898,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.AppStateSyncKeyId";
           };
           return AppStateSyncKeyId;
-        }();
-        Message.AppStateSyncKeyRequest = function() {
+        })();
+        Message.AppStateSyncKeyRequest = (function() {
           function AppStateSyncKeyRequest(p) {
             this.keyIds = [];
             if (p) {
@@ -43992,8 +43992,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.AppStateSyncKeyRequest";
           };
           return AppStateSyncKeyRequest;
-        }();
-        Message.AppStateSyncKeyShare = function() {
+        })();
+        Message.AppStateSyncKeyShare = (function() {
           function AppStateSyncKeyShare(p) {
             this.keys = [];
             if (p) {
@@ -44086,8 +44086,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.AppStateSyncKeyShare";
           };
           return AppStateSyncKeyShare;
-        }();
-        Message.AudioMessage = function() {
+        })();
+        Message.AudioMessage = (function() {
           function AudioMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -44491,8 +44491,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.AudioMessage";
           };
           return AudioMessage;
-        }();
-        Message.BCallMessage = function() {
+        })();
+        Message.BCallMessage = (function() {
           function BCallMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -44650,16 +44650,16 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.BCallMessage";
           };
-          BCallMessage.MediaType = function() {
+          BCallMessage.MediaType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "AUDIO"] = 1;
             values[valuesById[2] = "VIDEO"] = 2;
             return values;
-          }();
+          })();
           return BCallMessage;
-        }();
-        Message.ButtonsMessage = function() {
+        })();
+        Message.ButtonsMessage = (function() {
           function ButtonsMessage(p) {
             this.buttons = [];
             if (p) {
@@ -44950,7 +44950,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.ButtonsMessage";
           };
-          ButtonsMessage.Button = function() {
+          ButtonsMessage.Button = (function() {
             function Button3(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -45109,7 +45109,7 @@ var init_WAProto = __esm({
               }
               return typeUrlPrefix + "/proto.Message.ButtonsMessage.Button";
             };
-            Button3.ButtonText = function() {
+            Button3.ButtonText = (function() {
               function ButtonText(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -45191,8 +45191,8 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.Message.ButtonsMessage.Button.ButtonText";
               };
               return ButtonText;
-            }();
-            Button3.NativeFlowInfo = function() {
+            })();
+            Button3.NativeFlowInfo = (function() {
               function NativeFlowInfo(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -45293,17 +45293,17 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.Message.ButtonsMessage.Button.NativeFlowInfo";
               };
               return NativeFlowInfo;
-            }();
-            Button3.Type = function() {
+            })();
+            Button3.Type = (function() {
               const valuesById = {}, values = Object.create(valuesById);
               values[valuesById[0] = "UNKNOWN"] = 0;
               values[valuesById[1] = "RESPONSE"] = 1;
               values[valuesById[2] = "NATIVE_FLOW"] = 2;
               return values;
-            }();
+            })();
             return Button3;
-          }();
-          ButtonsMessage.HeaderType = function() {
+          })();
+          ButtonsMessage.HeaderType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "EMPTY"] = 1;
@@ -45313,10 +45313,10 @@ var init_WAProto = __esm({
             values[valuesById[5] = "VIDEO"] = 5;
             values[valuesById[6] = "LOCATION"] = 6;
             return values;
-          }();
+          })();
           return ButtonsMessage;
-        }();
-        Message.ButtonsResponseMessage = function() {
+        })();
+        Message.ButtonsResponseMessage = (function() {
           function ButtonsResponseMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -45469,15 +45469,15 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.ButtonsResponseMessage";
           };
-          ButtonsResponseMessage.Type = function() {
+          ButtonsResponseMessage.Type = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "DISPLAY_TEXT"] = 1;
             return values;
-          }();
+          })();
           return ButtonsResponseMessage;
-        }();
-        Message.Call = function() {
+        })();
+        Message.Call = (function() {
           function Call(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -45781,8 +45781,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.Call";
           };
           return Call;
-        }();
-        Message.CallLogMessage = function() {
+        })();
+        Message.CallLogMessage = (function() {
           function CallLogMessage(p) {
             this.participants = [];
             if (p) {
@@ -46015,7 +46015,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.CallLogMessage";
           };
-          CallLogMessage.CallOutcome = function() {
+          CallLogMessage.CallOutcome = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "CONNECTED"] = 0;
             values[valuesById[1] = "MISSED"] = 1;
@@ -46026,8 +46026,8 @@ var init_WAProto = __esm({
             values[valuesById[6] = "SILENCED_BY_DND"] = 6;
             values[valuesById[7] = "SILENCED_UNKNOWN_CALLER"] = 7;
             return values;
-          }();
-          CallLogMessage.CallParticipant = function() {
+          })();
+          CallLogMessage.CallParticipant = (function() {
             function CallParticipant(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -46165,17 +46165,17 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.CallLogMessage.CallParticipant";
             };
             return CallParticipant;
-          }();
-          CallLogMessage.CallType = function() {
+          })();
+          CallLogMessage.CallType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "REGULAR"] = 0;
             values[valuesById[1] = "SCHEDULED_CALL"] = 1;
             values[valuesById[2] = "VOICE_CHAT"] = 2;
             return values;
-          }();
+          })();
           return CallLogMessage;
-        }();
-        Message.CancelPaymentRequestMessage = function() {
+        })();
+        Message.CancelPaymentRequestMessage = (function() {
           function CancelPaymentRequestMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -46259,8 +46259,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.CancelPaymentRequestMessage";
           };
           return CancelPaymentRequestMessage;
-        }();
-        Message.Chat = function() {
+        })();
+        Message.Chat = (function() {
           function Chat(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -46361,8 +46361,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.Chat";
           };
           return Chat;
-        }();
-        Message.ChatCustomImageWallpaper = function() {
+        })();
+        Message.ChatCustomImageWallpaper = (function() {
           function ChatCustomImageWallpaper(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -46529,8 +46529,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.ChatCustomImageWallpaper";
           };
           return ChatCustomImageWallpaper;
-        }();
-        Message.ChatDefaultWallpaper = function() {
+        })();
+        Message.ChatDefaultWallpaper = (function() {
           function ChatDefaultWallpaper(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -46612,8 +46612,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.ChatDefaultWallpaper";
           };
           return ChatDefaultWallpaper;
-        }();
-        Message.ChatSolidColorWallpaper = function() {
+        })();
+        Message.ChatSolidColorWallpaper = (function() {
           function ChatSolidColorWallpaper(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -46809,8 +46809,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.ChatSolidColorWallpaper";
           };
           return ChatSolidColorWallpaper;
-        }();
-        Message.ChatStockImageWallpaper = function() {
+        })();
+        Message.ChatStockImageWallpaper = (function() {
           function ChatStockImageWallpaper(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -46911,8 +46911,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.ChatStockImageWallpaper";
           };
           return ChatStockImageWallpaper;
-        }();
-        Message.ChatThemeSetting = function() {
+        })();
+        Message.ChatThemeSetting = (function() {
           function ChatThemeSetting(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -47135,8 +47135,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.ChatThemeSetting";
           };
           return ChatThemeSetting;
-        }();
-        Message.CloudAPIThreadControlNotification = function() {
+        })();
+        Message.CloudAPIThreadControlNotification = (function() {
           function CloudAPIThreadControlNotification(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -47345,15 +47345,15 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.CloudAPIThreadControlNotification";
           };
-          CloudAPIThreadControlNotification.CloudAPIThreadControl = function() {
+          CloudAPIThreadControlNotification.CloudAPIThreadControl = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "CONTROL_PASSED"] = 1;
             values[valuesById[2] = "CONTROL_TAKEN"] = 2;
             values[valuesById[3] = "INFO"] = 3;
             return values;
-          }();
-          CloudAPIThreadControlNotification.CloudAPIThreadControlNotificationContent = function() {
+          })();
+          CloudAPIThreadControlNotification.CloudAPIThreadControlNotificationContent = (function() {
             function CloudAPIThreadControlNotificationContent(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -47454,10 +47454,10 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.CloudAPIThreadControlNotification.CloudAPIThreadControlNotificationContent";
             };
             return CloudAPIThreadControlNotificationContent;
-          }();
+          })();
           return CloudAPIThreadControlNotification;
-        }();
-        Message.CommentMessage = function() {
+        })();
+        Message.CommentMessage = (function() {
           function CommentMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -47562,8 +47562,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.CommentMessage";
           };
           return CommentMessage;
-        }();
-        Message.ConditionalRevealMessage = function() {
+        })();
+        Message.ConditionalRevealMessage = (function() {
           function ConditionalRevealMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -47720,15 +47720,15 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.ConditionalRevealMessage";
           };
-          ConditionalRevealMessage.ConditionalRevealMessageType = function() {
+          ConditionalRevealMessage.ConditionalRevealMessageType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "SCHEDULED_MESSAGE"] = 1;
             return values;
-          }();
+          })();
           return ConditionalRevealMessage;
-        }();
-        Message.ContactMessage = function() {
+        })();
+        Message.ContactMessage = (function() {
           function ContactMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -47869,8 +47869,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.ContactMessage";
           };
           return ContactMessage;
-        }();
-        Message.ContactsArrayMessage = function() {
+        })();
+        Message.ContactsArrayMessage = (function() {
           function ContactsArrayMessage(p) {
             this.contacts = [];
             if (p) {
@@ -48004,8 +48004,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.ContactsArrayMessage";
           };
           return ContactsArrayMessage;
-        }();
-        Message.DeclinePaymentRequestMessage = function() {
+        })();
+        Message.DeclinePaymentRequestMessage = (function() {
           function DeclinePaymentRequestMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -48089,8 +48089,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.DeclinePaymentRequestMessage";
           };
           return DeclinePaymentRequestMessage;
-        }();
-        Message.DeviceSentMessage = function() {
+        })();
+        Message.DeviceSentMessage = (function() {
           function DeviceSentMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -48212,8 +48212,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.DeviceSentMessage";
           };
           return DeviceSentMessage;
-        }();
-        Message.DocumentMessage = function() {
+        })();
+        Message.DocumentMessage = (function() {
           function DocumentMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -48734,8 +48734,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.DocumentMessage";
           };
           return DocumentMessage;
-        }();
-        Message.EncCommentMessage = function() {
+        })();
+        Message.EncCommentMessage = (function() {
           function EncCommentMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -48863,8 +48863,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.EncCommentMessage";
           };
           return EncCommentMessage;
-        }();
-        Message.EncEventResponseMessage = function() {
+        })();
+        Message.EncEventResponseMessage = (function() {
           function EncEventResponseMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -48992,8 +48992,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.EncEventResponseMessage";
           };
           return EncEventResponseMessage;
-        }();
-        Message.EncReactionMessage = function() {
+        })();
+        Message.EncReactionMessage = (function() {
           function EncReactionMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -49121,8 +49121,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.EncReactionMessage";
           };
           return EncReactionMessage;
-        }();
-        Message.EventInviteMessage = function() {
+        })();
+        Message.EventInviteMessage = (function() {
           function EventInviteMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -49467,8 +49467,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.EventInviteMessage";
           };
           return EventInviteMessage;
-        }();
-        Message.EventMessage = function() {
+        })();
+        Message.EventMessage = (function() {
           function EventMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -49793,8 +49793,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.EventMessage";
           };
           return EventMessage;
-        }();
-        Message.EventResponseMessage = function() {
+        })();
+        Message.EventResponseMessage = (function() {
           function EventResponseMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -49944,17 +49944,17 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.EventResponseMessage";
           };
-          EventResponseMessage.EventResponseType = function() {
+          EventResponseMessage.EventResponseType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "GOING"] = 1;
             values[valuesById[2] = "NOT_GOING"] = 2;
             values[valuesById[3] = "MAYBE"] = 3;
             return values;
-          }();
+          })();
           return EventResponseMessage;
-        }();
-        Message.ExtendedTextMessage = function() {
+        })();
+        Message.ExtendedTextMessage = (function() {
           function ExtendedTextMessage(p) {
             this.endCardTiles = [];
             if (p) {
@@ -50781,7 +50781,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.ExtendedTextMessage";
           };
-          ExtendedTextMessage.FontType = function() {
+          ExtendedTextMessage.FontType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "SYSTEM"] = 0;
             values[valuesById[1] = "SYSTEM_TEXT"] = 1;
@@ -50792,16 +50792,16 @@ var init_WAProto = __esm({
             values[valuesById[9] = "EXO2_EXTRABOLD"] = 9;
             values[valuesById[10] = "COURIERPRIME_BOLD"] = 10;
             return values;
-          }();
-          ExtendedTextMessage.InviteLinkGroupType = function() {
+          })();
+          ExtendedTextMessage.InviteLinkGroupType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "DEFAULT"] = 0;
             values[valuesById[1] = "PARENT"] = 1;
             values[valuesById[2] = "SUB"] = 2;
             values[valuesById[3] = "DEFAULT_SUB"] = 3;
             return values;
-          }();
-          ExtendedTextMessage.PreviewType = function() {
+          })();
+          ExtendedTextMessage.PreviewType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "NONE"] = 0;
             values[valuesById[1] = "VIDEO"] = 1;
@@ -50810,10 +50810,10 @@ var init_WAProto = __esm({
             values[valuesById[6] = "PAYMENT_LINKS"] = 6;
             values[valuesById[7] = "PROFILE"] = 7;
             return values;
-          }();
+          })();
           return ExtendedTextMessage;
-        }();
-        Message.FullHistorySyncOnDemandConfig = function() {
+        })();
+        Message.FullHistorySyncOnDemandConfig = (function() {
           function FullHistorySyncOnDemandConfig(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -50924,8 +50924,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.FullHistorySyncOnDemandConfig";
           };
           return FullHistorySyncOnDemandConfig;
-        }();
-        Message.FullHistorySyncOnDemandRequestMetadata = function() {
+        })();
+        Message.FullHistorySyncOnDemandRequestMetadata = (function() {
           function FullHistorySyncOnDemandRequestMetadata(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -51069,8 +51069,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.FullHistorySyncOnDemandRequestMetadata";
           };
           return FullHistorySyncOnDemandRequestMetadata;
-        }();
-        Message.FutureProofMessage = function() {
+        })();
+        Message.FutureProofMessage = (function() {
           function FutureProofMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -51154,8 +51154,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.FutureProofMessage";
           };
           return FutureProofMessage;
-        }();
-        Message.GroupInviteMessage = function() {
+        })();
+        Message.GroupInviteMessage = (function() {
           function GroupInviteMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -51397,15 +51397,15 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.GroupInviteMessage";
           };
-          GroupInviteMessage.GroupType = function() {
+          GroupInviteMessage.GroupType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "DEFAULT"] = 0;
             values[valuesById[1] = "PARENT"] = 1;
             return values;
-          }();
+          })();
           return GroupInviteMessage;
-        }();
-        Message.HighlyStructuredMessage = function() {
+        })();
+        Message.HighlyStructuredMessage = (function() {
           function HighlyStructuredMessage(p) {
             this.params = [];
             this.localizableParams = [];
@@ -51660,7 +51660,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.HighlyStructuredMessage";
           };
-          HighlyStructuredMessage.HSMLocalizableParameter = function() {
+          HighlyStructuredMessage.HSMLocalizableParameter = (function() {
             function HSMLocalizableParameter(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -51779,7 +51779,7 @@ var init_WAProto = __esm({
               }
               return typeUrlPrefix + "/proto.Message.HighlyStructuredMessage.HSMLocalizableParameter";
             };
-            HSMLocalizableParameter.HSMCurrency = function() {
+            HSMLocalizableParameter.HSMCurrency = (function() {
               function HSMCurrency(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -51890,8 +51890,8 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.HSMCurrency";
               };
               return HSMCurrency;
-            }();
-            HSMLocalizableParameter.HSMDateTime = function() {
+            })();
+            HSMLocalizableParameter.HSMDateTime = (function() {
               function HSMDateTime(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -51991,7 +51991,7 @@ var init_WAProto = __esm({
                 }
                 return typeUrlPrefix + "/proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.HSMDateTime";
               };
-              HSMDateTime.HSMDateTimeComponent = function() {
+              HSMDateTime.HSMDateTimeComponent = (function() {
                 function HSMDateTimeComponent(p) {
                   if (p) {
                     for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -52232,13 +52232,13 @@ var init_WAProto = __esm({
                   }
                   return typeUrlPrefix + "/proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.HSMDateTime.HSMDateTimeComponent";
                 };
-                HSMDateTimeComponent.CalendarType = function() {
+                HSMDateTimeComponent.CalendarType = (function() {
                   const valuesById = {}, values = Object.create(valuesById);
                   values[valuesById[1] = "GREGORIAN"] = 1;
                   values[valuesById[2] = "SOLAR_HIJRI"] = 2;
                   return values;
-                }();
-                HSMDateTimeComponent.DayOfWeekType = function() {
+                })();
+                HSMDateTimeComponent.DayOfWeekType = (function() {
                   const valuesById = {}, values = Object.create(valuesById);
                   values[valuesById[1] = "MONDAY"] = 1;
                   values[valuesById[2] = "TUESDAY"] = 2;
@@ -52248,10 +52248,10 @@ var init_WAProto = __esm({
                   values[valuesById[6] = "SATURDAY"] = 6;
                   values[valuesById[7] = "SUNDAY"] = 7;
                   return values;
-                }();
+                })();
                 return HSMDateTimeComponent;
-              }();
-              HSMDateTime.HSMDateTimeUnixEpoch = function() {
+              })();
+              HSMDateTime.HSMDateTimeUnixEpoch = (function() {
                 function HSMDateTimeUnixEpoch(p) {
                   if (p) {
                     for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -52343,14 +52343,14 @@ var init_WAProto = __esm({
                   return typeUrlPrefix + "/proto.Message.HighlyStructuredMessage.HSMLocalizableParameter.HSMDateTime.HSMDateTimeUnixEpoch";
                 };
                 return HSMDateTimeUnixEpoch;
-              }();
+              })();
               return HSMDateTime;
-            }();
+            })();
             return HSMLocalizableParameter;
-          }();
+          })();
           return HighlyStructuredMessage;
-        }();
-        Message.HistorySyncMessageAccessStatus = function() {
+        })();
+        Message.HistorySyncMessageAccessStatus = (function() {
           function HistorySyncMessageAccessStatus(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -52432,8 +52432,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.HistorySyncMessageAccessStatus";
           };
           return HistorySyncMessageAccessStatus;
-        }();
-        Message.HistorySyncNotification = function() {
+        })();
+        Message.HistorySyncNotification = (function() {
           function HistorySyncNotification(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -52858,8 +52858,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.HistorySyncNotification";
           };
           return HistorySyncNotification;
-        }();
-        Message.HistorySyncType = function() {
+        })();
+        Message.HistorySyncType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "INITIAL_BOOTSTRAP"] = 0;
           values[valuesById[1] = "INITIAL_STATUS_V3"] = 1;
@@ -52871,8 +52871,8 @@ var init_WAProto = __esm({
           values[valuesById[7] = "NO_HISTORY"] = 7;
           values[valuesById[8] = "MESSAGE_ACCESS_STATUS"] = 8;
           return values;
-        }();
-        Message.ImageMessage = function() {
+        })();
+        Message.ImageMessage = (function() {
           function ImageMessage(p) {
             this.interactiveAnnotations = [];
             this.scanLengths = [];
@@ -53614,17 +53614,17 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.ImageMessage";
           };
-          ImageMessage.ImageSourceType = function() {
+          ImageMessage.ImageSourceType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "USER_IMAGE"] = 0;
             values[valuesById[1] = "AI_GENERATED"] = 1;
             values[valuesById[2] = "AI_MODIFIED"] = 2;
             values[valuesById[3] = "RASTERIZED_TEXT_STATUS"] = 3;
             return values;
-          }();
+          })();
           return ImageMessage;
-        }();
-        Message.InitialSecurityNotificationSettingSync = function() {
+        })();
+        Message.InitialSecurityNotificationSettingSync = (function() {
           function InitialSecurityNotificationSettingSync(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -53725,8 +53725,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.InitialSecurityNotificationSettingSync";
           };
           return InitialSecurityNotificationSettingSync;
-        }();
-        Message.InsightDeliveryState = function() {
+        })();
+        Message.InsightDeliveryState = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "SENT"] = 0;
           values[valuesById[1] = "DELIVERED"] = 1;
@@ -53734,8 +53734,8 @@ var init_WAProto = __esm({
           values[valuesById[3] = "REPLIED"] = 3;
           values[valuesById[4] = "QUICK_REPLIED"] = 4;
           return values;
-        }();
-        Message.InteractiveMessage = function() {
+        })();
+        Message.InteractiveMessage = (function() {
           function InteractiveMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -53995,7 +53995,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.InteractiveMessage";
           };
-          InteractiveMessage.BloksWidget = function() {
+          InteractiveMessage.BloksWidget = (function() {
             function BloksWidget(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -54134,8 +54134,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.InteractiveMessage.BloksWidget";
             };
             return BloksWidget;
-          }();
-          InteractiveMessage.Body = function() {
+          })();
+          InteractiveMessage.Body = (function() {
             function Body(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -54217,8 +54217,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.InteractiveMessage.Body";
             };
             return Body;
-          }();
-          InteractiveMessage.CarouselMessage = function() {
+          })();
+          InteractiveMessage.CarouselMessage = (function() {
             function CarouselMessage(p) {
               this.cards = [];
               if (p) {
@@ -54366,16 +54366,16 @@ var init_WAProto = __esm({
               }
               return typeUrlPrefix + "/proto.Message.InteractiveMessage.CarouselMessage";
             };
-            CarouselMessage.CarouselCardType = function() {
+            CarouselMessage.CarouselCardType = (function() {
               const valuesById = {}, values = Object.create(valuesById);
               values[valuesById[0] = "UNKNOWN"] = 0;
               values[valuesById[1] = "HSCROLL_CARDS"] = 1;
               values[valuesById[2] = "ALBUM_IMAGE"] = 2;
               return values;
-            }();
+            })();
             return CarouselMessage;
-          }();
-          InteractiveMessage.CollectionMessage = function() {
+          })();
+          InteractiveMessage.CollectionMessage = (function() {
             function CollectionMessage(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -54495,8 +54495,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.InteractiveMessage.CollectionMessage";
             };
             return CollectionMessage;
-          }();
-          InteractiveMessage.Footer = function() {
+          })();
+          InteractiveMessage.Footer = (function() {
             function Footer(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -54618,8 +54618,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.InteractiveMessage.Footer";
             };
             return Footer;
-          }();
-          InteractiveMessage.Header = function() {
+          })();
+          InteractiveMessage.Header = (function() {
             function Header(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -54867,8 +54867,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.InteractiveMessage.Header";
             };
             return Header;
-          }();
-          InteractiveMessage.NativeFlowMessage = function() {
+          })();
+          InteractiveMessage.NativeFlowMessage = (function() {
             function NativeFlowMessage(p) {
               this.buttons = [];
               if (p) {
@@ -54999,7 +54999,7 @@ var init_WAProto = __esm({
               }
               return typeUrlPrefix + "/proto.Message.InteractiveMessage.NativeFlowMessage";
             };
-            NativeFlowMessage.NativeFlowButton = function() {
+            NativeFlowMessage.NativeFlowButton = (function() {
               function NativeFlowButton(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -55100,10 +55100,10 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.Message.InteractiveMessage.NativeFlowMessage.NativeFlowButton";
               };
               return NativeFlowButton;
-            }();
+            })();
             return NativeFlowMessage;
-          }();
-          InteractiveMessage.ShopMessage = function() {
+          })();
+          InteractiveMessage.ShopMessage = (function() {
             function ShopMessage(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -55243,19 +55243,19 @@ var init_WAProto = __esm({
               }
               return typeUrlPrefix + "/proto.Message.InteractiveMessage.ShopMessage";
             };
-            ShopMessage.Surface = function() {
+            ShopMessage.Surface = (function() {
               const valuesById = {}, values = Object.create(valuesById);
               values[valuesById[0] = "UNKNOWN_SURFACE"] = 0;
               values[valuesById[1] = "FB"] = 1;
               values[valuesById[2] = "IG"] = 2;
               values[valuesById[3] = "WA"] = 3;
               return values;
-            }();
+            })();
             return ShopMessage;
-          }();
+          })();
           return InteractiveMessage;
-        }();
-        Message.InteractiveResponseMessage = function() {
+        })();
+        Message.InteractiveResponseMessage = (function() {
           function InteractiveResponseMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -55380,7 +55380,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.InteractiveResponseMessage";
           };
-          InteractiveResponseMessage.Body = function() {
+          InteractiveResponseMessage.Body = (function() {
             function Body(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -55493,15 +55493,15 @@ var init_WAProto = __esm({
               }
               return typeUrlPrefix + "/proto.Message.InteractiveResponseMessage.Body";
             };
-            Body.Format = function() {
+            Body.Format = (function() {
               const valuesById = {}, values = Object.create(valuesById);
               values[valuesById[0] = "DEFAULT"] = 0;
               values[valuesById[1] = "EXTENSIONS_1"] = 1;
               return values;
-            }();
+            })();
             return Body;
-          }();
-          InteractiveResponseMessage.NativeFlowResponseMessage = function() {
+          })();
+          InteractiveResponseMessage.NativeFlowResponseMessage = (function() {
             function NativeFlowResponseMessage(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -55621,10 +55621,10 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.InteractiveResponseMessage.NativeFlowResponseMessage";
             };
             return NativeFlowResponseMessage;
-          }();
+          })();
           return InteractiveResponseMessage;
-        }();
-        Message.InvoiceMessage = function() {
+        })();
+        Message.InvoiceMessage = (function() {
           function InvoiceMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -55911,15 +55911,15 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.InvoiceMessage";
           };
-          InvoiceMessage.AttachmentType = function() {
+          InvoiceMessage.AttachmentType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "IMAGE"] = 0;
             values[valuesById[1] = "PDF"] = 1;
             return values;
-          }();
+          })();
           return InvoiceMessage;
-        }();
-        Message.KeepInChatMessage = function() {
+        })();
+        Message.KeepInChatMessage = (function() {
           function KeepInChatMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -56068,8 +56068,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.KeepInChatMessage";
           };
           return KeepInChatMessage;
-        }();
-        Message.LinkPreviewMetadata = function() {
+        })();
+        Message.LinkPreviewMetadata = (function() {
           function LinkPreviewMetadata(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -56356,7 +56356,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.LinkPreviewMetadata";
           };
-          LinkPreviewMetadata.SocialMediaPostType = function() {
+          LinkPreviewMetadata.SocialMediaPostType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "NONE"] = 0;
             values[valuesById[1] = "REEL"] = 1;
@@ -56365,10 +56365,10 @@ var init_WAProto = __esm({
             values[valuesById[4] = "SINGLE_IMAGE"] = 4;
             values[valuesById[5] = "CAROUSEL"] = 5;
             return values;
-          }();
+          })();
           return LinkPreviewMetadata;
-        }();
-        Message.ListMessage = function() {
+        })();
+        Message.ListMessage = (function() {
           function ListMessage(p) {
             this.sections = [];
             if (p) {
@@ -56615,14 +56615,14 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.ListMessage";
           };
-          ListMessage.ListType = function() {
+          ListMessage.ListType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "SINGLE_SELECT"] = 1;
             values[valuesById[2] = "PRODUCT_LIST"] = 2;
             return values;
-          }();
-          ListMessage.Product = function() {
+          })();
+          ListMessage.Product = (function() {
             function Product(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -56704,8 +56704,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.ListMessage.Product";
             };
             return Product;
-          }();
-          ListMessage.ProductListHeaderImage = function() {
+          })();
+          ListMessage.ProductListHeaderImage = (function() {
             function ProductListHeaderImage(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -56809,8 +56809,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.ListMessage.ProductListHeaderImage";
             };
             return ProductListHeaderImage;
-          }();
-          ListMessage.ProductListInfo = function() {
+          })();
+          ListMessage.ProductListInfo = (function() {
             function ProductListInfo(p) {
               this.productSections = [];
               if (p) {
@@ -56944,8 +56944,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.ListMessage.ProductListInfo";
             };
             return ProductListInfo;
-          }();
-          ListMessage.ProductSection = function() {
+          })();
+          ListMessage.ProductSection = (function() {
             function ProductSection(p) {
               this.products = [];
               if (p) {
@@ -57058,8 +57058,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.ListMessage.ProductSection";
             };
             return ProductSection;
-          }();
-          ListMessage.Row = function() {
+          })();
+          ListMessage.Row = (function() {
             function Row(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -57179,8 +57179,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.ListMessage.Row";
             };
             return Row;
-          }();
-          ListMessage.Section = function() {
+          })();
+          ListMessage.Section = (function() {
             function Section(p) {
               this.rows = [];
               if (p) {
@@ -57293,10 +57293,10 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.ListMessage.Section";
             };
             return Section;
-          }();
+          })();
           return ListMessage;
-        }();
-        Message.ListResponseMessage = function() {
+        })();
+        Message.ListResponseMessage = (function() {
           function ListResponseMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -57470,13 +57470,13 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.ListResponseMessage";
           };
-          ListResponseMessage.ListType = function() {
+          ListResponseMessage.ListType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "SINGLE_SELECT"] = 1;
             return values;
-          }();
-          ListResponseMessage.SingleSelectReply = function() {
+          })();
+          ListResponseMessage.SingleSelectReply = (function() {
             function SingleSelectReply(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -57558,10 +57558,10 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.ListResponseMessage.SingleSelectReply";
             };
             return SingleSelectReply;
-          }();
+          })();
           return ListResponseMessage;
-        }();
-        Message.LiveLocationMessage = function() {
+        })();
+        Message.LiveLocationMessage = (function() {
           function LiveLocationMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -57829,8 +57829,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.LiveLocationMessage";
           };
           return LiveLocationMessage;
-        }();
-        Message.LocationMessage = function() {
+        })();
+        Message.LocationMessage = (function() {
           function LocationMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -58126,8 +58126,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.LocationMessage";
           };
           return LocationMessage;
-        }();
-        Message.MMSThumbnailMetadata = function() {
+        })();
+        Message.MMSThumbnailMetadata = (function() {
           function MMSThumbnailMetadata(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -58342,8 +58342,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.MMSThumbnailMetadata";
           };
           return MMSThumbnailMetadata;
-        }();
-        Message.MessageHistoryBundle = function() {
+        })();
+        Message.MessageHistoryBundle = (function() {
           function MessageHistoryBundle(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -58581,8 +58581,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.MessageHistoryBundle";
           };
           return MessageHistoryBundle;
-        }();
-        Message.MessageHistoryMetadata = function() {
+        })();
+        Message.MessageHistoryMetadata = (function() {
           function MessageHistoryMetadata(p) {
             this.historyReceivers = [];
             this.nonHistoryReceivers = [];
@@ -58807,8 +58807,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.MessageHistoryMetadata";
           };
           return MessageHistoryMetadata;
-        }();
-        Message.MessageHistoryNotice = function() {
+        })();
+        Message.MessageHistoryNotice = (function() {
           function MessageHistoryNotice(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -58934,8 +58934,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.MessageHistoryNotice";
           };
           return MessageHistoryNotice;
-        }();
-        Message.NewsletterAdminInviteMessage = function() {
+        })();
+        Message.NewsletterAdminInviteMessage = (function() {
           function NewsletterAdminInviteMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -59127,8 +59127,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.NewsletterAdminInviteMessage";
           };
           return NewsletterAdminInviteMessage;
-        }();
-        Message.NewsletterFollowerInviteMessage = function() {
+        })();
+        Message.NewsletterFollowerInviteMessage = (function() {
           function NewsletterFollowerInviteMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -59291,8 +59291,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.NewsletterFollowerInviteMessage";
           };
           return NewsletterFollowerInviteMessage;
-        }();
-        Message.OrderMessage = function() {
+        })();
+        Message.OrderMessage = (function() {
           function OrderMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -59682,21 +59682,21 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.OrderMessage";
           };
-          OrderMessage.OrderStatus = function() {
+          OrderMessage.OrderStatus = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[1] = "INQUIRY"] = 1;
             values[valuesById[2] = "ACCEPTED"] = 2;
             values[valuesById[3] = "DECLINED"] = 3;
             return values;
-          }();
-          OrderMessage.OrderSurface = function() {
+          })();
+          OrderMessage.OrderSurface = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[1] = "CATALOG"] = 1;
             return values;
-          }();
+          })();
           return OrderMessage;
-        }();
-        Message.PaymentExtendedMetadata = function() {
+        })();
+        Message.PaymentExtendedMetadata = (function() {
           function PaymentExtendedMetadata(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -59816,8 +59816,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.PaymentExtendedMetadata";
           };
           return PaymentExtendedMetadata;
-        }();
-        Message.PaymentInviteMessage = function() {
+        })();
+        Message.PaymentInviteMessage = (function() {
           function PaymentInviteMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -60018,23 +60018,23 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.PaymentInviteMessage";
           };
-          PaymentInviteMessage.InviteType = function() {
+          PaymentInviteMessage.InviteType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "DEFAULT"] = 0;
             values[valuesById[1] = "MAPPER"] = 1;
             return values;
-          }();
-          PaymentInviteMessage.ServiceType = function() {
+          })();
+          PaymentInviteMessage.ServiceType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "FBPAY"] = 1;
             values[valuesById[2] = "NOVI"] = 2;
             values[valuesById[3] = "UPI"] = 3;
             return values;
-          }();
+          })();
           return PaymentInviteMessage;
-        }();
-        Message.PaymentLinkMetadata = function() {
+        })();
+        Message.PaymentLinkMetadata = (function() {
           function PaymentLinkMetadata(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -60159,7 +60159,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.PaymentLinkMetadata";
           };
-          PaymentLinkMetadata.PaymentLinkButton = function() {
+          PaymentLinkMetadata.PaymentLinkButton = (function() {
             function PaymentLinkButton(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -60241,8 +60241,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.PaymentLinkMetadata.PaymentLinkButton";
             };
             return PaymentLinkButton;
-          }();
-          PaymentLinkMetadata.PaymentLinkHeader = function() {
+          })();
+          PaymentLinkMetadata.PaymentLinkHeader = (function() {
             function PaymentLinkHeader(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -60336,15 +60336,15 @@ var init_WAProto = __esm({
               }
               return typeUrlPrefix + "/proto.Message.PaymentLinkMetadata.PaymentLinkHeader";
             };
-            PaymentLinkHeader.PaymentLinkHeaderType = function() {
+            PaymentLinkHeader.PaymentLinkHeaderType = (function() {
               const valuesById = {}, values = Object.create(valuesById);
               values[valuesById[0] = "LINK_PREVIEW"] = 0;
               values[valuesById[1] = "ORDER"] = 1;
               return values;
-            }();
+            })();
             return PaymentLinkHeader;
-          }();
-          PaymentLinkMetadata.PaymentLinkProvider = function() {
+          })();
+          PaymentLinkMetadata.PaymentLinkProvider = (function() {
             function PaymentLinkProvider(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -60426,10 +60426,10 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.PaymentLinkMetadata.PaymentLinkProvider";
             };
             return PaymentLinkProvider;
-          }();
+          })();
           return PaymentLinkMetadata;
-        }();
-        Message.PaymentReminderMessage = function() {
+        })();
+        Message.PaymentReminderMessage = (function() {
           function PaymentReminderMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -60718,7 +60718,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.PaymentReminderMessage";
           };
-          PaymentReminderMessage.ReminderFrequency = function() {
+          PaymentReminderMessage.ReminderFrequency = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "REMINDER_FREQUENCY_UNKNOWN"] = 0;
             values[valuesById[1] = "WEEKLY"] = 1;
@@ -60726,8 +60726,8 @@ var init_WAProto = __esm({
             values[valuesById[3] = "MONTHLY"] = 3;
             values[valuesById[4] = "QUARTERLY"] = 4;
             return values;
-          }();
-          PaymentReminderMessage.ReminderStatus = function() {
+          })();
+          PaymentReminderMessage.ReminderStatus = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "REMINDER_STATUS_UNKNOWN"] = 0;
             values[valuesById[1] = "ACTIVE"] = 1;
@@ -60736,10 +60736,10 @@ var init_WAProto = __esm({
             values[valuesById[4] = "EXPIRED"] = 4;
             values[valuesById[5] = "PAID"] = 5;
             return values;
-          }();
+          })();
           return PaymentReminderMessage;
-        }();
-        Message.PeerDataOperationRequestMessage = function() {
+        })();
+        Message.PeerDataOperationRequestMessage = (function() {
           function PeerDataOperationRequestMessage(p) {
             this.requestStickerReupload = [];
             this.requestUrlPreview = [];
@@ -61159,7 +61159,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestMessage";
           };
-          PeerDataOperationRequestMessage.BizBroadcastInsightsContactListRequest = function() {
+          PeerDataOperationRequestMessage.BizBroadcastInsightsContactListRequest = (function() {
             function BizBroadcastInsightsContactListRequest(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -61241,8 +61241,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestMessage.BizBroadcastInsightsContactListRequest";
             };
             return BizBroadcastInsightsContactListRequest;
-          }();
-          PeerDataOperationRequestMessage.BizBroadcastInsightsRefreshRequest = function() {
+          })();
+          PeerDataOperationRequestMessage.BizBroadcastInsightsRefreshRequest = (function() {
             function BizBroadcastInsightsRefreshRequest(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -61324,8 +61324,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestMessage.BizBroadcastInsightsRefreshRequest";
             };
             return BizBroadcastInsightsRefreshRequest;
-          }();
-          PeerDataOperationRequestMessage.CompanionCanonicalUserNonceFetchRequest = function() {
+          })();
+          PeerDataOperationRequestMessage.CompanionCanonicalUserNonceFetchRequest = (function() {
             function CompanionCanonicalUserNonceFetchRequest(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -61407,8 +61407,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestMessage.CompanionCanonicalUserNonceFetchRequest";
             };
             return CompanionCanonicalUserNonceFetchRequest;
-          }();
-          PeerDataOperationRequestMessage.FullHistorySyncOnDemandRequest = function() {
+          })();
+          PeerDataOperationRequestMessage.FullHistorySyncOnDemandRequest = (function() {
             function FullHistorySyncOnDemandRequest(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -61534,8 +61534,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestMessage.FullHistorySyncOnDemandRequest";
             };
             return FullHistorySyncOnDemandRequest;
-          }();
-          PeerDataOperationRequestMessage.GalaxyFlowAction = function() {
+          })();
+          PeerDataOperationRequestMessage.GalaxyFlowAction = (function() {
             function GalaxyFlowAction(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -61705,15 +61705,15 @@ var init_WAProto = __esm({
               }
               return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestMessage.GalaxyFlowAction";
             };
-            GalaxyFlowAction.GalaxyFlowActionType = function() {
+            GalaxyFlowAction.GalaxyFlowActionType = (function() {
               const valuesById = {}, values = Object.create(valuesById);
               values[valuesById[1] = "NOTIFY_LAUNCH"] = 1;
               values[valuesById[2] = "DOWNLOAD_RESPONSES"] = 2;
               return values;
-            }();
+            })();
             return GalaxyFlowAction;
-          }();
-          PeerDataOperationRequestMessage.HistorySyncChunkRetryRequest = function() {
+          })();
+          PeerDataOperationRequestMessage.HistorySyncChunkRetryRequest = (function() {
             function HistorySyncChunkRetryRequest(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -61893,8 +61893,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestMessage.HistorySyncChunkRetryRequest";
             };
             return HistorySyncChunkRetryRequest;
-          }();
-          PeerDataOperationRequestMessage.HistorySyncOnDemandRequest = function() {
+          })();
+          PeerDataOperationRequestMessage.HistorySyncOnDemandRequest = (function() {
             function HistorySyncOnDemandRequest(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -62119,8 +62119,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestMessage.HistorySyncOnDemandRequest";
             };
             return HistorySyncOnDemandRequest;
-          }();
-          PeerDataOperationRequestMessage.PlaceholderMessageResendRequest = function() {
+          })();
+          PeerDataOperationRequestMessage.PlaceholderMessageResendRequest = (function() {
             function PlaceholderMessageResendRequest(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -62204,8 +62204,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestMessage.PlaceholderMessageResendRequest";
             };
             return PlaceholderMessageResendRequest;
-          }();
-          PeerDataOperationRequestMessage.RequestStickerReupload = function() {
+          })();
+          PeerDataOperationRequestMessage.RequestStickerReupload = (function() {
             function RequestStickerReupload(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -62287,8 +62287,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestMessage.RequestStickerReupload";
             };
             return RequestStickerReupload;
-          }();
-          PeerDataOperationRequestMessage.RequestUrlPreview = function() {
+          })();
+          PeerDataOperationRequestMessage.RequestUrlPreview = (function() {
             function RequestUrlPreview(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -62389,8 +62389,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestMessage.RequestUrlPreview";
             };
             return RequestUrlPreview;
-          }();
-          PeerDataOperationRequestMessage.SyncDCollectionFatalRecoveryRequest = function() {
+          })();
+          PeerDataOperationRequestMessage.SyncDCollectionFatalRecoveryRequest = (function() {
             function SyncDCollectionFatalRecoveryRequest(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -62501,8 +62501,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestMessage.SyncDCollectionFatalRecoveryRequest";
             };
             return SyncDCollectionFatalRecoveryRequest;
-          }();
-          PeerDataOperationRequestMessage.RecentConversationsOnDemandRequest = function() {
+          })();
+          PeerDataOperationRequestMessage.RecentConversationsOnDemandRequest = (function() {
             function RecentConversationsOnDemandRequest(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -62603,10 +62603,10 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestMessage.RecentConversationsOnDemandRequest";
             };
             return RecentConversationsOnDemandRequest;
-          }();
+          })();
           return PeerDataOperationRequestMessage;
-        }();
-        Message.PeerDataOperationRequestResponseMessage = function() {
+        })();
+        Message.PeerDataOperationRequestResponseMessage = (function() {
           function PeerDataOperationRequestResponseMessage(p) {
             this.peerDataOperationResult = [];
             if (p) {
@@ -62798,7 +62798,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestResponseMessage";
           };
-          PeerDataOperationRequestResponseMessage.PeerDataOperationResult = function() {
+          PeerDataOperationRequestResponseMessage.PeerDataOperationResult = (function() {
             function PeerDataOperationResult(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -63152,7 +63152,7 @@ var init_WAProto = __esm({
               }
               return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult";
             };
-            PeerDataOperationResult.BizBroadcastInsightsContactListResponse = function() {
+            PeerDataOperationResult.BizBroadcastInsightsContactListResponse = (function() {
               function BizBroadcastInsightsContactListResponse(p) {
                 this.contacts = [];
                 if (p) {
@@ -63294,8 +63294,8 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.BizBroadcastInsightsContactListResponse";
               };
               return BizBroadcastInsightsContactListResponse;
-            }();
-            PeerDataOperationResult.BizBroadcastInsightsContactState = function() {
+            })();
+            PeerDataOperationResult.BizBroadcastInsightsContactState = (function() {
               function BizBroadcastInsightsContactState(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -63421,8 +63421,8 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.BizBroadcastInsightsContactState";
               };
               return BizBroadcastInsightsContactState;
-            }();
-            PeerDataOperationResult.CompanionCanonicalUserNonceFetchResponse = function() {
+            })();
+            PeerDataOperationResult.CompanionCanonicalUserNonceFetchResponse = (function() {
               function CompanionCanonicalUserNonceFetchResponse(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -63542,8 +63542,8 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.CompanionCanonicalUserNonceFetchResponse";
               };
               return CompanionCanonicalUserNonceFetchResponse;
-            }();
-            PeerDataOperationResult.CompanionMetaNonceFetchResponse = function() {
+            })();
+            PeerDataOperationResult.CompanionMetaNonceFetchResponse = (function() {
               function CompanionMetaNonceFetchResponse(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -63625,8 +63625,8 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.CompanionMetaNonceFetchResponse";
               };
               return CompanionMetaNonceFetchResponse;
-            }();
-            PeerDataOperationResult.FlowResponsesCsvBundle = function() {
+            })();
+            PeerDataOperationResult.FlowResponsesCsvBundle = (function() {
               function FlowResponsesCsvBundle(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -63908,8 +63908,8 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.FlowResponsesCsvBundle";
               };
               return FlowResponsesCsvBundle;
-            }();
-            PeerDataOperationResult.FullHistorySyncOnDemandRequestResponse = function() {
+            })();
+            PeerDataOperationResult.FullHistorySyncOnDemandRequestResponse = (function() {
               function FullHistorySyncOnDemandRequestResponse(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -64049,8 +64049,8 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.FullHistorySyncOnDemandRequestResponse";
               };
               return FullHistorySyncOnDemandRequestResponse;
-            }();
-            PeerDataOperationResult.FullHistorySyncOnDemandResponseCode = function() {
+            })();
+            PeerDataOperationResult.FullHistorySyncOnDemandResponseCode = (function() {
               const valuesById = {}, values = Object.create(valuesById);
               values[valuesById[0] = "REQUEST_SUCCESS"] = 0;
               values[valuesById[1] = "REQUEST_TIME_EXPIRED"] = 1;
@@ -64061,8 +64061,8 @@ var init_WAProto = __esm({
               values[valuesById[6] = "ERROR_HOSTED_DEVICE_LOGIN_TIME_NOT_SET"] = 6;
               values[valuesById[7] = "ERROR_MULTI_PROVIDER_NOT_CONFIGURED"] = 7;
               return values;
-            }();
-            PeerDataOperationResult.HistorySyncChunkRetryResponse = function() {
+            })();
+            PeerDataOperationResult.HistorySyncChunkRetryResponse = (function() {
               function HistorySyncChunkRetryResponse(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -64290,8 +64290,8 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.HistorySyncChunkRetryResponse";
               };
               return HistorySyncChunkRetryResponse;
-            }();
-            PeerDataOperationResult.HistorySyncChunkRetryResponseCode = function() {
+            })();
+            PeerDataOperationResult.HistorySyncChunkRetryResponseCode = (function() {
               const valuesById = {}, values = Object.create(valuesById);
               values[valuesById[1] = "GENERATION_ERROR"] = 1;
               values[valuesById[2] = "CHUNK_CONSUMED"] = 2;
@@ -64300,8 +64300,8 @@ var init_WAProto = __esm({
               values[valuesById[5] = "CHUNK_EXHAUSTED"] = 5;
               values[valuesById[6] = "DUPLICATED_REQUEST"] = 6;
               return values;
-            }();
-            PeerDataOperationResult.LinkPreviewResponse = function() {
+            })();
+            PeerDataOperationResult.LinkPreviewResponse = (function() {
               function LinkPreviewResponse(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -64522,7 +64522,7 @@ var init_WAProto = __esm({
                 }
                 return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.LinkPreviewResponse";
               };
-              LinkPreviewResponse.LinkPreviewHighQualityThumbnail = function() {
+              LinkPreviewResponse.LinkPreviewHighQualityThumbnail = (function() {
                 function LinkPreviewHighQualityThumbnail(p) {
                   if (p) {
                     for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -64731,8 +64731,8 @@ var init_WAProto = __esm({
                   return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.LinkPreviewResponse.LinkPreviewHighQualityThumbnail";
                 };
                 return LinkPreviewHighQualityThumbnail;
-              }();
-              LinkPreviewResponse.PaymentLinkPreviewMetadata = function() {
+              })();
+              LinkPreviewResponse.PaymentLinkPreviewMetadata = (function() {
                 function PaymentLinkPreviewMetadata(p) {
                   if (p) {
                     for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -64890,10 +64890,10 @@ var init_WAProto = __esm({
                   return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.LinkPreviewResponse.PaymentLinkPreviewMetadata";
                 };
                 return PaymentLinkPreviewMetadata;
-              }();
+              })();
               return LinkPreviewResponse;
-            }();
-            PeerDataOperationResult.PlaceholderMessageResendResponse = function() {
+            })();
+            PeerDataOperationResult.PlaceholderMessageResendResponse = (function() {
               function PlaceholderMessageResendResponse(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -64978,8 +64978,8 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.PlaceholderMessageResendResponse";
               };
               return PlaceholderMessageResendResponse;
-            }();
-            PeerDataOperationResult.SyncDSnapshotFatalRecoveryResponse = function() {
+            })();
+            PeerDataOperationResult.SyncDSnapshotFatalRecoveryResponse = (function() {
               function SyncDSnapshotFatalRecoveryResponse(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -65083,8 +65083,8 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.SyncDSnapshotFatalRecoveryResponse";
               };
               return SyncDSnapshotFatalRecoveryResponse;
-            }();
-            PeerDataOperationResult.WaffleNonceFetchResponse = function() {
+            })();
+            PeerDataOperationResult.WaffleNonceFetchResponse = (function() {
               function WaffleNonceFetchResponse(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -65185,8 +65185,8 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.WaffleNonceFetchResponse";
               };
               return WaffleNonceFetchResponse;
-            }();
-            PeerDataOperationResult.ContactRefreshResponse = function() {
+            })();
+            PeerDataOperationResult.ContactRefreshResponse = (function() {
               function ContactRefreshResponse(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -65354,12 +65354,12 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.Message.PeerDataOperationRequestResponseMessage.PeerDataOperationResult.ContactRefreshResponse";
               };
               return ContactRefreshResponse;
-            }();
+            })();
             return PeerDataOperationResult;
-          }();
+          })();
           return PeerDataOperationRequestResponseMessage;
-        }();
-        Message.PeerDataOperationRequestType = function() {
+        })();
+        Message.PeerDataOperationRequestType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UPLOAD_STICKER"] = 0;
           values[valuesById[1] = "SEND_RECENT_STICKER_BOOTSTRAP"] = 1;
@@ -65376,8 +65376,8 @@ var init_WAProto = __esm({
           values[valuesById[12] = "BUSINESS_BROADCAST_INSIGHTS_DELIVERED_TO"] = 12;
           values[valuesById[13] = "BUSINESS_BROADCAST_INSIGHTS_REFRESH"] = 13;
           return values;
-        }();
-        Message.PinInChatMessage = function() {
+        })();
+        Message.PinInChatMessage = (function() {
           function PinInChatMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -65525,16 +65525,16 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.PinInChatMessage";
           };
-          PinInChatMessage.Type = function() {
+          PinInChatMessage.Type = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN_TYPE"] = 0;
             values[valuesById[1] = "PIN_FOR_ALL"] = 1;
             values[valuesById[2] = "UNPIN_FOR_ALL"] = 2;
             return values;
-          }();
+          })();
           return PinInChatMessage;
-        }();
-        Message.PlaceholderMessage = function() {
+        })();
+        Message.PlaceholderMessage = (function() {
           function PlaceholderMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -65624,14 +65624,14 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.PlaceholderMessage";
           };
-          PlaceholderMessage.PlaceholderType = function() {
+          PlaceholderMessage.PlaceholderType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "MASK_LINKED_DEVICES"] = 0;
             return values;
-          }();
+          })();
           return PlaceholderMessage;
-        }();
-        Message.PollAddOptionMessage = function() {
+        })();
+        Message.PollAddOptionMessage = (function() {
           function PollAddOptionMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -65757,15 +65757,15 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.PollAddOptionMessage";
           };
           return PollAddOptionMessage;
-        }();
-        Message.PollContentType = function() {
+        })();
+        Message.PollContentType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN"] = 0;
           values[valuesById[1] = "TEXT"] = 1;
           values[valuesById[2] = "IMAGE"] = 2;
           return values;
-        }();
-        Message.PollCreationMessage = function() {
+        })();
+        Message.PollCreationMessage = (function() {
           function PollCreationMessage(p) {
             this.options = [];
             if (p) {
@@ -66095,7 +66095,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.PollCreationMessage";
           };
-          PollCreationMessage.Option = function() {
+          PollCreationMessage.Option = (function() {
             function Option(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -66225,10 +66225,10 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.PollCreationMessage.Option";
             };
             return Option;
-          }();
+          })();
           return PollCreationMessage;
-        }();
-        Message.PollEncValue = function() {
+        })();
+        Message.PollEncValue = (function() {
           function PollEncValue(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -66335,8 +66335,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.PollEncValue";
           };
           return PollEncValue;
-        }();
-        Message.PollResultSnapshotMessage = function() {
+        })();
+        Message.PollResultSnapshotMessage = (function() {
           function PollResultSnapshotMessage(p) {
             this.pollVotes = [];
             if (p) {
@@ -66501,7 +66501,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.PollResultSnapshotMessage";
           };
-          PollResultSnapshotMessage.PollVote = function() {
+          PollResultSnapshotMessage.PollVote = (function() {
             function PollVote(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -66612,16 +66612,16 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.PollResultSnapshotMessage.PollVote";
             };
             return PollVote;
-          }();
+          })();
           return PollResultSnapshotMessage;
-        }();
-        Message.PollType = function() {
+        })();
+        Message.PollType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "POLL"] = 0;
           values[valuesById[1] = "QUIZ"] = 1;
           return values;
-        }();
-        Message.PollUpdateMessage = function() {
+        })();
+        Message.PollUpdateMessage = (function() {
           function PollUpdateMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -66776,8 +66776,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.PollUpdateMessage";
           };
           return PollUpdateMessage;
-        }();
-        Message.PollUpdateMessageMetadata = function() {
+        })();
+        Message.PollUpdateMessageMetadata = (function() {
           function PollUpdateMessageMetadata(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -66881,8 +66881,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.PollUpdateMessageMetadata";
           };
           return PollUpdateMessageMetadata;
-        }();
-        Message.PollVoteMessage = function() {
+        })();
+        Message.PollVoteMessage = (function() {
           function PollVoteMessage(p) {
             this.selectedOptions = [];
             if (p) {
@@ -66976,8 +66976,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.PollVoteMessage";
           };
           return PollVoteMessage;
-        }();
-        Message.ProductMessage = function() {
+        })();
+        Message.ProductMessage = (function() {
           function ProductMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -67159,7 +67159,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.ProductMessage";
           };
-          ProductMessage.CatalogSnapshot = function() {
+          ProductMessage.CatalogSnapshot = (function() {
             function CatalogSnapshot(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -67281,8 +67281,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.ProductMessage.CatalogSnapshot";
             };
             return CatalogSnapshot;
-          }();
-          ProductMessage.ProductSnapshot = function() {
+          })();
+          ProductMessage.ProductSnapshot = (function() {
             function ProductSnapshot(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -67595,10 +67595,10 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.ProductMessage.ProductSnapshot";
             };
             return ProductSnapshot;
-          }();
+          })();
           return ProductMessage;
-        }();
-        Message.ProtocolMessage = function() {
+        })();
+        Message.ProtocolMessage = (function() {
           function ProtocolMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -68594,7 +68594,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.ProtocolMessage";
           };
-          ProtocolMessage.Type = function() {
+          ProtocolMessage.Type = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "REVOKE"] = 0;
             values[valuesById[3] = "EPHEMERAL_SETTING"] = 3;
@@ -68627,10 +68627,10 @@ var init_WAProto = __esm({
             values[valuesById[34] = "CHAT_THEME_SETTING"] = 34;
             values[valuesById[35] = "AI_METADATA_OPERATION"] = 35;
             return values;
-          }();
+          })();
           return ProtocolMessage;
-        }();
-        Message.QuestionResponseMessage = function() {
+        })();
+        Message.QuestionResponseMessage = (function() {
           function QuestionResponseMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -68733,8 +68733,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.QuestionResponseMessage";
           };
           return QuestionResponseMessage;
-        }();
-        Message.ReactionMessage = function() {
+        })();
+        Message.ReactionMessage = (function() {
           function ReactionMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -68885,8 +68885,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.ReactionMessage";
           };
           return ReactionMessage;
-        }();
-        Message.RequestPaymentMessage = function() {
+        })();
+        Message.RequestPaymentMessage = (function() {
           function RequestPaymentMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -69108,8 +69108,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.RequestPaymentMessage";
           };
           return RequestPaymentMessage;
-        }();
-        Message.RequestPhoneNumberMessage = function() {
+        })();
+        Message.RequestPhoneNumberMessage = (function() {
           function RequestPhoneNumberMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -69193,8 +69193,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.RequestPhoneNumberMessage";
           };
           return RequestPhoneNumberMessage;
-        }();
-        Message.RequestWelcomeMessageMetadata = function() {
+        })();
+        Message.RequestWelcomeMessageMetadata = (function() {
           function RequestWelcomeMessageMetadata(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -69341,21 +69341,21 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.RequestWelcomeMessageMetadata";
           };
-          RequestWelcomeMessageMetadata.LocalChatState = function() {
+          RequestWelcomeMessageMetadata.LocalChatState = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "EMPTY"] = 0;
             values[valuesById[1] = "NON_EMPTY"] = 1;
             return values;
-          }();
-          RequestWelcomeMessageMetadata.WelcomeTrigger = function() {
+          })();
+          RequestWelcomeMessageMetadata.WelcomeTrigger = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "CHAT_OPEN"] = 0;
             values[valuesById[1] = "COMPANION_PAIRING"] = 1;
             return values;
-          }();
+          })();
           return RequestWelcomeMessageMetadata;
-        }();
-        Message.RootSecretDistributeMessage = function() {
+        })();
+        Message.RootSecretDistributeMessage = (function() {
           function RootSecretDistributeMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -69437,8 +69437,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.RootSecretDistributeMessage";
           };
           return RootSecretDistributeMessage;
-        }();
-        Message.ScheduledCallCreationMessage = function() {
+        })();
+        Message.ScheduledCallCreationMessage = (function() {
           function ScheduledCallCreationMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -69584,16 +69584,16 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.ScheduledCallCreationMessage";
           };
-          ScheduledCallCreationMessage.CallType = function() {
+          ScheduledCallCreationMessage.CallType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "VOICE"] = 1;
             values[valuesById[2] = "VIDEO"] = 2;
             return values;
-          }();
+          })();
           return ScheduledCallCreationMessage;
-        }();
-        Message.ScheduledCallEditMessage = function() {
+        })();
+        Message.ScheduledCallEditMessage = (function() {
           function ScheduledCallEditMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -69708,15 +69708,15 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.ScheduledCallEditMessage";
           };
-          ScheduledCallEditMessage.EditType = function() {
+          ScheduledCallEditMessage.EditType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "CANCEL"] = 1;
             return values;
-          }();
+          })();
           return ScheduledCallEditMessage;
-        }();
-        Message.SecretEncryptedMessage = function() {
+        })();
+        Message.SecretEncryptedMessage = (function() {
           function SecretEncryptedMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -69910,7 +69910,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.SecretEncryptedMessage";
           };
-          SecretEncryptedMessage.SecretEncType = function() {
+          SecretEncryptedMessage.SecretEncType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "EVENT_EDIT"] = 1;
@@ -69919,10 +69919,10 @@ var init_WAProto = __esm({
             values[valuesById[4] = "POLL_EDIT"] = 4;
             values[valuesById[5] = "POLL_ADD_OPTION"] = 5;
             return values;
-          }();
+          })();
           return SecretEncryptedMessage;
-        }();
-        Message.SendPaymentMessage = function() {
+        })();
+        Message.SendPaymentMessage = (function() {
           function SendPaymentMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -70067,8 +70067,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.SendPaymentMessage";
           };
           return SendPaymentMessage;
-        }();
-        Message.SenderKeyDistributionMessage = function() {
+        })();
+        Message.SenderKeyDistributionMessage = (function() {
           function SenderKeyDistributionMessage3(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -70172,8 +70172,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.SenderKeyDistributionMessage";
           };
           return SenderKeyDistributionMessage3;
-        }();
-        Message.SplitPaymentMessage = function() {
+        })();
+        Message.SplitPaymentMessage = (function() {
           function SplitPaymentMessage(p) {
             this.participants = [];
             if (p) {
@@ -70395,8 +70395,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.SplitPaymentMessage";
           };
           return SplitPaymentMessage;
-        }();
-        Message.SplitPaymentParticipant = function() {
+        })();
+        Message.SplitPaymentParticipant = (function() {
           function SplitPaymentParticipant(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -70530,15 +70530,15 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.SplitPaymentParticipant";
           };
-          SplitPaymentParticipant.SplitPaymentStatus = function() {
+          SplitPaymentParticipant.SplitPaymentStatus = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "PENDING"] = 0;
             values[valuesById[1] = "PAID"] = 1;
             return values;
-          }();
+          })();
           return SplitPaymentParticipant;
-        }();
-        Message.StatusNotificationMessage = function() {
+        })();
+        Message.StatusNotificationMessage = (function() {
           function StatusNotificationMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -70682,17 +70682,17 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.StatusNotificationMessage";
           };
-          StatusNotificationMessage.StatusNotificationType = function() {
+          StatusNotificationMessage.StatusNotificationType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "STATUS_ADD_YOURS"] = 1;
             values[valuesById[2] = "STATUS_RESHARE"] = 2;
             values[valuesById[3] = "STATUS_QUESTION_ANSWER_RESHARE"] = 3;
             return values;
-          }();
+          })();
           return StatusNotificationMessage;
-        }();
-        Message.StatusQuestionAnswerMessage = function() {
+        })();
+        Message.StatusQuestionAnswerMessage = (function() {
           function StatusQuestionAnswerMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -70795,8 +70795,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.StatusQuestionAnswerMessage";
           };
           return StatusQuestionAnswerMessage;
-        }();
-        Message.StatusQuotedMessage = function() {
+        })();
+        Message.StatusQuotedMessage = (function() {
           function StatusQuotedMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -70948,14 +70948,14 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.StatusQuotedMessage";
           };
-          StatusQuotedMessage.StatusQuotedMessageType = function() {
+          StatusQuotedMessage.StatusQuotedMessageType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[1] = "QUESTION_ANSWER"] = 1;
             return values;
-          }();
+          })();
           return StatusQuotedMessage;
-        }();
-        Message.StatusStickerInteractionMessage = function() {
+        })();
+        Message.StatusStickerInteractionMessage = (function() {
           function StatusStickerInteractionMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -71089,15 +71089,15 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.StatusStickerInteractionMessage";
           };
-          StatusStickerInteractionMessage.StatusStickerType = function() {
+          StatusStickerInteractionMessage.StatusStickerType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "REACTION"] = 1;
             return values;
-          }();
+          })();
           return StatusStickerInteractionMessage;
-        }();
-        Message.StickerMessage = function() {
+        })();
+        Message.StickerMessage = (function() {
           function StickerMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -71646,8 +71646,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.StickerMessage";
           };
           return StickerMessage;
-        }();
-        Message.StickerPackMessage = function() {
+        })();
+        Message.StickerPackMessage = (function() {
           function StickerPackMessage(p) {
             this.stickers = [];
             if (p) {
@@ -72203,7 +72203,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.StickerPackMessage";
           };
-          StickerPackMessage.Sticker = function() {
+          StickerPackMessage.Sticker = (function() {
             function Sticker(p) {
               this.emojis = [];
               if (p) {
@@ -72409,17 +72409,17 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.StickerPackMessage.Sticker";
             };
             return Sticker;
-          }();
-          StickerPackMessage.StickerPackOrigin = function() {
+          })();
+          StickerPackMessage.StickerPackOrigin = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "FIRST_PARTY"] = 0;
             values[valuesById[1] = "THIRD_PARTY"] = 1;
             values[valuesById[2] = "USER_CREATED"] = 2;
             return values;
-          }();
+          })();
           return StickerPackMessage;
-        }();
-        Message.StickerSyncRMRMessage = function() {
+        })();
+        Message.StickerSyncRMRMessage = (function() {
           function StickerSyncRMRMessage(p) {
             this.filehash = [];
             if (p) {
@@ -72559,8 +72559,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.StickerSyncRMRMessage";
           };
           return StickerSyncRMRMessage;
-        }();
-        Message.TemplateButtonReplyMessage = function() {
+        })();
+        Message.TemplateButtonReplyMessage = (function() {
           function TemplateButtonReplyMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -72720,8 +72720,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.TemplateButtonReplyMessage";
           };
           return TemplateButtonReplyMessage;
-        }();
-        Message.TemplateMessage = function() {
+        })();
+        Message.TemplateMessage = (function() {
           function TemplateMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -72899,7 +72899,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.TemplateMessage";
           };
-          TemplateMessage.FourRowTemplate = function() {
+          TemplateMessage.FourRowTemplate = (function() {
             function FourRowTemplate(p) {
               this.buttons = [];
               if (p) {
@@ -73124,8 +73124,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.TemplateMessage.FourRowTemplate";
             };
             return FourRowTemplate;
-          }();
-          TemplateMessage.HydratedFourRowTemplate = function() {
+          })();
+          TemplateMessage.HydratedFourRowTemplate = (function() {
             function HydratedFourRowTemplate(p) {
               this.hydratedButtons = [];
               if (p) {
@@ -73382,10 +73382,10 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.Message.TemplateMessage.HydratedFourRowTemplate";
             };
             return HydratedFourRowTemplate;
-          }();
+          })();
           return TemplateMessage;
-        }();
-        Message.URLMetadata = function() {
+        })();
+        Message.URLMetadata = (function() {
           function URLMetadata(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -73467,8 +73467,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.URLMetadata";
           };
           return URLMetadata;
-        }();
-        Message.VideoEndCard = function() {
+        })();
+        Message.VideoEndCard = (function() {
           function VideoEndCard(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -73588,8 +73588,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.VideoEndCard";
           };
           return VideoEndCard;
-        }();
-        Message.VideoMessage = function() {
+        })();
+        Message.VideoMessage = (function() {
           function VideoMessage(p) {
             this.interactiveAnnotations = [];
             this.annotations = [];
@@ -74388,23 +74388,23 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.VideoMessage";
           };
-          VideoMessage.Attribution = function() {
+          VideoMessage.Attribution = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "NONE"] = 0;
             values[valuesById[1] = "GIPHY"] = 1;
             values[valuesById[2] = "TENOR"] = 2;
             values[valuesById[3] = "KLIPY"] = 3;
             return values;
-          }();
-          VideoMessage.VideoSourceType = function() {
+          })();
+          VideoMessage.VideoSourceType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "USER_VIDEO"] = 0;
             values[valuesById[1] = "AI_GENERATED"] = 1;
             return values;
-          }();
+          })();
           return VideoMessage;
-        }();
-        Message.SplitPaymentUpdateMessage = function() {
+        })();
+        Message.SplitPaymentUpdateMessage = (function() {
           function SplitPaymentUpdateMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -74497,8 +74497,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.SplitPaymentUpdateMessage";
           };
           return SplitPaymentUpdateMessage;
-        }();
-        Message.MusicMessage = function() {
+        })();
+        Message.MusicMessage = (function() {
           function MusicMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -74672,7 +74672,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.Message.MusicMessage";
           };
-          MusicMessage.Lyrics = function() {
+          MusicMessage.Lyrics = (function() {
             function Lyrics(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -74764,7 +74764,7 @@ var init_WAProto = __esm({
               }
               return typeUrlPrefix + "/proto.Message.MusicMessage.Lyrics";
             };
-            Lyrics.Line = function() {
+            Lyrics.Line = (function() {
               function Line(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -74930,7 +74930,7 @@ var init_WAProto = __esm({
                 }
                 return typeUrlPrefix + "/proto.Message.MusicMessage.Lyrics.Line";
               };
-              Line.WordOffset = function() {
+              Line.WordOffset = (function() {
                 function WordOffset(p) {
                   if (p) {
                     for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -75089,14 +75089,14 @@ var init_WAProto = __esm({
                   return typeUrlPrefix + "/proto.Message.MusicMessage.Lyrics.Line.WordOffset";
                 };
                 return WordOffset;
-              }();
+              })();
               return Line;
-            }();
+            })();
             return Lyrics;
-          }();
+          })();
           return MusicMessage;
-        }();
-        Message.StatusLinkPreviewMetadata = function() {
+        })();
+        Message.StatusLinkPreviewMetadata = (function() {
           function StatusLinkPreviewMetadata(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -75170,8 +75170,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.StatusLinkPreviewMetadata";
           };
           return StatusLinkPreviewMetadata;
-        }();
-        Message.BotHistoryShareSyncMetadata = function() {
+        })();
+        Message.BotHistoryShareSyncMetadata = (function() {
           function BotHistoryShareSyncMetadata(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -75312,8 +75312,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.BotHistoryShareSyncMetadata";
           };
           return BotHistoryShareSyncMetadata;
-        }();
-        Message.HistoryShareMessageEntry = function() {
+        })();
+        Message.HistoryShareMessageEntry = (function() {
           function HistoryShareMessageEntry(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -75417,8 +75417,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.HistoryShareMessageEntry";
           };
           return HistoryShareMessageEntry;
-        }();
-        Message.MarkAsVerifiedAction = function() {
+        })();
+        Message.MarkAsVerifiedAction = (function() {
           function MarkAsVerifiedAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -75570,8 +75570,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.MarkAsVerifiedAction";
           };
           return MarkAsVerifiedAction;
-        }();
-        Message.ChatAnimatedWallpaper = function() {
+        })();
+        Message.ChatAnimatedWallpaper = (function() {
           function ChatAnimatedWallpaper(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -75672,8 +75672,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.ChatAnimatedWallpaper";
           };
           return ChatAnimatedWallpaper;
-        }();
-        Message.SharedDeviceContactHashKeyShare = function() {
+        })();
+        Message.SharedDeviceContactHashKeyShare = (function() {
           function SharedDeviceContactHashKeyShare(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -75766,8 +75766,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.SharedDeviceContactHashKeyShare";
           };
           return SharedDeviceContactHashKeyShare;
-        }();
-        Message.SharedDeviceContactHashKey = function() {
+        })();
+        Message.SharedDeviceContactHashKey = (function() {
           function SharedDeviceContactHashKey(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -75890,8 +75890,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.SharedDeviceContactHashKey";
           };
           return SharedDeviceContactHashKey;
-        }();
-        Message.SharedDeviceContactHashKeyRequest = function() {
+        })();
+        Message.SharedDeviceContactHashKeyRequest = (function() {
           function SharedDeviceContactHashKeyRequest(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -75973,8 +75973,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.SharedDeviceContactHashKeyRequest";
           };
           return SharedDeviceContactHashKeyRequest;
-        }();
-        Message.CoexConnectionDescriptor = function() {
+        })();
+        Message.CoexConnectionDescriptor = (function() {
           function CoexConnectionDescriptor(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -76085,10 +76085,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.Message.CoexConnectionDescriptor";
           };
           return CoexConnectionDescriptor;
-        }();
+        })();
         return Message;
-      }();
-      proto2.MessageAddOn = function() {
+      })();
+      proto2.MessageAddOn = (function() {
         function MessageAddOn(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -76384,7 +76384,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.MessageAddOn";
         };
-        MessageAddOn.MessageAddOnType = function() {
+        MessageAddOn.MessageAddOnType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNDEFINED"] = 0;
           values[valuesById[1] = "REACTION"] = 1;
@@ -76392,10 +76392,10 @@ var init_WAProto = __esm({
           values[valuesById[3] = "POLL_UPDATE"] = 3;
           values[valuesById[4] = "PIN_IN_CHAT"] = 4;
           return values;
-        }();
+        })();
         return MessageAddOn;
-      }();
-      proto2.MessageAddOnContextInfo = function() {
+      })();
+      proto2.MessageAddOnContextInfo = (function() {
         function MessageAddOnContextInfo(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -76509,8 +76509,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.MessageAddOnContextInfo";
         };
         return MessageAddOnContextInfo;
-      }();
-      proto2.MessageAssociation = function() {
+      })();
+      proto2.MessageAssociation = (function() {
         function MessageAssociation(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -76720,7 +76720,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.MessageAssociation";
         };
-        MessageAssociation.AssociationType = function() {
+        MessageAssociation.AssociationType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN"] = 0;
           values[valuesById[1] = "MEDIA_ALBUM"] = 1;
@@ -76744,10 +76744,10 @@ var init_WAProto = __esm({
           values[valuesById[19] = "HEVC_VIDEO_DUAL_UPLOAD"] = 19;
           values[valuesById[20] = "POLL_ADD_OPTION"] = 20;
           return values;
-        }();
+        })();
         return MessageAssociation;
-      }();
-      proto2.MessageContextInfo = function() {
+      })();
+      proto2.MessageContextInfo = (function() {
         function MessageContextInfo(p) {
           this.threadId = [];
           if (p) {
@@ -77294,15 +77294,15 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.MessageContextInfo";
         };
-        MessageContextInfo.MessageAddonExpiryType = function() {
+        MessageContextInfo.MessageAddonExpiryType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[1] = "STATIC"] = 1;
           values[valuesById[2] = "DEPENDENT_ON_PARENT"] = 2;
           return values;
-        }();
+        })();
         return MessageContextInfo;
-      }();
-      proto2.MessageKey = function() {
+      })();
+      proto2.MessageKey = (function() {
         function MessageKey(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -77441,8 +77441,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.MessageKey";
         };
         return MessageKey;
-      }();
-      proto2.MessageSecretMessage = function() {
+      })();
+      proto2.MessageSecretMessage = (function() {
         function MessageSecretMessage(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -77568,8 +77568,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.MessageSecretMessage";
         };
         return MessageSecretMessage;
-      }();
-      proto2.Money = function() {
+      })();
+      proto2.Money = (function() {
         function Money(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -77699,8 +77699,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.Money";
         };
         return Money;
-      }();
-      proto2.MsgOpaqueData = function() {
+      })();
+      proto2.MsgOpaqueData = (function() {
         function MsgOpaqueData(p) {
           this.pollOptions = [];
           if (p) {
@@ -79106,7 +79106,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.MsgOpaqueData";
         };
-        MsgOpaqueData.EventLocation = function() {
+        MsgOpaqueData.EventLocation = (function() {
           function EventLocation(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -79286,15 +79286,15 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.MsgOpaqueData.EventLocation";
           };
           return EventLocation;
-        }();
-        MsgOpaqueData.PollContentType = function() {
+        })();
+        MsgOpaqueData.PollContentType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN"] = 0;
           values[valuesById[1] = "TEXT"] = 1;
           values[valuesById[2] = "IMAGE"] = 2;
           return values;
-        }();
-        MsgOpaqueData.PollOption = function() {
+        })();
+        MsgOpaqueData.PollOption = (function() {
           function PollOption(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -79452,14 +79452,14 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.MsgOpaqueData.PollOption";
           };
           return PollOption;
-        }();
-        MsgOpaqueData.PollType = function() {
+        })();
+        MsgOpaqueData.PollType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "POLL"] = 0;
           values[valuesById[1] = "QUIZ"] = 1;
           return values;
-        }();
-        MsgOpaqueData.PollVoteSnapshot = function() {
+        })();
+        MsgOpaqueData.PollVoteSnapshot = (function() {
           function PollVoteSnapshot(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -79562,8 +79562,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.MsgOpaqueData.PollVoteSnapshot";
           };
           return PollVoteSnapshot;
-        }();
-        MsgOpaqueData.PollVotesSnapshot = function() {
+        })();
+        MsgOpaqueData.PollVotesSnapshot = (function() {
           function PollVotesSnapshot(p) {
             this.pollVotes = [];
             if (p) {
@@ -79656,8 +79656,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.MsgOpaqueData.PollVotesSnapshot";
           };
           return PollVotesSnapshot;
-        }();
-        MsgOpaqueData.MusicData = function() {
+        })();
+        MsgOpaqueData.MusicData = (function() {
           function MusicData(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -80139,7 +80139,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.MsgOpaqueData.MusicData";
           };
-          MusicData.LyricsLine = function() {
+          MusicData.LyricsLine = (function() {
             function LyricsLine(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -80288,7 +80288,7 @@ var init_WAProto = __esm({
               }
               return typeUrlPrefix + "/proto.MsgOpaqueData.MusicData.LyricsLine";
             };
-            LyricsLine.WordOffset = function() {
+            LyricsLine.WordOffset = (function() {
               function WordOffset(p) {
                 if (p) {
                   for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -80427,14 +80427,14 @@ var init_WAProto = __esm({
                 return typeUrlPrefix + "/proto.MsgOpaqueData.MusicData.LyricsLine.WordOffset";
               };
               return WordOffset;
-            }();
+            })();
             return LyricsLine;
-          }();
+          })();
           return MusicData;
-        }();
+        })();
         return MsgOpaqueData;
-      }();
-      proto2.MsgRowOpaqueData = function() {
+      })();
+      proto2.MsgRowOpaqueData = (function() {
         function MsgRowOpaqueData(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -80539,8 +80539,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.MsgRowOpaqueData";
         };
         return MsgRowOpaqueData;
-      }();
-      proto2.MutationProps = function() {
+      })();
+      proto2.MutationProps = (function() {
         const valuesById = {}, values = Object.create(valuesById);
         values[valuesById[2] = "STAR_ACTION"] = 2;
         values[valuesById[3] = "CONTACT_ACTION"] = 3;
@@ -80629,8 +80629,8 @@ var init_WAProto = __esm({
         values[valuesById[10002] = "BUSINESS_BROADCAST_ACTION"] = 10002;
         values[valuesById[10003] = "AI_THREAD_DELETE_ACTION"] = 10003;
         return values;
-      }();
-      proto2.NoiseCertificate = function() {
+      })();
+      proto2.NoiseCertificate = (function() {
         function NoiseCertificate(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -80736,7 +80736,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.NoiseCertificate";
         };
-        NoiseCertificate.Details = function() {
+        NoiseCertificate.Details = (function() {
           function Details(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -80907,10 +80907,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.NoiseCertificate.Details";
           };
           return Details;
-        }();
+        })();
         return NoiseCertificate;
-      }();
-      proto2.NotificationMessageInfo = function() {
+      })();
+      proto2.NotificationMessageInfo = (function() {
         function NotificationMessageInfo(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -81063,8 +81063,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.NotificationMessageInfo";
         };
         return NotificationMessageInfo;
-      }();
-      proto2.NotificationSettings = function() {
+      })();
+      proto2.NotificationSettings = (function() {
         function NotificationSettings(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -81241,8 +81241,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.NotificationSettings";
         };
         return NotificationSettings;
-      }();
-      proto2.PairingRequest = function() {
+      })();
+      proto2.PairingRequest = (function() {
         function PairingRequest(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -81371,8 +81371,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.PairingRequest";
         };
         return PairingRequest;
-      }();
-      proto2.PastParticipant = function() {
+      })();
+      proto2.PastParticipant = (function() {
         function PastParticipant(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -81514,15 +81514,15 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.PastParticipant";
         };
-        PastParticipant.LeaveReason = function() {
+        PastParticipant.LeaveReason = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "LEFT"] = 0;
           values[valuesById[1] = "REMOVED"] = 1;
           return values;
-        }();
+        })();
         return PastParticipant;
-      }();
-      proto2.PastParticipants = function() {
+      })();
+      proto2.PastParticipants = (function() {
         function PastParticipants(p) {
           this.pastParticipants = [];
           if (p) {
@@ -81635,8 +81635,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.PastParticipants";
         };
         return PastParticipants;
-      }();
-      proto2.PatchDebugData = function() {
+      })();
+      proto2.PatchDebugData = (function() {
         function PatchDebugData(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -81978,7 +81978,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.PatchDebugData";
         };
-        PatchDebugData.Platform = function() {
+        PatchDebugData.Platform = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "ANDROID"] = 0;
           values[valuesById[1] = "SMBA"] = 1;
@@ -81993,10 +81993,10 @@ var init_WAProto = __esm({
           values[valuesById[10] = "WEARM"] = 10;
           values[valuesById[11] = "CAPI"] = 11;
           return values;
-        }();
+        })();
         return PatchDebugData;
-      }();
-      proto2.PaymentBackground = function() {
+      })();
+      proto2.PaymentBackground = (function() {
         function PaymentBackground(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -82273,7 +82273,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.PaymentBackground";
         };
-        PaymentBackground.MediaData = function() {
+        PaymentBackground.MediaData = (function() {
           function MediaData(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -82450,16 +82450,16 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.PaymentBackground.MediaData";
           };
           return MediaData;
-        }();
-        PaymentBackground.Type = function() {
+        })();
+        PaymentBackground.Type = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN"] = 0;
           values[valuesById[1] = "DEFAULT"] = 1;
           return values;
-        }();
+        })();
         return PaymentBackground;
-      }();
-      proto2.PaymentInfo = function() {
+      })();
+      proto2.PaymentInfo = (function() {
         function PaymentInfo(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -83003,13 +83003,13 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.PaymentInfo";
         };
-        PaymentInfo.Currency = function() {
+        PaymentInfo.Currency = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN_CURRENCY"] = 0;
           values[valuesById[1] = "INR"] = 1;
           return values;
-        }();
-        PaymentInfo.Status = function() {
+        })();
+        PaymentInfo.Status = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN_STATUS"] = 0;
           values[valuesById[1] = "PROCESSING"] = 1;
@@ -83024,8 +83024,8 @@ var init_WAProto = __esm({
           values[valuesById[10] = "WAITING_FOR_PAYER"] = 10;
           values[valuesById[11] = "WAITING"] = 11;
           return values;
-        }();
-        PaymentInfo.TxnStatus = function() {
+        })();
+        PaymentInfo.TxnStatus = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN"] = 0;
           values[valuesById[1] = "PENDING_SETUP"] = 1;
@@ -83060,10 +83060,10 @@ var init_WAProto = __esm({
           values[valuesById[30] = "REVERSAL_PENDING"] = 30;
           values[valuesById[31] = "REFUND_PENDING"] = 31;
           return values;
-        }();
+        })();
         return PaymentInfo;
-      }();
-      proto2.PhoneNumberToLIDMapping = function() {
+      })();
+      proto2.PhoneNumberToLIDMapping = (function() {
         function PhoneNumberToLIDMapping(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -83164,8 +83164,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.PhoneNumberToLIDMapping";
         };
         return PhoneNumberToLIDMapping;
-      }();
-      proto2.PhotoChange = function() {
+      })();
+      proto2.PhotoChange = (function() {
         function PhotoChange(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -83291,8 +83291,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.PhotoChange";
         };
         return PhotoChange;
-      }();
-      proto2.PinInChat = function() {
+      })();
+      proto2.PinInChat = (function() {
         function PinInChat(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -83490,16 +83490,16 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.PinInChat";
         };
-        PinInChat.Type = function() {
+        PinInChat.Type = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN_TYPE"] = 0;
           values[valuesById[1] = "PIN_FOR_ALL"] = 1;
           values[valuesById[2] = "UNPIN_FOR_ALL"] = 2;
           return values;
-        }();
+        })();
         return PinInChat;
-      }();
-      proto2.Point = function() {
+      })();
+      proto2.Point = (function() {
         function Point(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -83638,8 +83638,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.Point";
         };
         return Point;
-      }();
-      proto2.PollAdditionalMetadata = function() {
+      })();
+      proto2.PollAdditionalMetadata = (function() {
         function PollAdditionalMetadata(p) {
           this.pollNameHashHistory = [];
           if (p) {
@@ -83826,7 +83826,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.PollAdditionalMetadata";
         };
-        PollAdditionalMetadata.PollNameHashHistoryEntry = function() {
+        PollAdditionalMetadata.PollNameHashHistoryEntry = (function() {
           function PollNameHashHistoryEntry(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -83930,8 +83930,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.PollAdditionalMetadata.PollNameHashHistoryEntry";
           };
           return PollNameHashHistoryEntry;
-        }();
-        PollAdditionalMetadata.PollOptionReplayEntry = function() {
+        })();
+        PollAdditionalMetadata.PollOptionReplayEntry = (function() {
           function PollOptionReplayEntry(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -84141,8 +84141,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.PollAdditionalMetadata.PollOptionReplayEntry";
           };
           return PollOptionReplayEntry;
-        }();
-        PollAdditionalMetadata.PollOptionReplayBase = function() {
+        })();
+        PollAdditionalMetadata.PollOptionReplayBase = (function() {
           function PollOptionReplayBase(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -84292,7 +84292,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.PollAdditionalMetadata.PollOptionReplayBase";
           };
-          PollOptionReplayBase.Option = function() {
+          PollOptionReplayBase.Option = (function() {
             function Option(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -84427,12 +84427,12 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.PollAdditionalMetadata.PollOptionReplayBase.Option";
             };
             return Option;
-          }();
+          })();
           return PollOptionReplayBase;
-        }();
+        })();
         return PollAdditionalMetadata;
-      }();
-      proto2.PollEncValue = function() {
+      })();
+      proto2.PollEncValue = (function() {
         function PollEncValue(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -84539,8 +84539,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.PollEncValue";
         };
         return PollEncValue;
-      }();
-      proto2.PollUpdate = function() {
+      })();
+      proto2.PollUpdate = (function() {
         function PollUpdate(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -84743,8 +84743,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.PollUpdate";
         };
         return PollUpdate;
-      }();
-      proto2.PreKeyRecordStructure = function() {
+      })();
+      proto2.PreKeyRecordStructure = (function() {
         function PreKeyRecordStructure(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -84870,8 +84870,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.PreKeyRecordStructure";
         };
         return PreKeyRecordStructure;
-      }();
-      proto2.PreKeySignalMessage = function() {
+      })();
+      proto2.PreKeySignalMessage = (function() {
         function PreKeySignalMessage(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -85098,8 +85098,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.PreKeySignalMessage";
         };
         return PreKeySignalMessage;
-      }();
-      proto2.PremiumMessageInfo = function() {
+      })();
+      proto2.PremiumMessageInfo = (function() {
         function PremiumMessageInfo(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -85181,8 +85181,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.PremiumMessageInfo";
         };
         return PremiumMessageInfo;
-      }();
-      proto2.PrimaryEphemeralIdentity = function() {
+      })();
+      proto2.PrimaryEphemeralIdentity = (function() {
         function PrimaryEphemeralIdentity(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -85289,15 +85289,15 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.PrimaryEphemeralIdentity";
         };
         return PrimaryEphemeralIdentity;
-      }();
-      proto2.PrivacySystemMessage = function() {
+      })();
+      proto2.PrivacySystemMessage = (function() {
         const valuesById = {}, values = Object.create(valuesById);
         values[valuesById[1] = "E2EE_MSG"] = 1;
         values[valuesById[2] = "NE2EE_SELF"] = 2;
         values[valuesById[3] = "NE2EE_OTHER"] = 3;
         return values;
-      }();
-      proto2.ProcessedVideo = function() {
+      })();
+      proto2.ProcessedVideo = (function() {
         function ProcessedVideo(p) {
           this.capabilities = [];
           if (p) {
@@ -85555,17 +85555,17 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.ProcessedVideo";
         };
-        ProcessedVideo.VideoQuality = function() {
+        ProcessedVideo.VideoQuality = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNDEFINED"] = 0;
           values[valuesById[1] = "LOW"] = 1;
           values[valuesById[2] = "MID"] = 2;
           values[valuesById[3] = "HIGH"] = 3;
           return values;
-        }();
+        })();
         return ProcessedVideo;
-      }();
-      proto2.ProloguePayload = function() {
+      })();
+      proto2.ProloguePayload = (function() {
         function ProloguePayload(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -85671,8 +85671,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.ProloguePayload";
         };
         return ProloguePayload;
-      }();
-      proto2.Pushname = function() {
+      })();
+      proto2.Pushname = (function() {
         function Pushname(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -85773,8 +85773,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.Pushname";
         };
         return Pushname;
-      }();
-      proto2.QuarantinedMessage = function() {
+      })();
+      proto2.QuarantinedMessage = (function() {
         function QuarantinedMessage(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -85878,8 +85878,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.QuarantinedMessage";
         };
         return QuarantinedMessage;
-      }();
-      proto2.Reaction = function() {
+      })();
+      proto2.Reaction = (function() {
         function Reaction(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -86049,8 +86049,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.Reaction";
         };
         return Reaction;
-      }();
-      proto2.RecentEmojiWeight = function() {
+      })();
+      proto2.RecentEmojiWeight = (function() {
         function RecentEmojiWeight(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -86151,8 +86151,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.RecentEmojiWeight";
         };
         return RecentEmojiWeight;
-      }();
-      proto2.RecordStructure = function() {
+      })();
+      proto2.RecordStructure = (function() {
         function RecordStructure(p) {
           this.previousSessions = [];
           if (p) {
@@ -86267,8 +86267,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.RecordStructure";
         };
         return RecordStructure;
-      }();
-      proto2.Reportable = function() {
+      })();
+      proto2.Reportable = (function() {
         function Reportable(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -86407,8 +86407,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.Reportable";
         };
         return Reportable;
-      }();
-      proto2.BotHistoryShareMetadata = function() {
+      })();
+      proto2.BotHistoryShareMetadata = (function() {
         function BotHistoryShareMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -86501,8 +86501,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotHistoryShareMetadata";
         };
         return BotHistoryShareMetadata;
-      }();
-      proto2.AIProvenance = function() {
+      })();
+      proto2.AIProvenance = (function() {
         function AIProvenance(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -86606,7 +86606,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.AIProvenance";
         };
-        AIProvenance.Metadata = function() {
+        AIProvenance.Metadata = (function() {
           function Metadata(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -86707,10 +86707,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.AIProvenance.Metadata";
           };
           return Metadata;
-        }();
+        })();
         return AIProvenance;
-      }();
-      proto2.IdentityVerificationState = function() {
+      })();
+      proto2.IdentityVerificationState = (function() {
         function IdentityVerificationState(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -86821,8 +86821,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.IdentityVerificationState";
         };
         return IdentityVerificationState;
-      }();
-      proto2.CoexStateSync = function() {
+      })();
+      proto2.CoexStateSync = (function() {
         function CoexStateSync(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -86914,7 +86914,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.CoexStateSync";
         };
-        CoexStateSync.CollectionMutations = function() {
+        CoexStateSync.CollectionMutations = (function() {
           function CollectionMutations(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -87026,8 +87026,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.CoexStateSync.CollectionMutations";
           };
           return CollectionMutations;
-        }();
-        CoexStateSync.Mutation = function() {
+        })();
+        CoexStateSync.Mutation = (function() {
           function Mutation(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -87180,10 +87180,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.CoexStateSync.Mutation";
           };
           return Mutation;
-        }();
+        })();
         return CoexStateSync;
-      }();
-      proto2.NonE2EEAttestation = function() {
+      })();
+      proto2.NonE2EEAttestation = (function() {
         function NonE2EEAttestation(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -87265,8 +87265,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.NonE2EEAttestation";
         };
         return NonE2EEAttestation;
-      }();
-      proto2.BizAIMetadataSync = function() {
+      })();
+      proto2.BizAIMetadataSync = (function() {
         function BizAIMetadataSync(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -87349,7 +87349,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.BizAIMetadataSync";
         };
-        BizAIMetadataSync.ServerEvent = function() {
+        BizAIMetadataSync.ServerEvent = (function() {
           function ServerEvent(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -87451,7 +87451,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.BizAIMetadataSync.ServerEvent";
           };
-          ServerEvent.AgentOnboardingStarted = function() {
+          ServerEvent.AgentOnboardingStarted = (function() {
             function AgentOnboardingStarted(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -87543,12 +87543,12 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.BizAIMetadataSync.ServerEvent.AgentOnboardingStarted";
             };
             return AgentOnboardingStarted;
-          }();
+          })();
           return ServerEvent;
-        }();
+        })();
         return BizAIMetadataSync;
-      }();
-      proto2.ACP2Setting = function() {
+      })();
+      proto2.ACP2Setting = (function() {
         function ACP2Setting(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -87697,8 +87697,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.ACP2Setting";
         };
         return ACP2Setting;
-      }();
-      proto2.RecoverableHistoryConversation = function() {
+      })();
+      proto2.RecoverableHistoryConversation = (function() {
         function RecoverableHistoryConversation(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -87799,8 +87799,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.RecoverableHistoryConversation";
         };
         return RecoverableHistoryConversation;
-      }();
-      proto2.EventInviteAdditionalMetadata = function() {
+      })();
+      proto2.EventInviteAdditionalMetadata = (function() {
         function EventInviteAdditionalMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -87968,8 +87968,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.EventInviteAdditionalMetadata";
         };
         return EventInviteAdditionalMetadata;
-      }();
-      proto2.OmittedConversationMetadata = function() {
+      })();
+      proto2.OmittedConversationMetadata = (function() {
         function OmittedConversationMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -88167,8 +88167,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.OmittedConversationMetadata";
         };
         return OmittedConversationMetadata;
-      }();
-      proto2.BotInterjectionMetadata = function() {
+      })();
+      proto2.BotInterjectionMetadata = (function() {
         function BotInterjectionMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -88278,8 +88278,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.BotInterjectionMetadata";
         };
         return BotInterjectionMetadata;
-      }();
-      proto2.GroupRootKey = function() {
+      })();
+      proto2.GroupRootKey = (function() {
         function GroupRootKey(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -88402,8 +88402,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.GroupRootKey";
         };
         return GroupRootKey;
-      }();
-      proto2.GroupRootKeyRequest = function() {
+      })();
+      proto2.GroupRootKeyRequest = (function() {
         function GroupRootKeyRequest(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -88485,8 +88485,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.GroupRootKeyRequest";
         };
         return GroupRootKeyRequest;
-      }();
-      proto2.MembershipFormKeyFingerprintVerification = function() {
+      })();
+      proto2.MembershipFormKeyFingerprintVerification = (function() {
         function MembershipFormKeyFingerprintVerification(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -88609,8 +88609,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.MembershipFormKeyFingerprintVerification";
         };
         return MembershipFormKeyFingerprintVerification;
-      }();
-      proto2.StatusPixKey = function() {
+      })();
+      proto2.StatusPixKey = (function() {
         function StatusPixKey(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -88730,8 +88730,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.StatusPixKey";
         };
         return StatusPixKey;
-      }();
-      proto2.ReportingTokenInfo = function() {
+      })();
+      proto2.ReportingTokenInfo = (function() {
         function ReportingTokenInfo(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -88845,8 +88845,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.ReportingTokenInfo";
         };
         return ReportingTokenInfo;
-      }();
-      proto2.ScheduledMessageMetadata = function() {
+      })();
+      proto2.ScheduledMessageMetadata = (function() {
         function ScheduledMessageMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -88979,8 +88979,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.ScheduledMessageMetadata";
         };
         return ScheduledMessageMetadata;
-      }();
-      proto2.SenderKeyDistributionMessage = function() {
+      })();
+      proto2.SenderKeyDistributionMessage = (function() {
         function SenderKeyDistributionMessage3(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -89125,8 +89125,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.SenderKeyDistributionMessage";
         };
         return SenderKeyDistributionMessage3;
-      }();
-      proto2.SenderKeyMessage = function() {
+      })();
+      proto2.SenderKeyMessage = (function() {
         function SenderKeyMessage2(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -89249,8 +89249,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.SenderKeyMessage";
         };
         return SenderKeyMessage2;
-      }();
-      proto2.SenderKeyRecordStructure = function() {
+      })();
+      proto2.SenderKeyRecordStructure = (function() {
         function SenderKeyRecordStructure(p) {
           this.senderKeyStates = [];
           if (p) {
@@ -89343,8 +89343,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.SenderKeyRecordStructure";
         };
         return SenderKeyRecordStructure;
-      }();
-      proto2.SenderKeyStateStructure = function() {
+      })();
+      proto2.SenderKeyStateStructure = (function() {
         function SenderKeyStateStructure(p) {
           this.senderMessageKeys = [];
           if (p) {
@@ -89498,7 +89498,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.SenderKeyStateStructure";
         };
-        SenderKeyStateStructure.SenderChainKey = function() {
+        SenderKeyStateStructure.SenderChainKey = (function() {
           function SenderChainKey2(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -89602,8 +89602,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SenderKeyStateStructure.SenderChainKey";
           };
           return SenderChainKey2;
-        }();
-        SenderKeyStateStructure.SenderMessageKey = function() {
+        })();
+        SenderKeyStateStructure.SenderMessageKey = (function() {
           function SenderMessageKey2(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -89707,8 +89707,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SenderKeyStateStructure.SenderMessageKey";
           };
           return SenderMessageKey2;
-        }();
-        SenderKeyStateStructure.SenderSigningKey = function() {
+        })();
+        SenderKeyStateStructure.SenderSigningKey = (function() {
           function SenderSigningKey(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -89815,10 +89815,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SenderKeyStateStructure.SenderSigningKey";
           };
           return SenderSigningKey;
-        }();
+        })();
         return SenderKeyStateStructure;
-      }();
-      proto2.ServerErrorReceipt = function() {
+      })();
+      proto2.ServerErrorReceipt = (function() {
         function ServerErrorReceipt(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -89919,8 +89919,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.ServerErrorReceipt";
         };
         return ServerErrorReceipt;
-      }();
-      proto2.SessionStructure = function() {
+      })();
+      proto2.SessionStructure = (function() {
         function SessionStructure(p) {
           this.receiverChains = [];
           if (p) {
@@ -90259,7 +90259,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.SessionStructure";
         };
-        SessionStructure.Chain = function() {
+        SessionStructure.Chain = (function() {
           function Chain(p) {
             this.messageKeys = [];
             if (p) {
@@ -90417,7 +90417,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.SessionStructure.Chain";
           };
-          Chain.ChainKey = function() {
+          Chain.ChainKey = (function() {
             function ChainKey(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -90521,8 +90521,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.SessionStructure.Chain.ChainKey";
             };
             return ChainKey;
-          }();
-          Chain.MessageKey = function() {
+          })();
+          Chain.MessageKey = (function() {
             function MessageKey(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -90670,10 +90670,10 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.SessionStructure.Chain.MessageKey";
             };
             return MessageKey;
-          }();
+          })();
           return Chain;
-        }();
-        SessionStructure.PendingKeyExchange = function() {
+        })();
+        SessionStructure.PendingKeyExchange = (function() {
           function PendingKeyExchange(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -90887,8 +90887,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SessionStructure.PendingKeyExchange";
           };
           return PendingKeyExchange;
-        }();
-        SessionStructure.PendingPreKey = function() {
+        })();
+        SessionStructure.PendingPreKey = (function() {
           function PendingPreKey(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -91052,10 +91052,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SessionStructure.PendingPreKey";
           };
           return PendingPreKey;
-        }();
+        })();
         return SessionStructure;
-      }();
-      proto2.SessionTransparencyMetadata = function() {
+      })();
+      proto2.SessionTransparencyMetadata = (function() {
         function SessionTransparencyMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -91188,14 +91188,14 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.SessionTransparencyMetadata";
         };
         return SessionTransparencyMetadata;
-      }();
-      proto2.SessionTransparencyType = function() {
+      })();
+      proto2.SessionTransparencyType = (function() {
         const valuesById = {}, values = Object.create(valuesById);
         values[valuesById[0] = "UNKNOWN_TYPE"] = 0;
         values[valuesById[1] = "NY_AI_SAFETY_DISCLAIMER"] = 1;
         return values;
-      }();
-      proto2.SignalMessage = function() {
+      })();
+      proto2.SignalMessage = (function() {
         function SignalMessage(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -91340,8 +91340,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.SignalMessage";
         };
         return SignalMessage;
-      }();
-      proto2.SignedPreKeyRecordStructure = function() {
+      })();
+      proto2.SignedPreKeyRecordStructure = (function() {
         function SignedPreKeyRecordStructure(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -91518,8 +91518,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.SignedPreKeyRecordStructure";
         };
         return SignedPreKeyRecordStructure;
-      }();
-      proto2.StatusAttribution = function() {
+      })();
+      proto2.StatusAttribution = (function() {
         function StatusAttribution(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -91799,7 +91799,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.StatusAttribution";
         };
-        StatusAttribution.AiCreatedAttribution = function() {
+        StatusAttribution.AiCreatedAttribution = (function() {
           function AiCreatedAttribution(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -91893,15 +91893,15 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.StatusAttribution.AiCreatedAttribution";
           };
-          AiCreatedAttribution.Source = function() {
+          AiCreatedAttribution.Source = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "STATUS_MIMICRY"] = 1;
             return values;
-          }();
+          })();
           return AiCreatedAttribution;
-        }();
-        StatusAttribution.ExternalShare = function() {
+        })();
+        StatusAttribution.ExternalShare = (function() {
           function ExternalShare(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -92096,7 +92096,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.StatusAttribution.ExternalShare";
           };
-          ExternalShare.Source = function() {
+          ExternalShare.Source = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "INSTAGRAM"] = 1;
@@ -92112,10 +92112,10 @@ var init_WAProto = __esm({
             values[valuesById[11] = "SOUNDCLOUD"] = 11;
             values[valuesById[12] = "SHAZAM"] = 12;
             return values;
-          }();
+          })();
           return ExternalShare;
-        }();
-        StatusAttribution.GroupStatus = function() {
+        })();
+        StatusAttribution.GroupStatus = (function() {
           function GroupStatus(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -92197,8 +92197,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.StatusAttribution.GroupStatus";
           };
           return GroupStatus;
-        }();
-        StatusAttribution.Music = function() {
+        })();
+        StatusAttribution.Music = (function() {
           function Music(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -92375,8 +92375,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.StatusAttribution.Music";
           };
           return Music;
-        }();
-        StatusAttribution.RLAttribution = function() {
+        })();
+        StatusAttribution.RLAttribution = (function() {
           function RLAttribution(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -92478,17 +92478,17 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.StatusAttribution.RLAttribution";
           };
-          RLAttribution.Source = function() {
+          RLAttribution.Source = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "RAY_BAN_META_GLASSES"] = 1;
             values[valuesById[2] = "OAKLEY_META_GLASSES"] = 2;
             values[valuesById[3] = "HYPERNOVA_GLASSES"] = 3;
             return values;
-          }();
+          })();
           return RLAttribution;
-        }();
-        StatusAttribution.StatusReshare = function() {
+        })();
+        StatusAttribution.StatusReshare = (function() {
           function StatusReshare(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -92615,7 +92615,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.StatusAttribution.StatusReshare";
           };
-          StatusReshare.Metadata = function() {
+          StatusReshare.Metadata = (function() {
             function Metadata(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -92754,8 +92754,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.StatusAttribution.StatusReshare.Metadata";
             };
             return Metadata;
-          }();
-          StatusReshare.Source = function() {
+          })();
+          StatusReshare.Source = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "INTERNAL_RESHARE"] = 1;
@@ -92763,10 +92763,10 @@ var init_WAProto = __esm({
             values[valuesById[3] = "CHANNEL_RESHARE"] = 3;
             values[valuesById[4] = "FORWARD"] = 4;
             return values;
-          }();
+          })();
           return StatusReshare;
-        }();
-        StatusAttribution.Type = function() {
+        })();
+        StatusAttribution.Type = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN"] = 0;
           values[valuesById[1] = "RESHARE"] = 1;
@@ -92781,8 +92781,8 @@ var init_WAProto = __esm({
           values[valuesById[10] = "STATUS_CLOSE_SHARING"] = 10;
           values[valuesById[11] = "PAID_PARTNERSHIP"] = 11;
           return values;
-        }();
-        StatusAttribution.StatusTemplate = function() {
+        })();
+        StatusAttribution.StatusTemplate = (function() {
           function StatusTemplate(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -92902,10 +92902,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.StatusAttribution.StatusTemplate";
           };
           return StatusTemplate;
-        }();
+        })();
         return StatusAttribution;
-      }();
-      proto2.StatusMentionMessage = function() {
+      })();
+      proto2.StatusMentionMessage = (function() {
         function StatusMentionMessage(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -92989,8 +92989,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.StatusMentionMessage";
         };
         return StatusMentionMessage;
-      }();
-      proto2.StatusPSA = function() {
+      })();
+      proto2.StatusPSA = (function() {
         function StatusPSA(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -93112,8 +93112,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.StatusPSA";
         };
         return StatusPSA;
-      }();
-      proto2.StickerMetadata = function() {
+      })();
+      proto2.StickerMetadata = (function() {
         function StickerMetadata(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -93471,8 +93471,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.StickerMetadata";
         };
         return StickerMetadata;
-      }();
-      proto2.SyncActionData = function() {
+      })();
+      proto2.SyncActionData = (function() {
         function SyncActionData(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -93619,8 +93619,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.SyncActionData";
         };
         return SyncActionData;
-      }();
-      proto2.SyncActionValue = function() {
+      })();
+      proto2.SyncActionValue = (function() {
         function SyncActionValue(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -95643,7 +95643,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.SyncActionValue";
         };
-        SyncActionValue.AgentAction = function() {
+        SyncActionValue.AgentAction = (function() {
           function AgentAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -95763,8 +95763,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.AgentAction";
           };
           return AgentAction;
-        }();
-        SyncActionValue.AiThreadRenameAction = function() {
+        })();
+        SyncActionValue.AiThreadRenameAction = (function() {
           function AiThreadRenameAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -95846,8 +95846,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.AiThreadRenameAction";
           };
           return AiThreadRenameAction;
-        }();
-        SyncActionValue.AndroidUnsupportedActions = function() {
+        })();
+        SyncActionValue.AndroidUnsupportedActions = (function() {
           function AndroidUnsupportedActions(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -95929,8 +95929,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.AndroidUnsupportedActions";
           };
           return AndroidUnsupportedActions;
-        }();
-        SyncActionValue.ArchiveChatAction = function() {
+        })();
+        SyncActionValue.ArchiveChatAction = (function() {
           function ArchiveChatAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -96033,8 +96033,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.ArchiveChatAction";
           };
           return ArchiveChatAction;
-        }();
-        SyncActionValue.AutoOrganizeBusinessChatSetting = function() {
+        })();
+        SyncActionValue.AutoOrganizeBusinessChatSetting = (function() {
           function AutoOrganizeBusinessChatSetting(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -96116,8 +96116,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.AutoOrganizeBusinessChatSetting";
           };
           return AutoOrganizeBusinessChatSetting;
-        }();
-        SyncActionValue.AvatarUpdatedAction = function() {
+        })();
+        SyncActionValue.AvatarUpdatedAction = (function() {
           function AvatarUpdatedAction(p) {
             this.recentAvatarStickers = [];
             if (p) {
@@ -96246,16 +96246,16 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.SyncActionValue.AvatarUpdatedAction";
           };
-          AvatarUpdatedAction.AvatarEventType = function() {
+          AvatarUpdatedAction.AvatarEventType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UPDATED"] = 0;
             values[valuesById[1] = "CREATED"] = 1;
             values[valuesById[2] = "DELETED"] = 2;
             return values;
-          }();
+          })();
           return AvatarUpdatedAction;
-        }();
-        SyncActionValue.BizAISettingsNudgeAction = function() {
+        })();
+        SyncActionValue.BizAISettingsNudgeAction = (function() {
           function BizAISettingsNudgeAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -96423,7 +96423,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.SyncActionValue.BizAISettingsNudgeAction";
           };
-          BizAISettingsNudgeAction.BizAISettingsCategory = function() {
+          BizAISettingsNudgeAction.BizAISettingsCategory = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNKNOWN"] = 0;
             values[valuesById[1] = "INSTRUCTIONS"] = 1;
@@ -96432,10 +96432,10 @@ var init_WAProto = __esm({
             values[valuesById[4] = "KNOWLEDGE"] = 4;
             values[valuesById[5] = "LEAD_GEN"] = 5;
             return values;
-          }();
+          })();
           return BizAISettingsNudgeAction;
-        }();
-        SyncActionValue.BotWelcomeRequestAction = function() {
+        })();
+        SyncActionValue.BotWelcomeRequestAction = (function() {
           function BotWelcomeRequestAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -96517,8 +96517,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.BotWelcomeRequestAction";
           };
           return BotWelcomeRequestAction;
-        }();
-        SyncActionValue.BroadcastListParticipant = function() {
+        })();
+        SyncActionValue.BroadcastListParticipant = (function() {
           function BroadcastListParticipant(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -96616,8 +96616,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.BroadcastListParticipant";
           };
           return BroadcastListParticipant;
-        }();
-        SyncActionValue.BusinessBroadcastAssociationAction = function() {
+        })();
+        SyncActionValue.BusinessBroadcastAssociationAction = (function() {
           function BusinessBroadcastAssociationAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -96699,8 +96699,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.BusinessBroadcastAssociationAction";
           };
           return BusinessBroadcastAssociationAction;
-        }();
-        SyncActionValue.BusinessBroadcastCampaignAction = function() {
+        })();
+        SyncActionValue.BusinessBroadcastCampaignAction = (function() {
           function BusinessBroadcastCampaignAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -97017,8 +97017,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.BusinessBroadcastCampaignAction";
           };
           return BusinessBroadcastCampaignAction;
-        }();
-        SyncActionValue.BusinessBroadcastCampaignStatus = function() {
+        })();
+        SyncActionValue.BusinessBroadcastCampaignStatus = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[1] = "DRAFT"] = 1;
           values[valuesById[2] = "SCHEDULED"] = 2;
@@ -97026,8 +97026,8 @@ var init_WAProto = __esm({
           values[valuesById[4] = "FAILED"] = 4;
           values[valuesById[5] = "SENT"] = 5;
           return values;
-        }();
-        SyncActionValue.BusinessBroadcastInsightsAction = function() {
+        })();
+        SyncActionValue.BusinessBroadcastInsightsAction = (function() {
           function BusinessBroadcastInsightsAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -97185,8 +97185,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.BusinessBroadcastInsightsAction";
           };
           return BusinessBroadcastInsightsAction;
-        }();
-        SyncActionValue.BusinessBroadcastListAction = function() {
+        })();
+        SyncActionValue.BusinessBroadcastListAction = (function() {
           function BusinessBroadcastListAction(p) {
             this.participants = [];
             this.labelIds = [];
@@ -97383,8 +97383,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.BusinessBroadcastListAction";
           };
           return BusinessBroadcastListAction;
-        }();
-        SyncActionValue.CallLogAction = function() {
+        })();
+        SyncActionValue.CallLogAction = (function() {
           function CallLogAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -97468,8 +97468,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.CallLogAction";
           };
           return CallLogAction;
-        }();
-        SyncActionValue.ChatAssignmentAction = function() {
+        })();
+        SyncActionValue.ChatAssignmentAction = (function() {
           function ChatAssignmentAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -97551,8 +97551,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.ChatAssignmentAction";
           };
           return ChatAssignmentAction;
-        }();
-        SyncActionValue.ChatAssignmentOpenedStatusAction = function() {
+        })();
+        SyncActionValue.ChatAssignmentOpenedStatusAction = (function() {
           function ChatAssignmentOpenedStatusAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -97634,8 +97634,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.ChatAssignmentOpenedStatusAction";
           };
           return ChatAssignmentOpenedStatusAction;
-        }();
-        SyncActionValue.ClearChatAction = function() {
+        })();
+        SyncActionValue.ClearChatAction = (function() {
           function ClearChatAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -97719,8 +97719,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.ClearChatAction";
           };
           return ClearChatAction;
-        }();
-        SyncActionValue.CoexV2VersionAction = function() {
+        })();
+        SyncActionValue.CoexV2VersionAction = (function() {
           function CoexV2VersionAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -97812,8 +97812,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.CoexV2VersionAction";
           };
           return CoexV2VersionAction;
-        }();
-        SyncActionValue.ContactAction = function() {
+        })();
+        SyncActionValue.ContactAction = (function() {
           function ContactAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -98028,8 +98028,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.ContactAction";
           };
           return ContactAction;
-        }();
-        SyncActionValue.CtwaPerCustomerDataSharingAction = function() {
+        })();
+        SyncActionValue.CtwaPerCustomerDataSharingAction = (function() {
           function CtwaPerCustomerDataSharingAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -98111,8 +98111,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.CtwaPerCustomerDataSharingAction";
           };
           return CtwaPerCustomerDataSharingAction;
-        }();
-        SyncActionValue.CustomPaymentMethod = function() {
+        })();
+        SyncActionValue.CustomPaymentMethod = (function() {
           function CustomPaymentMethod(p) {
             this.metadata = [];
             if (p) {
@@ -98249,8 +98249,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.CustomPaymentMethod";
           };
           return CustomPaymentMethod;
-        }();
-        SyncActionValue.CustomPaymentMethodMetadata = function() {
+        })();
+        SyncActionValue.CustomPaymentMethodMetadata = (function() {
           function CustomPaymentMethodMetadata(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -98342,8 +98342,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.CustomPaymentMethodMetadata";
           };
           return CustomPaymentMethodMetadata;
-        }();
-        SyncActionValue.CustomPaymentMethodsAction = function() {
+        })();
+        SyncActionValue.CustomPaymentMethodsAction = (function() {
           function CustomPaymentMethodsAction(p) {
             this.customPaymentMethods = [];
             if (p) {
@@ -98436,8 +98436,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.CustomPaymentMethodsAction";
           };
           return CustomPaymentMethodsAction;
-        }();
-        SyncActionValue.CustomerDataAction = function() {
+        })();
+        SyncActionValue.CustomerDataAction = (function() {
           function CustomerDataAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -98749,8 +98749,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.CustomerDataAction";
           };
           return CustomerDataAction;
-        }();
-        SyncActionValue.DeleteChatAction = function() {
+        })();
+        SyncActionValue.DeleteChatAction = (function() {
           function DeleteChatAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -98834,8 +98834,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.DeleteChatAction";
           };
           return DeleteChatAction;
-        }();
-        SyncActionValue.DeleteIndividualCallLogAction = function() {
+        })();
+        SyncActionValue.DeleteIndividualCallLogAction = (function() {
           function DeleteIndividualCallLogAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -98936,8 +98936,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.DeleteIndividualCallLogAction";
           };
           return DeleteIndividualCallLogAction;
-        }();
-        SyncActionValue.DeleteMessageForMeAction = function() {
+        })();
+        SyncActionValue.DeleteMessageForMeAction = (function() {
           function DeleteMessageForMeAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -99048,8 +99048,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.DeleteMessageForMeAction";
           };
           return DeleteMessageForMeAction;
-        }();
-        SyncActionValue.DetectedOutcomesStatusAction = function() {
+        })();
+        SyncActionValue.DetectedOutcomesStatusAction = (function() {
           function DetectedOutcomesStatusAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -99131,8 +99131,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.DetectedOutcomesStatusAction";
           };
           return DetectedOutcomesStatusAction;
-        }();
-        SyncActionValue.ExternalWebBetaAction = function() {
+        })();
+        SyncActionValue.ExternalWebBetaAction = (function() {
           function ExternalWebBetaAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -99214,8 +99214,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.ExternalWebBetaAction";
           };
           return ExternalWebBetaAction;
-        }();
-        SyncActionValue.FavoritesAction = function() {
+        })();
+        SyncActionValue.FavoritesAction = (function() {
           function FavoritesAction(p) {
             this.favorites = [];
             if (p) {
@@ -99307,7 +99307,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.SyncActionValue.FavoritesAction";
           };
-          FavoritesAction.Favorite = function() {
+          FavoritesAction.Favorite = (function() {
             function Favorite(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -99389,10 +99389,10 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.SyncActionValue.FavoritesAction.Favorite";
             };
             return Favorite;
-          }();
+          })();
           return FavoritesAction;
-        }();
-        SyncActionValue.InteractiveMessageAction = function() {
+        })();
+        SyncActionValue.InteractiveMessageAction = (function() {
           function InteractiveMessageAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -99498,14 +99498,14 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.SyncActionValue.InteractiveMessageAction";
           };
-          InteractiveMessageAction.InteractiveMessageActionMode = function() {
+          InteractiveMessageAction.InteractiveMessageActionMode = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[1] = "DISABLE_CTA"] = 1;
             return values;
-          }();
+          })();
           return InteractiveMessageAction;
-        }();
-        SyncActionValue.KeyExpiration = function() {
+        })();
+        SyncActionValue.KeyExpiration = (function() {
           function KeyExpiration(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -99587,8 +99587,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.KeyExpiration";
           };
           return KeyExpiration;
-        }();
-        SyncActionValue.LabelAssociationAction = function() {
+        })();
+        SyncActionValue.LabelAssociationAction = (function() {
           function LabelAssociationAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -99689,8 +99689,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.LabelAssociationAction";
           };
           return LabelAssociationAction;
-        }();
-        SyncActionValue.LabelEditAction = function() {
+        })();
+        SyncActionValue.LabelEditAction = (function() {
           function LabelEditAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -100002,7 +100002,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.SyncActionValue.LabelEditAction";
           };
-          LabelEditAction.ListType = function() {
+          LabelEditAction.ListType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "NONE"] = 0;
             values[valuesById[1] = "UNREAD"] = 1;
@@ -100021,10 +100021,10 @@ var init_WAProto = __esm({
             values[valuesById[14] = "INVITES"] = 14;
             values[valuesById[15] = "THIRD_PARTY"] = 15;
             return values;
-          }();
+          })();
           return LabelEditAction;
-        }();
-        SyncActionValue.LabelReorderingAction = function() {
+        })();
+        SyncActionValue.LabelReorderingAction = (function() {
           function LabelReorderingAction(p) {
             this.sortedLabelIds = [];
             if (p) {
@@ -100122,8 +100122,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.LabelReorderingAction";
           };
           return LabelReorderingAction;
-        }();
-        SyncActionValue.LidContactAction = function() {
+        })();
+        SyncActionValue.LidContactAction = (function() {
           function LidContactAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -100281,8 +100281,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.LidContactAction";
           };
           return LidContactAction;
-        }();
-        SyncActionValue.LocaleSetting = function() {
+        })();
+        SyncActionValue.LocaleSetting = (function() {
           function LocaleSetting(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -100364,8 +100364,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.LocaleSetting";
           };
           return LocaleSetting;
-        }();
-        SyncActionValue.LockChatAction = function() {
+        })();
+        SyncActionValue.LockChatAction = (function() {
           function LockChatAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -100447,8 +100447,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.LockChatAction";
           };
           return LockChatAction;
-        }();
-        SyncActionValue.MaibaAIFeaturesControlAction = function() {
+        })();
+        SyncActionValue.MaibaAIFeaturesControlAction = (function() {
           function MaibaAIFeaturesControlAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -100582,23 +100582,23 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.SyncActionValue.MaibaAIFeaturesControlAction";
           };
-          MaibaAIFeaturesControlAction.MaibaAIFeatureStatus = function() {
+          MaibaAIFeaturesControlAction.MaibaAIFeatureStatus = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "ENABLED"] = 0;
             values[valuesById[1] = "ENABLED_HAS_LEARNING"] = 1;
             values[valuesById[2] = "DISABLED"] = 2;
             return values;
-          }();
-          MaibaAIFeaturesControlAction.MaibaAIReplyMode = function() {
+          })();
+          MaibaAIFeaturesControlAction.MaibaAIReplyMode = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "MUTED"] = 0;
             values[valuesById[1] = "AI_AGENT"] = 1;
             values[valuesById[2] = "SUGGESTIONS"] = 2;
             return values;
-          }();
+          })();
           return MaibaAIFeaturesControlAction;
-        }();
-        SyncActionValue.MarkChatAsReadAction = function() {
+        })();
+        SyncActionValue.MarkChatAsReadAction = (function() {
           function MarkChatAsReadAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -100701,8 +100701,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.MarkChatAsReadAction";
           };
           return MarkChatAsReadAction;
-        }();
-        SyncActionValue.MarketingMessageAction = function() {
+        })();
+        SyncActionValue.MarketingMessageAction = (function() {
           function MarketingMessageAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -100926,14 +100926,14 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.SyncActionValue.MarketingMessageAction";
           };
-          MarketingMessageAction.MarketingMessagePrototypeType = function() {
+          MarketingMessageAction.MarketingMessagePrototypeType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "PERSONALIZED"] = 0;
             return values;
-          }();
+          })();
           return MarketingMessageAction;
-        }();
-        SyncActionValue.MarketingMessageBroadcastAction = function() {
+        })();
+        SyncActionValue.MarketingMessageBroadcastAction = (function() {
           function MarketingMessageBroadcastAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -101015,8 +101015,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.MarketingMessageBroadcastAction";
           };
           return MarketingMessageBroadcastAction;
-        }();
-        SyncActionValue.MerchantPaymentPartnerAction = function() {
+        })();
+        SyncActionValue.MerchantPaymentPartnerAction = (function() {
           function MerchantPaymentPartnerAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -101159,15 +101159,15 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.SyncActionValue.MerchantPaymentPartnerAction";
           };
-          MerchantPaymentPartnerAction.Status = function() {
+          MerchantPaymentPartnerAction.Status = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "ACTIVE"] = 0;
             values[valuesById[1] = "INACTIVE"] = 1;
             return values;
-          }();
+          })();
           return MerchantPaymentPartnerAction;
-        }();
-        SyncActionValue.MusicUserIdAction = function() {
+        })();
+        SyncActionValue.MusicUserIdAction = (function() {
           function MusicUserIdAction(p) {
             this.musicUserIdMap = {};
             if (p) {
@@ -101303,8 +101303,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.MusicUserIdAction";
           };
           return MusicUserIdAction;
-        }();
-        SyncActionValue.MuteAction = function() {
+        })();
+        SyncActionValue.MuteAction = (function() {
           function MuteAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -101463,8 +101463,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.MuteAction";
           };
           return MuteAction;
-        }();
-        SyncActionValue.NctSaltSyncAction = function() {
+        })();
+        SyncActionValue.NctSaltSyncAction = (function() {
           function NctSaltSyncAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -101549,8 +101549,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.NctSaltSyncAction";
           };
           return NctSaltSyncAction;
-        }();
-        SyncActionValue.NewsletterSavedInterestsAction = function() {
+        })();
+        SyncActionValue.NewsletterSavedInterestsAction = (function() {
           function NewsletterSavedInterestsAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -101632,8 +101632,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.NewsletterSavedInterestsAction";
           };
           return NewsletterSavedInterestsAction;
-        }();
-        SyncActionValue.NoteEditAction = function() {
+        })();
+        SyncActionValue.NoteEditAction = (function() {
           function NoteEditAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -101813,15 +101813,15 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.SyncActionValue.NoteEditAction";
           };
-          NoteEditAction.NoteType = function() {
+          NoteEditAction.NoteType = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[1] = "UNSTRUCTURED"] = 1;
             values[valuesById[2] = "STRUCTURED"] = 2;
             return values;
-          }();
+          })();
           return NoteEditAction;
-        }();
-        SyncActionValue.NotificationActivitySettingAction = function() {
+        })();
+        SyncActionValue.NotificationActivitySettingAction = (function() {
           function NotificationActivitySettingAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -101923,17 +101923,17 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.SyncActionValue.NotificationActivitySettingAction";
           };
-          NotificationActivitySettingAction.NotificationActivitySetting = function() {
+          NotificationActivitySettingAction.NotificationActivitySetting = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "DEFAULT_ALL_MESSAGES"] = 0;
             values[valuesById[1] = "ALL_MESSAGES"] = 1;
             values[valuesById[2] = "HIGHLIGHTS"] = 2;
             values[valuesById[3] = "DEFAULT_HIGHLIGHTS"] = 3;
             return values;
-          }();
+          })();
           return NotificationActivitySettingAction;
-        }();
-        SyncActionValue.NuxAction = function() {
+        })();
+        SyncActionValue.NuxAction = (function() {
           function NuxAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -102015,8 +102015,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.NuxAction";
           };
           return NuxAction;
-        }();
-        SyncActionValue.OutContactAction = function() {
+        })();
+        SyncActionValue.OutContactAction = (function() {
           function OutContactAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -102117,8 +102117,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.OutContactAction";
           };
           return OutContactAction;
-        }();
-        SyncActionValue.PaymentInfoAction = function() {
+        })();
+        SyncActionValue.PaymentInfoAction = (function() {
           function PaymentInfoAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -102200,8 +102200,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.PaymentInfoAction";
           };
           return PaymentInfoAction;
-        }();
-        SyncActionValue.PaymentTosAction = function() {
+        })();
+        SyncActionValue.PaymentTosAction = (function() {
           function PaymentTosAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -102301,14 +102301,14 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.SyncActionValue.PaymentTosAction";
           };
-          PaymentTosAction.PaymentNotice = function() {
+          PaymentTosAction.PaymentNotice = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "BR_PAY_PRIVACY_POLICY"] = 0;
             return values;
-          }();
+          })();
           return PaymentTosAction;
-        }();
-        SyncActionValue.PinAction = function() {
+        })();
+        SyncActionValue.PinAction = (function() {
           function PinAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -102390,8 +102390,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.PinAction";
           };
           return PinAction;
-        }();
-        SyncActionValue.PnForLidChatAction = function() {
+        })();
+        SyncActionValue.PnForLidChatAction = (function() {
           function PnForLidChatAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -102473,8 +102473,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.PnForLidChatAction";
           };
           return PnForLidChatAction;
-        }();
-        SyncActionValue.PrimaryFeature = function() {
+        })();
+        SyncActionValue.PrimaryFeature = (function() {
           function PrimaryFeature(p) {
             this.flags = [];
             if (p) {
@@ -102565,8 +102565,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.PrimaryFeature";
           };
           return PrimaryFeature;
-        }();
-        SyncActionValue.PrimaryVersionAction = function() {
+        })();
+        SyncActionValue.PrimaryVersionAction = (function() {
           function PrimaryVersionAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -102648,8 +102648,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.PrimaryVersionAction";
           };
           return PrimaryVersionAction;
-        }();
-        SyncActionValue.PrivacySettingChannelsPersonalisedRecommendationAction = function() {
+        })();
+        SyncActionValue.PrivacySettingChannelsPersonalisedRecommendationAction = (function() {
           function PrivacySettingChannelsPersonalisedRecommendationAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -102731,8 +102731,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.PrivacySettingChannelsPersonalisedRecommendationAction";
           };
           return PrivacySettingChannelsPersonalisedRecommendationAction;
-        }();
-        SyncActionValue.PrivacySettingDisableLinkPreviewsAction = function() {
+        })();
+        SyncActionValue.PrivacySettingDisableLinkPreviewsAction = (function() {
           function PrivacySettingDisableLinkPreviewsAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -102814,8 +102814,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.PrivacySettingDisableLinkPreviewsAction";
           };
           return PrivacySettingDisableLinkPreviewsAction;
-        }();
-        SyncActionValue.PrivacySettingRelayAllCalls = function() {
+        })();
+        SyncActionValue.PrivacySettingRelayAllCalls = (function() {
           function PrivacySettingRelayAllCalls(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -102897,8 +102897,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.PrivacySettingRelayAllCalls";
           };
           return PrivacySettingRelayAllCalls;
-        }();
-        SyncActionValue.PrivateProcessingSettingAction = function() {
+        })();
+        SyncActionValue.PrivateProcessingSettingAction = (function() {
           function PrivateProcessingSettingAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -102996,16 +102996,16 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.SyncActionValue.PrivateProcessingSettingAction";
           };
-          PrivateProcessingSettingAction.PrivateProcessingStatus = function() {
+          PrivateProcessingSettingAction.PrivateProcessingStatus = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "UNDEFINED"] = 0;
             values[valuesById[1] = "ENABLED"] = 1;
             values[valuesById[2] = "DISABLED"] = 2;
             return values;
-          }();
+          })();
           return PrivateProcessingSettingAction;
-        }();
-        SyncActionValue.PushNameSetting = function() {
+        })();
+        SyncActionValue.PushNameSetting = (function() {
           function PushNameSetting(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -103087,8 +103087,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.PushNameSetting";
           };
           return PushNameSetting;
-        }();
-        SyncActionValue.QuickReplyAction = function() {
+        })();
+        SyncActionValue.QuickReplyAction = (function() {
           function QuickReplyAction(p) {
             this.keywords = [];
             this.associatedLabelIds = [];
@@ -103283,8 +103283,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.QuickReplyAction";
           };
           return QuickReplyAction;
-        }();
-        SyncActionValue.RecentEmojiWeightsAction = function() {
+        })();
+        SyncActionValue.RecentEmojiWeightsAction = (function() {
           function RecentEmojiWeightsAction(p) {
             this.weights = [];
             if (p) {
@@ -103377,8 +103377,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.RecentEmojiWeightsAction";
           };
           return RecentEmojiWeightsAction;
-        }();
-        SyncActionValue.RemoveRecentStickerAction = function() {
+        })();
+        SyncActionValue.RemoveRecentStickerAction = (function() {
           function RemoveRecentStickerAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -103470,8 +103470,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.RemoveRecentStickerAction";
           };
           return RemoveRecentStickerAction;
-        }();
-        SyncActionValue.SettingsSyncAction = function() {
+        })();
+        SyncActionValue.SettingsSyncAction = (function() {
           function SettingsSyncAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -104257,22 +104257,22 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.SyncActionValue.SettingsSyncAction";
           };
-          SettingsSyncAction.DisplayMode = function() {
+          SettingsSyncAction.DisplayMode = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "DISPLAY_MODE_UNKNOWN"] = 0;
             values[valuesById[1] = "ALWAYS"] = 1;
             values[valuesById[2] = "NEVER"] = 2;
             values[valuesById[3] = "ONLY_WHEN_APP_IS_OPEN"] = 3;
             return values;
-          }();
-          SettingsSyncAction.MediaQualitySetting = function() {
+          })();
+          SettingsSyncAction.MediaQualitySetting = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "MEDIA_QUALITY_UNKNOWN"] = 0;
             values[valuesById[1] = "STANDARD"] = 1;
             values[valuesById[2] = "HD"] = 2;
             return values;
-          }();
-          SettingsSyncAction.SettingKey = function() {
+          })();
+          SettingsSyncAction.SettingKey = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "SETTING_KEY_UNKNOWN"] = 0;
             values[valuesById[1] = "START_AT_LOGIN"] = 1;
@@ -104309,8 +104309,8 @@ var init_WAProto = __esm({
             values[valuesById[32] = "CHAT_THEME_ID"] = 32;
             values[valuesById[33] = "COLOR_SCHEME_ID"] = 33;
             return values;
-          }();
-          SettingsSyncAction.SettingPlatform = function() {
+          })();
+          SettingsSyncAction.SettingPlatform = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "PLATFORM_UNKNOWN"] = 0;
             values[valuesById[1] = "WEB"] = 1;
@@ -104318,10 +104318,10 @@ var init_WAProto = __esm({
             values[valuesById[3] = "WINDOWS"] = 3;
             values[valuesById[4] = "MAC"] = 4;
             return values;
-          }();
+          })();
           return SettingsSyncAction;
-        }();
-        SyncActionValue.StarAction = function() {
+        })();
+        SyncActionValue.StarAction = (function() {
           function StarAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -104403,8 +104403,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.StarAction";
           };
           return StarAction;
-        }();
-        SyncActionValue.StatusPostOptInNotificationPreferencesAction = function() {
+        })();
+        SyncActionValue.StatusPostOptInNotificationPreferencesAction = (function() {
           function StatusPostOptInNotificationPreferencesAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -104486,8 +104486,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.StatusPostOptInNotificationPreferencesAction";
           };
           return StatusPostOptInNotificationPreferencesAction;
-        }();
-        SyncActionValue.StatusPrivacyAction = function() {
+        })();
+        SyncActionValue.StatusPrivacyAction = (function() {
           function StatusPrivacyAction(p) {
             this.userJid = [];
             this.customLists = [];
@@ -104749,7 +104749,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.SyncActionValue.StatusPrivacyAction";
           };
-          StatusPrivacyAction.CustomList = function() {
+          StatusPrivacyAction.CustomList = (function() {
             function CustomList(p) {
               this.userJid = [];
               if (p) {
@@ -104917,8 +104917,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.SyncActionValue.StatusPrivacyAction.CustomList";
             };
             return CustomList;
-          }();
-          StatusPrivacyAction.StatusDistributionMode = function() {
+          })();
+          StatusPrivacyAction.StatusDistributionMode = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "ALLOW_LIST"] = 0;
             values[valuesById[1] = "DENY_LIST"] = 1;
@@ -104926,10 +104926,10 @@ var init_WAProto = __esm({
             values[valuesById[3] = "CLOSE_FRIENDS"] = 3;
             values[valuesById[4] = "CUSTOM_LIST"] = 4;
             return values;
-          }();
+          })();
           return StatusPrivacyAction;
-        }();
-        SyncActionValue.StickerAction = function() {
+        })();
+        SyncActionValue.StickerAction = (function() {
           function StickerAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -105255,8 +105255,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.StickerAction";
           };
           return StickerAction;
-        }();
-        SyncActionValue.SubscriptionAction = function() {
+        })();
+        SyncActionValue.SubscriptionAction = (function() {
           function SubscriptionAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -105386,8 +105386,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.SubscriptionAction";
           };
           return SubscriptionAction;
-        }();
-        SyncActionValue.SubscriptionsSyncV2Action = function() {
+        })();
+        SyncActionValue.SubscriptionsSyncV2Action = (function() {
           function SubscriptionsSyncV2Action(p) {
             this.subscriptions = [];
             this.paidFeature = [];
@@ -105508,7 +105508,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.SyncActionValue.SubscriptionsSyncV2Action";
           };
-          SubscriptionsSyncV2Action.PaidFeature = function() {
+          SubscriptionsSyncV2Action.PaidFeature = (function() {
             function PaidFeature(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -105657,8 +105657,8 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.SyncActionValue.SubscriptionsSyncV2Action.PaidFeature";
             };
             return PaidFeature;
-          }();
-          SubscriptionsSyncV2Action.SubscriptionInfo = function() {
+          })();
+          SubscriptionsSyncV2Action.SubscriptionInfo = (function() {
             function SubscriptionInfo(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -105903,10 +105903,10 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.SyncActionValue.SubscriptionsSyncV2Action.SubscriptionInfo";
             };
             return SubscriptionInfo;
-          }();
+          })();
           return SubscriptionsSyncV2Action;
-        }();
-        SyncActionValue.SyncActionMessage = function() {
+        })();
+        SyncActionValue.SyncActionMessage = (function() {
           function SyncActionMessage(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -106019,8 +106019,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.SyncActionMessage";
           };
           return SyncActionMessage;
-        }();
-        SyncActionValue.SyncActionMessageRange = function() {
+        })();
+        SyncActionValue.SyncActionMessageRange = (function() {
           function SyncActionMessageRange(p) {
             this.messages = [];
             if (p) {
@@ -106172,8 +106172,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.SyncActionMessageRange";
           };
           return SyncActionMessageRange;
-        }();
-        SyncActionValue.ThreadPinAction = function() {
+        })();
+        SyncActionValue.ThreadPinAction = (function() {
           function ThreadPinAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -106255,8 +106255,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.ThreadPinAction";
           };
           return ThreadPinAction;
-        }();
-        SyncActionValue.TimeFormatAction = function() {
+        })();
+        SyncActionValue.TimeFormatAction = (function() {
           function TimeFormatAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -106338,8 +106338,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.TimeFormatAction";
           };
           return TimeFormatAction;
-        }();
-        SyncActionValue.UGCBot = function() {
+        })();
+        SyncActionValue.UGCBot = (function() {
           function UGCBot(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -106424,8 +106424,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.UGCBot";
           };
           return UGCBot;
-        }();
-        SyncActionValue.UnarchiveChatsSetting = function() {
+        })();
+        SyncActionValue.UnarchiveChatsSetting = (function() {
           function UnarchiveChatsSetting(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -106507,8 +106507,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.UnarchiveChatsSetting";
           };
           return UnarchiveChatsSetting;
-        }();
-        SyncActionValue.UserStatusMuteAction = function() {
+        })();
+        SyncActionValue.UserStatusMuteAction = (function() {
           function UserStatusMuteAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -106590,8 +106590,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.UserStatusMuteAction";
           };
           return UserStatusMuteAction;
-        }();
-        SyncActionValue.UsernameChatStartModeAction = function() {
+        })();
+        SyncActionValue.UsernameChatStartModeAction = (function() {
           function UsernameChatStartModeAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -106685,15 +106685,15 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.SyncActionValue.UsernameChatStartModeAction";
           };
-          UsernameChatStartModeAction.ChatStartMode = function() {
+          UsernameChatStartModeAction.ChatStartMode = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[1] = "LID"] = 1;
             values[valuesById[2] = "PN"] = 2;
             return values;
-          }();
+          })();
           return UsernameChatStartModeAction;
-        }();
-        SyncActionValue.WASARootSecretAction = function() {
+        })();
+        SyncActionValue.WASARootSecretAction = (function() {
           function WASARootSecretAction(p) {
             this.secrets = [];
             if (p) {
@@ -106785,7 +106785,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.SyncActionValue.WASARootSecretAction";
           };
-          WASARootSecretAction.RootSecretEntry = function() {
+          WASARootSecretAction.RootSecretEntry = (function() {
             function RootSecretEntry(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -106937,10 +106937,10 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.SyncActionValue.WASARootSecretAction.RootSecretEntry";
             };
             return RootSecretEntry;
-          }();
+          })();
           return WASARootSecretAction;
-        }();
-        SyncActionValue.WaffleAccountLinkStateAction = function() {
+        })();
+        SyncActionValue.WaffleAccountLinkStateAction = (function() {
           function WaffleAccountLinkStateAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -107038,16 +107038,16 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.SyncActionValue.WaffleAccountLinkStateAction";
           };
-          WaffleAccountLinkStateAction.AccountLinkState = function() {
+          WaffleAccountLinkStateAction.AccountLinkState = (function() {
             const valuesById = {}, values = Object.create(valuesById);
             values[valuesById[0] = "ACTIVE"] = 0;
             values[valuesById[1] = "PAUSED"] = 1;
             values[valuesById[2] = "UNLINKED"] = 2;
             return values;
-          }();
+          })();
           return WaffleAccountLinkStateAction;
-        }();
-        SyncActionValue.WamoUserIdentifierAction = function() {
+        })();
+        SyncActionValue.WamoUserIdentifierAction = (function() {
           function WamoUserIdentifierAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -107129,8 +107129,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.WamoUserIdentifierAction";
           };
           return WamoUserIdentifierAction;
-        }();
-        SyncActionValue.BubbleLockMessageAction = function() {
+        })();
+        SyncActionValue.BubbleLockMessageAction = (function() {
           function BubbleLockMessageAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -107212,8 +107212,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.BubbleLockMessageAction";
           };
           return BubbleLockMessageAction;
-        }();
-        SyncActionValue.LabelSublistAction = function() {
+        })();
+        SyncActionValue.LabelSublistAction = (function() {
           function LabelSublistAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -107295,8 +107295,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.LabelSublistAction";
           };
           return LabelSublistAction;
-        }();
-        SyncActionValue.CtwaMessageReceivedAction = function() {
+        })();
+        SyncActionValue.CtwaMessageReceivedAction = (function() {
           function CtwaMessageReceivedAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -107378,8 +107378,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.CtwaMessageReceivedAction";
           };
           return CtwaMessageReceivedAction;
-        }();
-        SyncActionValue.SharedDeviceAllowlistAction = function() {
+        })();
+        SyncActionValue.SharedDeviceAllowlistAction = (function() {
           function SharedDeviceAllowlistAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -107461,8 +107461,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.SharedDeviceAllowlistAction";
           };
           return SharedDeviceAllowlistAction;
-        }();
-        SyncActionValue.ContactManagerMetadataAction = function() {
+        })();
+        SyncActionValue.ContactManagerMetadataAction = (function() {
           function ContactManagerMetadataAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -107544,8 +107544,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.ContactManagerMetadataAction";
           };
           return ContactManagerMetadataAction;
-        }();
-        SyncActionValue.BusinessFolderActivationAction = function() {
+        })();
+        SyncActionValue.BusinessFolderActivationAction = (function() {
           function BusinessFolderActivationAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -107627,8 +107627,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.BusinessFolderActivationAction";
           };
           return BusinessFolderActivationAction;
-        }();
-        SyncActionValue.GroupHistoryToggleAction = function() {
+        })();
+        SyncActionValue.GroupHistoryToggleAction = (function() {
           function GroupHistoryToggleAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -107710,8 +107710,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.GroupHistoryToggleAction";
           };
           return GroupHistoryToggleAction;
-        }();
-        SyncActionValue.BBProPendingCustomerBaseAction = function() {
+        })();
+        SyncActionValue.BBProPendingCustomerBaseAction = (function() {
           function BBProPendingCustomerBaseAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -107793,8 +107793,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.BBProPendingCustomerBaseAction";
           };
           return BBProPendingCustomerBaseAction;
-        }();
-        SyncActionValue.CommunityNestingStateAction = function() {
+        })();
+        SyncActionValue.CommunityNestingStateAction = (function() {
           function CommunityNestingStateAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -107876,8 +107876,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.CommunityNestingStateAction";
           };
           return CommunityNestingStateAction;
-        }();
-        SyncActionValue.SharedDeviceSecretAction = function() {
+        })();
+        SyncActionValue.SharedDeviceSecretAction = (function() {
           function SharedDeviceSecretAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -107991,8 +107991,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.SharedDeviceSecretAction";
           };
           return SharedDeviceSecretAction;
-        }();
-        SyncActionValue.HatchCVMSecretAction = function() {
+        })();
+        SyncActionValue.HatchCVMSecretAction = (function() {
           function HatchCVMSecretAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -108106,8 +108106,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.HatchCVMSecretAction";
           };
           return HatchCVMSecretAction;
-        }();
-        SyncActionValue.BusinessFolderChatPreferenceAction = function() {
+        })();
+        SyncActionValue.BusinessFolderChatPreferenceAction = (function() {
           function BusinessFolderChatPreferenceAction(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -108189,10 +108189,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.SyncActionValue.BusinessFolderChatPreferenceAction";
           };
           return BusinessFolderChatPreferenceAction;
-        }();
+        })();
         return SyncActionValue;
-      }();
-      proto2.SyncdIndex = function() {
+      })();
+      proto2.SyncdIndex = (function() {
         function SyncdIndex(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -108277,8 +108277,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.SyncdIndex";
         };
         return SyncdIndex;
-      }();
-      proto2.SyncdMutation = function() {
+      })();
+      proto2.SyncdMutation = (function() {
         function SyncdMutation(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -108393,15 +108393,15 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.SyncdMutation";
         };
-        SyncdMutation.SyncdOperation = function() {
+        SyncdMutation.SyncdOperation = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "SET"] = 0;
           values[valuesById[1] = "REMOVE"] = 1;
           return values;
-        }();
+        })();
         return SyncdMutation;
-      }();
-      proto2.SyncdMutations = function() {
+      })();
+      proto2.SyncdMutations = (function() {
         function SyncdMutations(p) {
           this.mutations = [];
           if (p) {
@@ -108494,8 +108494,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.SyncdMutations";
         };
         return SyncdMutations;
-      }();
-      proto2.SyncdPatch = function() {
+      })();
+      proto2.SyncdPatch = (function() {
         function SyncdPatch(p) {
           this.mutations = [];
           if (p) {
@@ -108758,8 +108758,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.SyncdPatch";
         };
         return SyncdPatch;
-      }();
-      proto2.SyncdRecord = function() {
+      })();
+      proto2.SyncdRecord = (function() {
         function SyncdRecord(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -108885,8 +108885,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.SyncdRecord";
         };
         return SyncdRecord;
-      }();
-      proto2.SyncdSnapshot = function() {
+      })();
+      proto2.SyncdSnapshot = (function() {
         function SyncdSnapshot(p) {
           this.records = [];
           if (p) {
@@ -109044,8 +109044,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.SyncdSnapshot";
         };
         return SyncdSnapshot;
-      }();
-      proto2.SyncdValue = function() {
+      })();
+      proto2.SyncdValue = (function() {
         function SyncdValue(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -109130,8 +109130,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.SyncdValue";
         };
         return SyncdValue;
-      }();
-      proto2.SyncdVersion = function() {
+      })();
+      proto2.SyncdVersion = (function() {
         function SyncdVersion(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -109223,8 +109223,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.SyncdVersion";
         };
         return SyncdVersion;
-      }();
-      proto2.TapLinkAction = function() {
+      })();
+      proto2.TapLinkAction = (function() {
         function TapLinkAction(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -109325,8 +109325,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.TapLinkAction";
         };
         return TapLinkAction;
-      }();
-      proto2.TemplateButton = function() {
+      })();
+      proto2.TemplateButton = (function() {
         function TemplateButton(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -109462,7 +109462,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.TemplateButton";
         };
-        TemplateButton.CallButton = function() {
+        TemplateButton.CallButton = (function() {
           function CallButton(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -109567,8 +109567,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.TemplateButton.CallButton";
           };
           return CallButton;
-        }();
-        TemplateButton.QuickReplyButton = function() {
+        })();
+        TemplateButton.QuickReplyButton = (function() {
           function QuickReplyButton(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -109671,8 +109671,8 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.TemplateButton.QuickReplyButton";
           };
           return QuickReplyButton;
-        }();
-        TemplateButton.URLButton = function() {
+        })();
+        TemplateButton.URLButton = (function() {
           function URLButton(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -109777,10 +109777,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.TemplateButton.URLButton";
           };
           return URLButton;
-        }();
+        })();
         return TemplateButton;
-      }();
-      proto2.ThreadID = function() {
+      })();
+      proto2.ThreadID = (function() {
         function ThreadID(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -109899,16 +109899,16 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.ThreadID";
         };
-        ThreadID.ThreadType = function() {
+        ThreadID.ThreadType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN"] = 0;
           values[valuesById[1] = "VIEW_REPLIES"] = 1;
           values[valuesById[2] = "AI_THREAD"] = 2;
           return values;
-        }();
+        })();
         return ThreadID;
-      }();
-      proto2.UrlTrackingMap = function() {
+      })();
+      proto2.UrlTrackingMap = (function() {
         function UrlTrackingMap(p) {
           this.urlTrackingMapElements = [];
           if (p) {
@@ -110000,7 +110000,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.UrlTrackingMap";
         };
-        UrlTrackingMap.UrlTrackingMapElement = function() {
+        UrlTrackingMap.UrlTrackingMapElement = (function() {
           function UrlTrackingMapElement(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -110139,10 +110139,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.UrlTrackingMap.UrlTrackingMapElement";
           };
           return UrlTrackingMapElement;
-        }();
+        })();
         return UrlTrackingMap;
-      }();
-      proto2.UserPassword = function() {
+      })();
+      proto2.UserPassword = (function() {
         function UserPassword(p) {
           this.transformerArg = [];
           if (p) {
@@ -110325,20 +110325,20 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.UserPassword";
         };
-        UserPassword.Encoding = function() {
+        UserPassword.Encoding = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UTF8"] = 0;
           values[valuesById[1] = "UTF8_BROKEN"] = 1;
           return values;
-        }();
-        UserPassword.Transformer = function() {
+        })();
+        UserPassword.Transformer = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "NONE"] = 0;
           values[valuesById[1] = "PBKDF2_HMAC_SHA512"] = 1;
           values[valuesById[2] = "PBKDF2_HMAC_SHA384"] = 2;
           return values;
-        }();
-        UserPassword.TransformerArg = function() {
+        })();
+        UserPassword.TransformerArg = (function() {
           function TransformerArg(p) {
             if (p) {
               for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -110440,7 +110440,7 @@ var init_WAProto = __esm({
             }
             return typeUrlPrefix + "/proto.UserPassword.TransformerArg";
           };
-          TransformerArg.Value = function() {
+          TransformerArg.Value = (function() {
             function Value(p) {
               if (p) {
                 for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -110540,12 +110540,12 @@ var init_WAProto = __esm({
               return typeUrlPrefix + "/proto.UserPassword.TransformerArg.Value";
             };
             return Value;
-          }();
+          })();
           return TransformerArg;
-        }();
+        })();
         return UserPassword;
-      }();
-      proto2.UserReceipt = function() {
+      })();
+      proto2.UserReceipt = (function() {
         function UserReceipt(p) {
           this.pendingDeviceJid = [];
           this.deliveredDeviceJid = [];
@@ -110767,8 +110767,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.UserReceipt";
         };
         return UserReceipt;
-      }();
-      proto2.VerifiedNameCertificate = function() {
+      })();
+      proto2.VerifiedNameCertificate = (function() {
         function VerifiedNameCertificate(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -110896,7 +110896,7 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.VerifiedNameCertificate";
         };
-        VerifiedNameCertificate.Details = function() {
+        VerifiedNameCertificate.Details = (function() {
           function Details(p) {
             this.localizedNames = [];
             if (p) {
@@ -111086,10 +111086,10 @@ var init_WAProto = __esm({
             return typeUrlPrefix + "/proto.VerifiedNameCertificate.Details";
           };
           return Details;
-        }();
+        })();
         return VerifiedNameCertificate;
-      }();
-      proto2.WallpaperSettings = function() {
+      })();
+      proto2.WallpaperSettings = (function() {
         function WallpaperSettings(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -111209,8 +111209,8 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.WallpaperSettings";
         };
         return WallpaperSettings;
-      }();
-      proto2.WebFeatures = function() {
+      })();
+      proto2.WebFeatures = (function() {
         function WebFeatures(p) {
           if (p) {
             for (var ks = Object.keys(p), i = 0; i < ks.length; ++i)
@@ -113072,23 +113072,23 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.WebFeatures";
         };
-        WebFeatures.Flag = function() {
+        WebFeatures.Flag = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "NOT_STARTED"] = 0;
           values[valuesById[1] = "FORCE_UPGRADE"] = 1;
           values[valuesById[2] = "DEVELOPMENT"] = 2;
           values[valuesById[3] = "PRODUCTION"] = 3;
           return values;
-        }();
+        })();
         return WebFeatures;
-      }();
-      proto2.WebLinkRenderConfig = function() {
+      })();
+      proto2.WebLinkRenderConfig = (function() {
         const valuesById = {}, values = Object.create(valuesById);
         values[valuesById[0] = "WEBVIEW"] = 0;
         values[valuesById[1] = "SYSTEM"] = 1;
         return values;
-      }();
-      proto2.WebMessageInfo = function() {
+      })();
+      proto2.WebMessageInfo = (function() {
         function WebMessageInfo(p) {
           this.messageStubParameters = [];
           this.labels = [];
@@ -115741,15 +115741,15 @@ var init_WAProto = __esm({
           }
           return typeUrlPrefix + "/proto.WebMessageInfo";
         };
-        WebMessageInfo.BizPrivacyStatus = function() {
+        WebMessageInfo.BizPrivacyStatus = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "E2EE"] = 0;
           values[valuesById[2] = "FB"] = 2;
           values[valuesById[1] = "BSP"] = 1;
           values[valuesById[3] = "BSP_AND_FB"] = 3;
           return values;
-        }();
-        WebMessageInfo.Status = function() {
+        })();
+        WebMessageInfo.Status = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "ERROR"] = 0;
           values[valuesById[1] = "PENDING"] = 1;
@@ -115758,8 +115758,8 @@ var init_WAProto = __esm({
           values[valuesById[4] = "READ"] = 4;
           values[valuesById[5] = "PLAYED"] = 5;
           return values;
-        }();
-        WebMessageInfo.StubType = function() {
+        })();
+        WebMessageInfo.StubType = (function() {
           const valuesById = {}, values = Object.create(valuesById);
           values[valuesById[0] = "UNKNOWN"] = 0;
           values[valuesById[1] = "REVOKE"] = 1;
@@ -115988,10 +115988,10 @@ var init_WAProto = __esm({
           values[valuesById[224] = "CONTACT_INFO"] = 224;
           values[valuesById[225] = "SCHEDULED_MESSAGE_CREATED"] = 225;
           return values;
-        }();
+        })();
         return WebMessageInfo;
-      }();
-      proto2.WebNotificationsInfo = function() {
+      })();
+      proto2.WebNotificationsInfo = (function() {
         function WebNotificationsInfo(p) {
           this.notifyMessages = [];
           if (p) {
@@ -116152,7 +116152,7 @@ var init_WAProto = __esm({
           return typeUrlPrefix + "/proto.WebNotificationsInfo";
         };
         return WebNotificationsInfo;
-      }();
+      })();
       return proto2;
     })();
   }
@@ -124272,7 +124272,7 @@ var init_pre_key_manager = __esm({
 });
 
 function makeCacheableSignalKeyStore(store, logger, _cache) {
-  const cache2 = _cache || new import_node_cache.default({
+  const cache2 = _cache || new import_node_cache.NodeCache({
     stdTTL: DEFAULT_CACHE_TTLS.SIGNAL_STORE,
     useClones: false,
     deleteOnExpire: true
@@ -124330,7 +124330,7 @@ function makeCacheableSignalKeyStore(store, logger, _cache) {
 var import_node_cache, import_boom10, import_async_hooks, import_async_mutex, import_crypto14, import_p_queue2, addTransactionCapability, assertMeId, initAuthCreds;
 var init_auth_utils = __esm({
   "src/Utils/auth-utils.js"() {
-    import_node_cache = __toESM(require("@cacheable/node-cache"), 1);
+    import_node_cache = require("@cacheable/node-cache");
     import_boom10 = require("@hapi/boom");
     import_async_hooks = require("async_hooks");
     import_async_mutex = require("async-mutex");
@@ -126247,7 +126247,7 @@ async function handleIdentityChange(node, ctx) {
 var import_node_cache2;
 var init_identity_change_handler = __esm({
   "src/Utils/identity-change-handler.js"() {
-    import_node_cache2 = __toESM(require("@cacheable/node-cache"), 1);
+    import_node_cache2 = require("@cacheable/node-cache");
     init_WABinary();
     init_generics();
   }
@@ -137328,7 +137328,7 @@ var init_socket = __esm({
 var import_node_cache3, import_boom15, buildProfilePictureQueryContent, makeChatsSocket;
 var init_chats = __esm({
   "src/Socket/chats.js"() {
-    import_node_cache3 = __toESM(require("@cacheable/node-cache"), 1);
+    import_node_cache3 = require("@cacheable/node-cache");
     import_boom15 = require("@hapi/boom");
     init_WAProto();
     init_Defaults();
@@ -137371,7 +137371,7 @@ var init_chats = __esm({
       };
       let historySyncPausedTimeout;
       const blockedCollections = /* @__PURE__ */ new Set();
-      const placeholderResendCache = config.placeholderResendCache || new import_node_cache3.default({
+      const placeholderResendCache = config.placeholderResendCache || new import_node_cache3.NodeCache({
         stdTTL: DEFAULT_CACHE_TTLS.MSG_RETRY,
         useClones: false
       });
@@ -138911,7 +138911,7 @@ var init_newsletter = __esm({
 var import_node_cache4, import_boom17, makeMessagesSocket;
 var init_messages_send = __esm({
   "src/Socket/messages-send.js"() {
-    import_node_cache4 = __toESM(require("@cacheable/node-cache"), 1);
+    import_node_cache4 = require("@cacheable/node-cache");
     import_boom17 = require("@hapi/boom");
     init_WAProto();
     init_Defaults();
@@ -138929,7 +138929,7 @@ var init_messages_send = __esm({
       const { ev, authState, messageMutex, signalRepository, upsertMessage, query, fetchPrivacySettings, sendNode, groupMetadata, groupToggleEphemeral, registerSocketEndHandler } = sock;
       const getLIDForPN = signalRepository.lidMapping.getLIDForPN.bind(signalRepository.lidMapping);
       const inFlightTcTokenIssuance = /* @__PURE__ */ new Set();
-      const userDevicesCache = config.userDevicesCache || new import_node_cache4.default({
+      const userDevicesCache = config.userDevicesCache || new import_node_cache4.NodeCache({
         stdTTL: DEFAULT_CACHE_TTLS.USER_DEVICES,
         useClones: false
       });
@@ -139952,7 +139952,7 @@ function isValidEnforcementType(value) {
 var import_node_cache5, import_boom18, import_crypto24, ENFORCEMENT_TYPE_VALUES, makeMessagesRecvSocket;
 var init_messages_recv = __esm({
   "src/Socket/messages-recv.js"() {
-    import_node_cache5 = __toESM(require("@cacheable/node-cache"), 1);
+    import_node_cache5 = require("@cacheable/node-cache");
     import_boom18 = require("@hapi/boom");
     import_crypto24 = require("crypto");
     init_WAProto();
@@ -139973,15 +139973,15 @@ var init_messages_recv = __esm({
       const { userDevicesCache, devicesMutex, ev, authState, ws, messageMutex, notificationMutex, receiptMutex, signalRepository, query, upsertMessage, resyncAppState, onUnexpectedError, assertSessions, sendNode, relayMessage, sendReceipt, uploadPreKeys, sendPeerDataOperationMessage, messageRetryManager, registerSocketEndHandler, issuePrivacyTokens, fetchAccountReachoutTimelock, placeholderResendCache } = sock;
       const getLIDForPN = signalRepository.lidMapping.getLIDForPN.bind(signalRepository.lidMapping);
       const retryMutex = makeMutex();
-      const msgRetryCache = config.msgRetryCounterCache || new import_node_cache5.default({
+      const msgRetryCache = config.msgRetryCounterCache || new import_node_cache5.NodeCache({
         stdTTL: DEFAULT_CACHE_TTLS.MSG_RETRY,
         useClones: false
       });
-      const callOfferCache = config.callOfferCache || new import_node_cache5.default({
+      const callOfferCache = config.callOfferCache || new import_node_cache5.NodeCache({
         stdTTL: DEFAULT_CACHE_TTLS.CALL_OFFER,
         useClones: false
       });
-      const identityAssertDebounce = new import_node_cache5.default({ stdTTL: 5, useClones: false });
+      const identityAssertDebounce = new import_node_cache5.NodeCache({ stdTTL: 5, useClones: false });
       let sendActiveReceipts = false;
       const fetchMessageHistory = async (count, oldestMsgKey, oldestMsgTimestamp) => {
         if (!authState.creds.me?.id) {

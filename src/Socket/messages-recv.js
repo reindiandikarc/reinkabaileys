@@ -1,4 +1,4 @@
-import NodeCache from '@cacheable/node-cache';
+import { NodeCache } from '@cacheable/node-cache';
 import { Boom } from '@hapi/boom';
 import { randomBytes } from 'crypto';
 import { proto } from '../../WAProto/index.js';

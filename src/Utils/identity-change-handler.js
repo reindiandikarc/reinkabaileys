@@ -1,4 +1,4 @@
-import NodeCache from '@cacheable/node-cache';
+import { NodeCache } from '@cacheable/node-cache';
 import { areJidsSameUser, getBinaryNodeChild, jidDecode } from '../WABinary/index.js';
 import { isStringNullOrEmpty } from './generics.js';
 export async function handleIdentityChange(node, ctx) {
