@@ -6,10 +6,22 @@
   "main": "src/index.cjs",
   "module": "src/index.js",
   "exports": {
-    ".": { "import": "./src/index.js", "require": "./src/index.cjs" },
+    ".": {
+      "types": {
+        "import": "./types/index.d.ts",
+        "require": "./types/index.d.cts",
+        "default": "./types/index.d.ts"
+      },
+      "import": "./src/index.js",
+      "require": "./src/index.cjs",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json",
     "./*": "./*"
   },
-  "engines": { "node": ">=20.0.0" },
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "license": "MIT",
   "scripts": {
     "build:cjs": "node scripts/build-cjs.mjs",
@@ -43,5 +55,6 @@
   },
   "devDependencies": {
     "esbuild": "^0.25.0"
-  }
+  },
+  "types": "./types/index.d.ts"
 }
