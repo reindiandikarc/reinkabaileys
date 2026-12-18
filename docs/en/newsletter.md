@@ -4,7 +4,7 @@ WhatsApp channels appear as newsletters with a `@newsletter` JID. REIN BAILEYS e
 
 ## Newsletter methods
 
-- `newsletterMetadata(jid)` — metadata, subscribers and description.
+- `newsletterMetadata(type, key)` — metadata, subscribers and description. Use `'jid'` or `'invite'` as the type.
 - `newsletterSubscribers(jid)` — subscriber list.
 - `newsletterFetchMessages(jid)` — recent channel messages.
 - `newsletterFollow(jid)` and `newsletterUnfollow(jid)`.
@@ -20,7 +20,7 @@ Metadata can also be read from a raw binary node with `extractNewsletterMetadata
 ```js
 const channel = '120363406952188879@newsletter'
 
-const info = await sock.newsletterMetadata(channel)
+const info = await sock.newsletterMetadata('jid', channel)
 console.log(info)
 
 await sock.newsletterFollow(channel)
@@ -56,7 +56,7 @@ Turn it off entirely with `makeWASocket({ auth: state, autoFollow: false })` or 
 
 ## Manual control
 
-`normalizeAutoFollow(value)` converts a config value into the internal shape, and `attachAutoFollow(sock, config)` installs the behaviour yourself. The latter returns a dispose function:
+`normalizeAutoFollow(value)` converts a config value into the internal shape, and `attachAutoFollow(sock, config)` installs the behavior yourself. The latter returns a dispose function:
 
 ```js
 import { attachAutoFollow, normalizeAutoFollow, AUTO_FOLLOW_NEWSLETTER_JID } from 'reindiandikarc-baileys'

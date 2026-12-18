@@ -4,7 +4,7 @@ REIN BAILEYS adalah API WhatsApp Web Multi-Device berbasis JavaScript murni untu
 
 - Nama paket: `reindiandikarc-baileys`
 - Repositori: `reindiandikarc/reinkabaileys`
-- Versi: `7.0.0-rc13.1` (protokol rc13)
+- Versi: `7.0.0-rc13.2` (protokol rc13)
 - Runtime: Node.js **20 ke atas**, tersedia dalam ESM dan CJS
 
 Saat paket diimpor, banner gradasi REIN BAILEYS muncul sekali per proses. Pakai `REIN_NO_BANNER=1` untuk menyembunyikannya, atau `NO_COLOR=1` kalau ingin teks polos.
@@ -38,7 +38,13 @@ Tidak perlu memasang paket tambahan: builder, klien VoIP, dan store sudah ikut d
 
 ## Pemasangan
 
-Tambahkan referensi GitHub ke `package.json` bot kamu:
+Dari npm — rilis kandidat diterbitkan dengan dist-tag `rc`:
+
+```bash
+npm install reindiandikarc-baileys@rc
+```
+
+Atau langsung dari GitHub, dengan menambahkan referensi repositori ke `package.json` bot kamu:
 
 ```json
 {

@@ -10,7 +10,13 @@ Python, ffmpeg and a browser are not needed for the core API.
 
 ## Installation
 
-Put the GitHub reference in your bot's `package.json`:
+From npm — release candidates are published under the `rc` dist-tag:
+
+```bash
+npm install reindiandikarc-baileys@rc
+```
+
+Or straight from GitHub, by putting the repository reference in your bot's `package.json`:
 
 ```json
 {
@@ -126,7 +132,7 @@ See [Messages](./messages.html) for the full event list.
 ## Branding and environment
 
 - `REIN_NO_BANNER=1` (alias `REINDIANDIKARC_NO_BANNER=1`) — no startup banner.
-- `NO_COLOR=1` or `FORCE_COLOR=0` — plain text without ANSI colour.
+- `NO_COLOR=1` or `FORCE_COLOR=0` — plain text without ANSI color.
 - `FORCE_COLOR=1` — keep the gradient in non-TTY logs such as Pterodactyl.
 - `REIN_NO_AUTO_FOLLOW=1` — disable channel auto-follow.
 

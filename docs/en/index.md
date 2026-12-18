@@ -4,7 +4,7 @@ REIN BAILEYS is a pure-JavaScript WhatsApp Web Multi-Device API for Node.js. It 
 
 - Package: `reindiandikarc-baileys`
 - Repository: `reindiandikarc/reinkabaileys`
-- Version: `7.0.0-rc13.1` (rc13 protocol)
+- Version: `7.0.0-rc13.2` (rc13 protocol)
 - Runtime: Node.js **20 or newer**, ESM and CJS
 
 Importing the package prints the gradient REIN BAILEYS banner once per process. Set `REIN_NO_BANNER=1` to silence it, or `NO_COLOR=1` for plain text.
@@ -38,7 +38,13 @@ Nothing needs a second install: the builder, VoIP client and store ship in the s
 
 ## Install
 
-Add the GitHub dependency to your bot's `package.json`:
+From npm — release candidates are published under the `rc` dist-tag:
+
+```bash
+npm install reindiandikarc-baileys@rc
+```
+
+Or straight from GitHub, by adding the repository reference to your bot's `package.json`:
 
 ```json
 {
@@ -80,4 +86,4 @@ REIN BAILEYS is a transport and API layer, not a bot framework. It has no comman
 
 ## License and credit
 
-The package is MIT licensed and is not affiliated with WhatsApp or Meta. Attribution for adapted features is recorded in the repository README under Licence and contributors.
+The package is MIT licensed and is not affiliated with WhatsApp or Meta. Attribution for adapted features is recorded in the repository README under License and contributors.

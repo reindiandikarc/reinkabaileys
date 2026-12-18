@@ -4,7 +4,7 @@ Channel WhatsApp muncul sebagai newsletter dengan JID berakhiran `@newsletter`. 
 
 ## Method newsletter
 
-- `newsletterMetadata(jid)` — metadata, subscriber, dan deskripsi.
+- `newsletterMetadata(type, key)` — metadata, subscriber, dan deskripsi. Gunakan `'jid'` atau `'invite'` sebagai type.
 - `newsletterSubscribers(jid)` — daftar subscriber.
 - `newsletterFetchMessages(jid)` — pesan terbaru di channel.
 - `newsletterFollow(jid)` dan `newsletterUnfollow(jid)`.
@@ -20,7 +20,7 @@ Metadata juga bisa dibaca dari node binary mentah lewat `extractNewsletterMetada
 ```js
 const channel = '120363406952188879@newsletter'
 
-const info = await sock.newsletterMetadata(channel)
+const info = await sock.newsletterMetadata('jid', channel)
 console.log(info)
 
 await sock.newsletterFollow(channel)

@@ -1,6 +1,6 @@
 # Referensi API
 
-Dibangkitkan dari `src/index.js` untuk paket `reindiandikarc-baileys` v7.0.0-rc13.1. 633 nama ekspor dalam 10 kategori. Method socket seperti `sendMessage` dan `requestPairingCode` tersedia pada objek yang dikembalikan `makeWASocket`; halaman ini hanya mencantumkan ekspor modul.
+Dibangkitkan dari `src/index.js` untuk paket `reindiandikarc-baileys` v7.0.0-rc13.2. 639 nama ekspor dalam 10 kategori. Method socket seperti `sendMessage` dan `requestPairingCode` tersedia pada objek yang dikembalikan `makeWASocket`; halaman ini hanya mencantumkan ekspor modul.
 
 ## Socket & factory
 
@@ -62,6 +62,7 @@ Dibangkitkan dari `src/index.js` untuk paket `reindiandikarc-baileys` v7.0.0-rc1
 - `AIRich`
 - `AIRichError`
 - `AIRichMessage`
+- `AIRichVersion`
 - `Button`
 - `ButtonV2`
 - `Carousel`
@@ -159,6 +160,7 @@ Dibangkitkan dari `src/index.js` untuk paket `reindiandikarc-baileys` v7.0.0-rc1
 - `AI_RICH_UNIFIED_RESPONSE_TYPENAME`
 - `AI_RICH_UNIFIED_RESPONSE_TYPENAME_APP`
 - `ALL_WA_PATCH_NAMES`
+- `BaseBuilder`
 - `BinaryInfo`
 - `BLOKS_A2UI_REPLY_ACTION`
 - `BLOKS_A2UI_SUPPORTED_ELEMENTS`
@@ -244,6 +246,7 @@ Dibangkitkan dari `src/index.js` untuk paket `reindiandikarc-baileys` v7.0.0-rc1
 - `NOISE_WA_HEADER`
 - `OFFICIAL_BIZ_JID`
 - `OrchestratorSearchEngine`
+- `ORich`
 - `PHONE_CONNECTION_CB`
 - `PlaceDetailsItemType`
 - `PLACEHOLDER_MAX_AGE_SECONDS`
@@ -596,6 +599,7 @@ Dibangkitkan dari `src/index.js` untuk paket `reindiandikarc-baileys` v7.0.0-rc1
 - `plannerStep`
 - `prepareDisappearingMessageSettingContent`
 - `prepareModernMessageContent`
+- `prepareRichResponseMessage`
 - `prepareWAMessageMedia`
 - `processHistoryMessage`
 - `processSyncAction`
@@ -640,6 +644,8 @@ Dibangkitkan dari `src/index.js` untuk paket `reindiandikarc-baileys` v7.0.0-rc1
 - `threadSurfingItem`
 - `timestampPlaceholderSection`
 - `toBuffer`
+- `tokenizeCode`
+- `tokenizeCodeV2`
 - `toNewsletterServerId`
 - `toNumber`
 - `toReadable`

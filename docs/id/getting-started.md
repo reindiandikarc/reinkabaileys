@@ -10,7 +10,13 @@ Untuk fungsi inti, kamu tidak butuh Python, ffmpeg, ataupun browser.
 
 ## Pasang paket
 
-Letakkan referensi GitHub di `package.json` bot:
+Dari npm — rilis kandidat diterbitkan dengan dist-tag `rc`:
+
+```bash
+npm install reindiandikarc-baileys@rc
+```
+
+Atau langsung dari GitHub, dengan meletakkan referensi repositori di `package.json` bot:
 
 ```json
 {

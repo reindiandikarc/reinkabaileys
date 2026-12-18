@@ -1,6 +1,6 @@
 # API reference
 
-Generated from `src/index.js` for `reindiandikarc-baileys` v7.0.0-rc13.1. 633 exported names in 10 categories. Socket methods such as `sendMessage` and `requestPairingCode` live on the socket returned by `makeWASocket`; this page lists module exports only.
+Generated from `src/index.js` for `reindiandikarc-baileys` v7.0.0-rc13.2. 639 exported names in 10 categories. Socket methods such as `sendMessage` and `requestPairingCode` live on the socket returned by `makeWASocket`; this page lists module exports only.
 
 ## Socket & factories
 
@@ -62,6 +62,7 @@ Generated from `src/index.js` for `reindiandikarc-baileys` v7.0.0-rc13.1. 633 ex
 - `AIRich`
 - `AIRichError`
 - `AIRichMessage`
+- `AIRichVersion`
 - `Button`
 - `ButtonV2`
 - `Carousel`
@@ -159,6 +160,7 @@ Generated from `src/index.js` for `reindiandikarc-baileys` v7.0.0-rc13.1. 633 ex
 - `AI_RICH_UNIFIED_RESPONSE_TYPENAME`
 - `AI_RICH_UNIFIED_RESPONSE_TYPENAME_APP`
 - `ALL_WA_PATCH_NAMES`
+- `BaseBuilder`
 - `BinaryInfo`
 - `BLOKS_A2UI_REPLY_ACTION`
 - `BLOKS_A2UI_SUPPORTED_ELEMENTS`
@@ -244,6 +246,7 @@ Generated from `src/index.js` for `reindiandikarc-baileys` v7.0.0-rc13.1. 633 ex
 - `NOISE_WA_HEADER`
 - `OFFICIAL_BIZ_JID`
 - `OrchestratorSearchEngine`
+- `ORich`
 - `PHONE_CONNECTION_CB`
 - `PlaceDetailsItemType`
 - `PLACEHOLDER_MAX_AGE_SECONDS`
@@ -596,6 +599,7 @@ Generated from `src/index.js` for `reindiandikarc-baileys` v7.0.0-rc13.1. 633 ex
 - `plannerStep`
 - `prepareDisappearingMessageSettingContent`
 - `prepareModernMessageContent`
+- `prepareRichResponseMessage`
 - `prepareWAMessageMedia`
 - `processHistoryMessage`
 - `processSyncAction`
@@ -640,6 +644,8 @@ Generated from `src/index.js` for `reindiandikarc-baileys` v7.0.0-rc13.1. 633 ex
 - `threadSurfingItem`
 - `timestampPlaceholderSection`
 - `toBuffer`
+- `tokenizeCode`
+- `tokenizeCodeV2`
 - `toNewsletterServerId`
 - `toNumber`
 - `toReadable`

@@ -5,11 +5,11 @@
 │  ✦  R E I N   B A I L E Y S                              │
 ├══════════════════════════════════════════════════════════┤
 │  ◈  Protokol rc13 · ESM + CJS · Multi-Device             │
-│  ◈  v7.0.0-rc13.1 · Pure JavaScript WhatsApp API         │
+│  ◈  v7.0.0-rc13.2 · Pure JavaScript WhatsApp API         │
 ╰──────────────────────────────────────────────────────────╯
 ```
 
-[![version](https://img.shields.io/badge/version-7.0.0--rc13.1-ff4d8d)](https://github.com/reindiandikarc/reinkabaileys) [![node](https://img.shields.io/badge/node-%3E%3D20-22d3ee)](https://nodejs.org/) [![license](https://img.shields.io/badge/license-MIT-a855f7)](LICENSE)
+[![version](https://img.shields.io/badge/version-7.0.0--rc13.2-ff4d8d)](https://www.npmjs.com/package/reindiandikarc-baileys) [![npm rc](https://img.shields.io/npm/v/reindiandikarc-baileys/rc?label=npm%20rc)](https://www.npmjs.com/package/reindiandikarc-baileys) [![node](https://img.shields.io/badge/node-%3E%3D20-22d3ee)](https://nodejs.org/) [![license](https://img.shields.io/badge/license-MIT-a855f7)](LICENSE)
 
 REIN BAILEYS adalah library WhatsApp Web API murni JavaScript untuk Node.js 20 atau lebih baru. Library ini menghubungkan aplikasi kamu ke WhatsApp sebagai perangkat pendamping lewat WebSocket. Kamu tidak menjalankan browser, tidak memakai Selenium, dan tidak mendapatkan bot siap pakai. Semua keputusan aplikasi tetap ada di kode kamu.
 
@@ -19,7 +19,8 @@ REIN BAILEYS adalah library WhatsApp Web API murni JavaScript untuk Node.js 20 a
 |---|---|
 | Nama paket | `reindiandikarc-baileys` |
 | Repository | `reindiandikarc/reinkabaileys` |
-| Versi | `7.0.0-rc13.1` |
+| Versi | `7.0.0-rc13.2` |
+| Registry npm | `reindiandikarc-baileys@rc` |
 | Versi protokol WA | `[2, 3000, 1035194821]` |
 | Format modul | ESM dan CommonJS |
 | Node.js | `>=20.0.0` |
@@ -156,7 +157,13 @@ Daftar lengkap export ada di dokumentasi API yang dihasilkan dari source.
 
 ## Instalasi
 
-Taruh link github reinka di file package.json bot kalian
+Dari npm — rilis kandidat (rc) diterbitkan dengan dist-tag `rc`:
+
+```bash
+npm install reindiandikarc-baileys@rc
+```
+
+Atau langsung dari GitHub, dengan menaruh referensi repositori di `package.json` bot kalian:
 
 ```json
 {
@@ -358,8 +365,9 @@ File `.github/workflows/*.yml` adalah konfigurasi GitHub Actions. YAML adalah fo
 | `auto-update.yml` | manual | Build CJS dan verifikasi ESM serta CJS |
 | `proto-watch.yml` | manual | Menghitung jumlah export |
 | `stale.yml` | harian dan manual | Menutup issue lama |
+| `publish.yml` | Release GitHub (tag `v*`) atau manual | Build, test, lalu publish ke npm (dist-tag `rc`) lewat trusted publishing |
 
-Tidak ada workflow yang meng-commit, men-tag, merilis, atau mengubah profil akun.
+Tidak ada workflow yang meng-commit ulang kode atau mengubah profil akun; `publish.yml` hanya menerbitkan paket dari tag/release yang dipilih.
 
 ---
 

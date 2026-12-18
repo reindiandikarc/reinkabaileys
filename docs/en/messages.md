@@ -106,7 +106,7 @@ store.bind(replay.ev)
 await replay.task
 ```
 
-## Serialising work with queueJob
+## Serializing work with queueJob
 
 `queueJob` runs tasks in a bucket one after another. It is useful when several handlers want to write to the same chat:
 

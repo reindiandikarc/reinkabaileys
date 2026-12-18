@@ -33,11 +33,11 @@ sock.ev.on('connection.update', ({ connection, qr }) => {
 
 REIN BAILEYS prints `PAIRING CODE <code>` to the console automatically, and prints a QR notice only once per QR value so logs stay readable.
 
-## Notices and colours
+## Notices and colors
 
 - `makeWASocket({ auth, brand: { pairingNotice: false } })` — silence QR and pairing notices.
 - `NO_COLOR=1` or `FORCE_COLOR=0` — plain text, no ANSI escapes.
-- `FORCE_COLOR=1` — force colour in non-TTY logs.
+- `FORCE_COLOR=1` — force color in non-TTY logs.
 - `REIN_NO_BANNER=1` — hide the startup banner without touching the notices.
 
 `BRAND`, `printPairingNotice`, `attachPairingNoticeListener` and `wrapPairingCodeNotice` are exported for custom consoles.
