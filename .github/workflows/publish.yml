@@ -74,8 +74,11 @@ jobs:
             echo "GitHub OIDC endpoint: MISSING"
           fi
 
-      # Trusted publishing: no NODE_AUTH_TOKEN here on purpose. An empty token env
-      # makes npm skip the OIDC exchange and fail with ENEEDAUTH instead.
-      - name: Publish to npm (trusted publishing)
+      # First publish uses the NPM_TOKEN secret when present (creates the package).
+      # Remove this env again afterwards so trusted publishing (OIDC) takes over;
+      # an empty NODE_AUTH_TOKEN would make npm skip the OIDC exchange (ENEEDAUTH).
+      - name: Publish to npm
         if: ${{ !inputs.dry_run }}
-        run: npm publish --tag rc
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: npm publish --tag rc --provenance
