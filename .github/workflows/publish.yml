@@ -70,6 +70,13 @@ jobs:
             | jq -c '(.tokens // .) | if type == "array" then map({name, readonly, automation, bypass_2fa, expires, packages}) else . end' \
             || true
 
+      - name: List staged packages (diagnostic)
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          npm stage list reindiandikarc-baileys || true
+          npm stage list || true
+
       - name: Dry run publish (packlist only)
         if: ${{ inputs.dry_run }}
         run: npm publish --dry-run --tag rc
