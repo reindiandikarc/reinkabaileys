@@ -64,8 +64,18 @@ jobs:
         if: ${{ inputs.dry_run }}
         run: npm publish --dry-run --tag rc
 
+      - name: Show release runtime versions
+        run: |
+          node --version
+          npm --version
+          if [ -n "$ACTIONS_ID_TOKEN_REQUEST_URL" ]; then
+            echo "GitHub OIDC endpoint: present"
+          else
+            echo "GitHub OIDC endpoint: MISSING"
+          fi
+
+      # Trusted publishing: no NODE_AUTH_TOKEN here on purpose. An empty token env
+      # makes npm skip the OIDC exchange and fail with ENEEDAUTH instead.
       - name: Publish to npm (trusted publishing)
         if: ${{ !inputs.dry_run }}
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: npm publish --tag rc
