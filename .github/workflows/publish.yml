@@ -60,6 +60,16 @@ jobs:
           fi
           echo "Release tag ${TAG_NAME} matches package version ${pkg_version}."
 
+      - name: Show npm token identity (diagnostic)
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          npm whoami || true
+          curl -s -H "Authorization: Bearer ${NODE_AUTH_TOKEN}" \
+            https://registry.npmjs.org/-/npm/v1/tokens \
+            | jq -c '(.tokens // .) | if type == "array" then map({name, readonly, automation, bypass_2fa, expires, packages}) else . end' \
+            || true
+
       - name: Dry run publish (packlist only)
         if: ${{ inputs.dry_run }}
         run: npm publish --dry-run --tag rc
