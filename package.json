@@ -1,7 +1,29 @@
 {
   "name": "reindiandikarc-baileys",
-  "version": "7.0.0-rc13.1",
+  "version": "7.0.0-rc13.2",
   "description": "Lightweight pure JavaScript WhatsApp Web API library — reindiandikarc edition",
+  "author": {
+    "name": "Reindiandikarc",
+    "url": "https://github.com/reindiandikarc"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reindiandikarc/reinkabaileys.git"
+  },
+  "homepage": "https://github.com/reindiandikarc/reinkabaileys",
+  "bugs": {
+    "url": "https://github.com/reindiandikarc/reinkabaileys/issues"
+  },
+  "keywords": [
+    "whatsapp",
+    "whatsapp-web",
+    "baileys",
+    "whatsapp-api",
+    "multi-device",
+    "bot",
+    "nodejs"
+  ],
   "type": "module",
   "main": "src/index.cjs",
   "module": "src/index.js",
@@ -22,10 +44,18 @@
   "engines": {
     "node": ">=20.0.0"
   },
-  "license": "MIT",
+  "files": [
+    "src",
+    "types",
+    "WAProto"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build:cjs": "node scripts/build-cjs.mjs",
     "build:docs": "node script/apiref.js && node script/builddocs.js",
+    "prepublishOnly": "npm run build:cjs",
     "test": "node --test test/*.test.js"
   },
   "dependencies": {
