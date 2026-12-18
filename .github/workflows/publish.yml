@@ -60,23 +60,6 @@ jobs:
           fi
           echo "Release tag ${TAG_NAME} matches package version ${pkg_version}."
 
-      - name: Show npm token identity (diagnostic)
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-        run: |
-          npm whoami || true
-          curl -s -H "Authorization: Bearer ${NODE_AUTH_TOKEN}" \
-            https://registry.npmjs.org/-/npm/v1/tokens \
-            | jq -c '(.tokens // .) | if type == "array" then map({name, readonly, automation, bypass_2fa, expires, packages}) else . end' \
-            || true
-
-      - name: List staged packages (diagnostic)
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-        run: |
-          npm stage list reindiandikarc-baileys || true
-          npm stage list || true
-
       - name: Dry run publish (packlist only)
         if: ${{ inputs.dry_run }}
         run: npm publish --dry-run --tag rc
@@ -91,18 +74,6 @@ jobs:
             echo "GitHub OIDC endpoint: MISSING"
           fi
 
-      # First publish uses the NPM_TOKEN secret when present (creates the package).
-      # Remove this env again afterwards so trusted publishing (OIDC) takes over;
-      # an empty NODE_AUTH_TOKEN would make npm skip the OIDC exchange (ENEEDAUTH).
-      - name: Publish to npm
+      - name: Publish to npm (trusted publishing)
         if: ${{ !inputs.dry_run }}
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-        run: npm publish --tag rc --provenance
-
-      - name: List staged packages after publish (diagnostic)
-        if: ${{ !inputs.dry_run }}
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-        run: |
-          npm stage list reindiandikarc-baileys || true
+        run: npm publish --tag rc
