@@ -1,7 +1,7 @@
 {
   "name": "reindiandikarc-baileys",
   "version": "7.0.0-rc13.2",
-  "description": "Lightweight pure JavaScript WhatsApp Web API library — reindiandikarc edition",
+  "description": "Lightweight pure JavaScript WhatsApp Web API library (Baileys, multi-device) for Node.js bots: reindiandikarc edition",
   "author": {
     "name": "Reindiandikarc",
     "url": "https://github.com/reindiandikarc"
@@ -22,7 +22,10 @@
     "whatsapp-api",
     "multi-device",
     "bot",
-    "nodejs"
+    "nodejs",
+    "whatsapp-bot",
+    "whatsapp-web-api",
+    "javascript"
   ],
   "type": "module",
   "main": "src/index.cjs",

@@ -1,4 +1,4 @@
-# REIN BAILEYS
+# reindiandikarc-baileys: REIN BAILEYS, WhatsApp Web API (Baileys) untuk Node.js
 
 ```
 ╭──────────────────────────────────────────────────────────╮
@@ -9,18 +9,24 @@
 ╰──────────────────────────────────────────────────────────╯
 ```
 
-[![version](https://img.shields.io/badge/version-7.0.0--rc13.2-ff4d8d)](https://www.npmjs.com/package/reindiandikarc-baileys) [![npm rc](https://img.shields.io/npm/v/reindiandikarc-baileys/rc?label=npm%20rc)](https://www.npmjs.com/package/reindiandikarc-baileys) [![node](https://img.shields.io/badge/node-%3E%3D20-22d3ee)](https://nodejs.org/) [![license](https://img.shields.io/badge/license-MIT-a855f7)](LICENSE)
+[![version](https://img.shields.io/badge/version-7.0.0--rc13.2-ff4d8d)](https://www.npmjs.com/package/reindiandikarc-baileys) [![npm rc](https://img.shields.io/npm/v/reindiandikarc-baileys/rc?label=npm%20rc)](https://www.npmjs.com/package/reindiandikarc-baileys) [![npm downloads](https://img.shields.io/npm/dm/reindiandikarc-baileys?label=downloads)](https://www.npmjs.com/package/reindiandikarc-baileys) [![node](https://img.shields.io/badge/node-%3E%3D20-22d3ee)](https://nodejs.org/) [![license](https://img.shields.io/badge/license-MIT-a855f7)](LICENSE)
 
 REIN BAILEYS adalah library WhatsApp Web API murni JavaScript untuk Node.js 20 atau lebih baru. Library ini menghubungkan aplikasi kamu ke WhatsApp sebagai perangkat pendamping lewat WebSocket. Kamu tidak menjalankan browser, tidak memakai Selenium, dan tidak mendapatkan bot siap pakai. Semua keputusan aplikasi tetap ada di kode kamu.
+
+**reindiandikarc-baileys** is a lightweight, pure JavaScript WhatsApp Web API library (a Baileys edition by [reindiandikarc](https://github.com/reindiandikarc)) for building WhatsApp bots and multi-device WhatsApp applications in Node.js. It connects over WebSocket with QR code or pairing code login, with no browser and no Selenium, and ships both ESM and CommonJS builds. Install it from npm with `npm install reindiandikarc-baileys@rc`.
+
+- Paket npm: [npmjs.com/package/reindiandikarc-baileys](https://www.npmjs.com/package/reindiandikarc-baileys)
+- Repository GitHub: [github.com/reindiandikarc/reinkabaileys](https://github.com/reindiandikarc/reinkabaileys)
+- Laporan bug dan permintaan fitur: [GitHub Issues](https://github.com/reindiandikarc/reinkabaileys/issues)
 
 ## Sekilas
 
 | Informasi | Nilai |
 |---|---|
-| Nama paket | `reindiandikarc-baileys` |
-| Repository | `reindiandikarc/reinkabaileys` |
+| Nama paket | [`reindiandikarc-baileys`](https://www.npmjs.com/package/reindiandikarc-baileys) |
+| Repository | [reindiandikarc/reinkabaileys](https://github.com/reindiandikarc/reinkabaileys) |
 | Versi | `7.0.0-rc13.2` |
-| Registry npm | `reindiandikarc-baileys@rc` |
+| Registry npm | [`reindiandikarc-baileys@rc`](https://www.npmjs.com/package/reindiandikarc-baileys) |
 | Versi protokol WA | `[2, 3000, 1035194821]` |
 | Format modul | ESM dan CommonJS |
 | Node.js | `>=20.0.0` |
